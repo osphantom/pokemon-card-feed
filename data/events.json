@@ -1,5 +1,5 @@
 {
-  "verified": "2026-11-21",
+  "verified": "2026-11-28",
   "events": [
     {
       "id": "mcdonalds-2026",
@@ -88,11 +88,11 @@
     {
       "id": "flowing-fists-pc-preorder",
       "title": "Likely Pokémon Center preorders for Flowing Fists",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "end": "2026-12-30",
       "kind": "preorder",
       "status": "estimate",
-      "note": "Calculated, not announced. Pitch Black and Delta Reign preorders opened 37 days before street date and Chaos Rising 39. Holiday week could shift it, and the February 5 set date isn't confirmed.",
+      "note": "Calculated, not announced. Pitch Black and Delta Reign preorders opened 37 days before street date and Chaos Rising 39. Holiday week could shift it, and the Flowing Fists date moved to February 6.",
       "sources": [{"label": "Pokénnoisseur", "url": "https://pokennoisseur.ca/tools/release-calendar"}]
     },
     {
@@ -118,11 +118,14 @@
     {
       "id": "flowing-fists",
       "title": "Flowing Fists street date",
-      "date": "2027-02-05",
+      "date": "2027-02-06",
       "kind": "release",
-      "status": "reported",
-      "note": "First main set of 2027, the English version of Japan's Aura Seeker. Pokémon hasn't confirmed the date, and no Pokémon Center ETB is confirmed yet.",
-      "sources": [{"label": "Bill's Archive", "url": "https://billsarchive.com/flowing-fists.html"}]
+      "status": "official",
+      "note": "First main set of 2027, the English version of Japan's Aura Seeker. Announced Nov 19 for Saturday, February 6; some sites still list February 5. A Pokémon Center ETB is listed at $59.99, but no preorder date is announced.",
+      "sources": [
+        {"label": "ICv2", "url": "https://icv2.com/articles/news/view/63927/the-pokemon-company-announced-mega-evolution-flowing-fists"},
+        {"label": "PokeGuardian", "url": "https://www.pokeguardian.com/3456480_pokemon-tcg-mega-evolution-flowing-fists-revealed"}
+      ]
     },
     {
       "id": "mega-rayquaza-tournament",
