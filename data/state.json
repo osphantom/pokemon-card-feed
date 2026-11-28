@@ -2,11 +2,11 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "b9264eb288dc"
+   "hash": "bf3e7de9732f"
   },
   "release-calendar": {
    "id": "1569124785269768347",
-   "hash": "11f0ed7b350c"
+   "hash": "84e6ef87faa7"
   },
   "what-to-buy": {
    "id": "1569124788478148641",
@@ -126,6 +126,7 @@
   "1b2fba4485fa54",
   "1bc6de424b3727",
   "1c871203d29f1f",
+  "1cd8e3838e904a",
   "1d0e1d513bbbce",
   "1d8c919dbab227",
   "1dc0d3a37d7f8c",
@@ -384,6 +385,7 @@
   "ae23e4701266dd",
   "ae2bacd6aeb1e8",
   "ae56fb57af9c10",
+  "ae6b7a51b11e79",
   "aed726088d0ef5",
   "aedf4bd9835cbe",
   "aeed41df7704c5",
@@ -437,6 +439,7 @@
   "c7b420fda97a56",
   "c7d32309da86ee",
   "c89eb5d7b6a6d8",
+  "c98a098bf2f4e1",
   "c9e44fc97a799c",
   "ca5eb1b9de9ae3",
   "ca701ee9627917",
@@ -618,10 +621,10 @@
   "tcgplayer-2026-11-20": "66b4461430b6",
   "black-friday-2026": "8a0c55e682c4",
   "thirtieth-tins-binder": "ef2d3fdcfa2d",
-  "flowing-fists-pc-preorder": "35aaf8df380a",
+  "flowing-fists-pc-preorder": "d27473b1e3f8",
   "valentines-box-2027": "fedaa4d1a2ff",
   "flowing-fists-prerelease": "434e6385876f",
-  "flowing-fists": "cdc9563946b5",
+  "flowing-fists": "10c92ba971df",
   "mega-rayquaza-tournament": "9a7c89084262",
   "unova-heavy-hitters": "4503934efe16",
   "op18-dominance-of-god": "0fa9d85e7bca",
@@ -1316,8 +1319,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-11-28T12:52:37Z",
- "promos_checked_at": "2026-11-28T07:46:06Z",
+ "costco_checked_at": "2026-11-28T16:59:46Z",
+ "promos_checked_at": "2026-11-28T16:59:46Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 12.98,
   "delta-reign-kyogre": 5.57
@@ -1341,7 +1344,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-11-28T12:52:37Z",
+ "sams_checked_at": "2026-11-28T16:59:46Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1448,8 +1451,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-11-28T08:46:04Z",
- "upc_checked_at": "2026-11-28T12:52:37Z",
+ "costco_read_at": "2026-11-28T16:59:46Z",
+ "upc_checked_at": "2026-11-28T16:59:46Z",
  "price_seen": {
   "704144": 243.8,
   "704191": 356.28,
