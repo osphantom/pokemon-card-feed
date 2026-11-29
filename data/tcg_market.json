@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:45:31Z",
+ "generated_at": "2026-11-29T18:05:41Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -67,14 +67,14 @@
    "game": "Magic",
    "name": "Star Trek - Collector Booster Display",
    "set": "Star Trek",
-   "market": 409.99,
+   "market": 414.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706142/magic-star-trek-star-trek-collector-booster-display",
    "catalog": 417.44,
    "verified": true,
-   "count": 5
+   "count": 4
   },
   {
    "game": "Lorcana",
@@ -126,7 +126,7 @@
    "url": "https://www.tcgplayer.com/product/711385/one-piece-card-game-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box",
    "catalog": 217.11,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Yu-Gi-Oh",
@@ -288,14 +288,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Maestros Display",
    "set": "Magnificent Maestros",
-   "market": 201.4,
+   "market": 175.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
    "catalog": 178.92,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -516,7 +516,7 @@
    "url": "https://www.tcgplayer.com/product/706175/magic-commander-star-trek-star-trek-commander-deck-landing-party-collectors-edition",
    "catalog": 106.22,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Gundam",
@@ -665,14 +665,14 @@
    "game": "Star Wars Unlimited",
    "name": "Icons 2027 Edition - Booster Display",
    "set": "Icons 2027 Edition",
-   "market": 78.99,
+   "market": 80.97,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/719671/star-wars-unlimited-icons-2027-edition-icons-2027-edition-booster-display",
    "catalog": 73.27,
    "verified": true,
-   "count": 5
+   "count": 4
   },
   {
    "game": "Gundam",
@@ -711,7 +711,7 @@
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 72.29,
    "verified": true,
-   "count": 12
+   "count": 11
   },
   {
    "game": "Magic",
@@ -769,7 +769,7 @@
    "game": "Star Wars Unlimited",
    "name": "Homeworlds - Booster Display",
    "set": "Homeworlds",
-   "market": 74.98,
+   "market": 74.89,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
@@ -808,14 +808,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 55.98,
+   "market": 54.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 54.14,
    "verified": true,
-   "count": 10
+   "count": 8
   },
   {
    "game": "Yu-Gi-Oh",
@@ -841,7 +841,7 @@
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 46.45,
    "verified": true,
-   "count": 15
+   "count": 14
   },
   {
    "game": "One Piece",
@@ -873,7 +873,7 @@
    "game": "Magic",
    "name": "Star Trek - Bundle",
    "set": "Star Trek",
-   "market": 11.0,
+   "market": 11.24,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -906,7 +906,7 @@
    "url": "https://www.tcgplayer.com/product/706141/magic-star-trek-star-trek-collector-booster-pack",
    "catalog": 38.51,
    "verified": true,
-   "count": 37
+   "count": 39
   },
   {
    "game": "Riftbound",
@@ -1192,7 +1192,7 @@
    "url": "https://www.tcgplayer.com/product/645298/lorcana-tcg-fabled-disney-lorcana-fabled-booster-box",
    "catalog": 805.28,
    "verified": true,
-   "count": 14
+   "count": 15
   },
   {
    "game": "Gundam",
@@ -1270,7 +1270,7 @@
    "url": "https://www.tcgplayer.com/product/678165/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-box",
    "catalog": 216.27,
    "verified": true,
-   "count": 15
+   "count": 14
   },
   {
    "game": "Lorcana",
@@ -1296,7 +1296,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 199.02,
    "verified": true,
-   "count": 23
+   "count": 26
   },
   {
    "game": "Riftbound",
@@ -1348,7 +1348,7 @@
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 159.18,
    "verified": true,
-   "count": 24
+   "count": 25
   },
   {
    "game": "Lorcana",
@@ -1432,7 +1432,7 @@
    "game": "Gundam",
    "name": "Phantom Aria Booster Box",
    "set": "Phantom Aria",
-   "market": 108.88,
+   "market": 109.88,
    "release": "2026-04-24",
    "presale": false,
    "current": false,
@@ -1465,7 +1465,7 @@
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 100.69,
    "verified": true,
-   "count": 23
+   "count": 24
   },
   {
    "game": "Riftbound",
@@ -1478,7 +1478,7 @@
    "url": "https://www.tcgplayer.com/product/711365/riftbound-league-of-legends-trading-card-game-radiance-radiance-booster-display",
    "catalog": 96.29,
    "verified": true,
-   "count": 37
+   "count": 36
   },
   {
    "game": "Riftbound",
@@ -1523,14 +1523,14 @@
    "game": "Gundam",
    "name": "Stardust Trails Booster Box",
    "set": "Stardust Trails",
-   "market": 88.22,
+   "market": 91.09,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/710652/gundam-card-game-stardust-trails-stardust-trails-booster-box",
    "catalog": 89.09,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Gundam",
@@ -1881,7 +1881,7 @@
    "url": "https://www.tcgplayer.com/product/704889/one-piece-card-game-st-32-starter-deck-32-green-roronoa-zoro-starter-deck-32-green-roronoa-zoro",
    "catalog": 30.5,
    "verified": true,
-   "count": 35
+   "count": 36
   },
   {
    "game": "Lorcana",
@@ -1985,7 +1985,7 @@
    "url": "https://www.tcgplayer.com/product/704893/one-piece-card-game-st-34-starter-deck-34-purple-charlotte-katakuri-starter-deck-34-purple-charlotte-katakuri",
    "catalog": 18.62,
    "verified": true,
-   "count": 28
+   "count": 27
   },
   {
    "game": "Lorcana",
@@ -2050,7 +2050,7 @@
    "url": "https://www.tcgplayer.com/product/704894/one-piece-card-game-st-35-starter-deck-35-red-black-sabo-starter-deck-35-red-black-sabo",
    "catalog": 14.62,
    "verified": true,
-   "count": 45
+   "count": 44
   },
   {
    "game": "Lorcana",
@@ -2154,7 +2154,7 @@
    "url": "https://www.tcgplayer.com/product/664821/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-pack",
    "catalog": 10.73,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Gundam",
