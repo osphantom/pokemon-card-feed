@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "600846e8e31c"
+   "hash": "f92a387b468f"
   }
  },
  "initialized": true,
@@ -642,6 +642,7 @@
   "restockd:2026-11-29:36e1fe9c5e",
   "restockd:2026-11-29:e84bb74096",
   "restockd:2026-11-30:30f677616d",
+  "restockd:2026-11-30:755bec24b1",
   "sams-sheet:984340698:November 16, 2026",
   "window:target-overnight:2026-11-13",
   "window:target-overnight:2026-11-20",
@@ -1568,6 +1569,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-11-30T05:25:23Z",
+ "restockd_checked_at": "2026-11-30T16:25:55Z",
  "restockd_seen": true
 }
