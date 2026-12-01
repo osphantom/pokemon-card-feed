@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:15:44Z",
+ "generated_at": "2026-12-01T03:30:37Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -167,7 +167,7 @@
     },
     {
      "date": "2026-11-30",
-     "price": 261.94,
+     "price": 246.94,
      "count": 1
     }
    ],
@@ -204,12 +204,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 144.99,
-     "count": 9
+     "price": 145.0,
+     "count": 8
     }
    ],
    "market": 145.0,
-   "count": 9,
+   "count": 8,
    "last_seen": "2026-11-30"
   },
   {
@@ -376,7 +376,7 @@
     "walmart",
     "unopened"
    ],
-   "title": "NeeDoh Sensory Sampler 8 Pack Walmart Exclusive 2026 Brand New Unopened",
+   "title": "Brand New NeeDoh Sensory Sampler 8-Pack Walmart Exclusive 2026 UNOPENED",
    "ship": "small",
    "history": [
     {
@@ -401,12 +401,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 100.0,
-     "count": 6
+     "price": 99.0,
+     "count": 7
     }
    ],
    "market": 108.49,
-   "count": 6,
+   "count": 7,
    "last_seen": "2026-11-30"
   },
   {
@@ -503,85 +503,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 85.0,
-     "count": 3
+     "price": 87.0,
+     "count": 4
     }
    ],
    "market": 88.99,
-   "count": 3,
-   "last_seen": "2026-11-30"
-  },
-  {
-   "key": "needoh|sampler|sensory|walmart",
-   "tokens": [
-    "needoh",
-    "sensory",
-    "sampler",
-    "walmart"
-   ],
-   "title": "NeeDoh Sensory Sampler Walmart Exclusive",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-27",
-     "price": 95.0,
-     "count": 8
-    },
-    {
-     "date": "2026-11-28",
-     "price": 85.0,
-     "count": 12
-    },
-    {
-     "date": "2026-11-29",
-     "price": 80.0,
-     "count": 10
-    },
-    {
-     "date": "2026-11-30",
-     "price": 89.9,
-     "count": 7
-    }
-   ],
-   "market": 87.45,
-   "count": 7,
-   "last_seen": "2026-11-30"
-  },
-  {
-   "key": "hand|needoh|sampler|sensory|walmart",
-   "tokens": [
-    "needoh",
-    "sensory",
-    "sampler",
-    "walmart",
-    "hand"
-   ],
-   "title": "NeeDoh Sensory Sampler Walmart Exclusive - NEW, IN HAND SEALED",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-27",
-     "price": 95.99,
-     "count": 13
-    },
-    {
-     "date": "2026-11-28",
-     "price": 79.49,
-     "count": 12
-    },
-    {
-     "date": "2026-11-29",
-     "price": 89.99,
-     "count": 13
-    },
-    {
-     "date": "2026-11-30",
-     "price": 79.49,
-     "count": 17
-    }
-   ],
-   "market": 84.74,
-   "count": 17,
+   "count": 4,
    "last_seen": "2026-11-30"
   },
   {
@@ -633,12 +560,85 @@
     },
     {
      "date": "2026-11-30",
-     "price": 79.99,
-     "count": 5
+     "price": 88.88,
+     "count": 3
     }
    ],
-   "market": 84.48,
-   "count": 5,
+   "market": 88.92,
+   "count": 3,
+   "last_seen": "2026-11-30"
+  },
+  {
+   "key": "needoh|sampler|sensory|walmart",
+   "tokens": [
+    "needoh",
+    "sensory",
+    "sampler",
+    "walmart"
+   ],
+   "title": "NeeDoh Sensory Sampler Walmart Exclusive",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-27",
+     "price": 95.0,
+     "count": 8
+    },
+    {
+     "date": "2026-11-28",
+     "price": 85.0,
+     "count": 12
+    },
+    {
+     "date": "2026-11-29",
+     "price": 80.0,
+     "count": 10
+    },
+    {
+     "date": "2026-11-30",
+     "price": 88.98,
+     "count": 7
+    }
+   ],
+   "market": 86.99,
+   "count": 7,
+   "last_seen": "2026-11-30"
+  },
+  {
+   "key": "hand|needoh|sampler|sensory|walmart",
+   "tokens": [
+    "needoh",
+    "sensory",
+    "sampler",
+    "walmart",
+    "hand"
+   ],
+   "title": "NeeDoh Sensory Sampler Walmart Exclusive - NEW, IN HAND SEALED",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-27",
+     "price": 95.99,
+     "count": 13
+    },
+    {
+     "date": "2026-11-28",
+     "price": 79.49,
+     "count": 12
+    },
+    {
+     "date": "2026-11-29",
+     "price": 89.99,
+     "count": 13
+    },
+    {
+     "date": "2026-11-30",
+     "price": 79.99,
+     "count": 16
+    }
+   ],
+   "market": 84.99,
+   "count": 16,
    "last_seen": "2026-11-30"
   },
   {
@@ -652,7 +652,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 8 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 7 (2023) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -747,12 +747,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 84.0,
-     "count": 6
+     "price": 89.0,
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-11-30"
   },
   {
@@ -843,6 +843,26 @@
     }
    ],
    "market": 80.0,
+   "count": 3,
+   "last_seen": "2026-11-30"
+  },
+  {
+   "key": "arcanine|building|lego",
+   "tokens": [
+    "lego",
+    "arcanine",
+    "building"
+   ],
+   "title": "LEGO 72160:  Pokémon Arcanine Building Set, New",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "price": 75.59,
+     "count": 3
+    }
+   ],
+   "market": 75.59,
    "count": 3,
    "last_seen": "2026-11-30"
   },
@@ -1374,12 +1394,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 41.99,
-     "count": 3
+     "price": 43.75,
+     "count": 4
     }
    ],
-   "market": 43.75,
-   "count": 3,
+   "market": 44.62,
+   "count": 4,
    "last_seen": "2026-11-30"
   },
   {
@@ -1429,6 +1449,30 @@
    ],
    "market": 39.99,
    "count": 3,
+   "last_seen": "2026-11-30"
+  },
+  {
+   "key": "cobra|gaming|lightweight|mouse|optical|razer|wired",
+   "tokens": [
+    "razer",
+    "cobra",
+    "lightweight",
+    "optical",
+    "gaming",
+    "mouse",
+    "wired"
+   ],
+   "title": "Razer - Cobra Lightweight Optical Gaming Mouse Wired - Pokémon Edition",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "price": 37.72,
+     "count": 4
+    }
+   ],
+   "market": 37.72,
+   "count": 4,
    "last_seen": "2026-11-30"
   },
   {
@@ -1532,12 +1576,12 @@
     },
     {
      "date": "2026-11-30",
-     "price": 30.49,
-     "count": 4
+     "price": 29.99,
+     "count": 3
     }
    ],
    "market": 34.1,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-11-30"
   },
   {
@@ -1751,12 +1795,66 @@
     },
     {
      "date": "2026-11-30",
-     "price": 36.99,
-     "count": 1
+     "price": 34.48,
+     "count": 2
     }
    ],
    "market": 31.99,
-   "count": 1,
+   "count": 2,
+   "last_seen": "2026-11-30"
+  },
+  {
+   "key": "advent|calendar|days|hot|needoh|schylling|squishmas",
+   "tokens": [
+    "needoh",
+    "squishmas",
+    "advent",
+    "calendar",
+    "days",
+    "schylling",
+    "hot"
+   ],
+   "title": "NeeDoh Squishmas Advent Calendar NEW SEALED 24 Days Schylling 2026 Hot Gift",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-20",
+     "price": 36.9,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 30.99,
+     "count": 4
+    },
+    {
+     "date": "2026-11-25",
+     "price": 30.49,
+     "count": 4
+    },
+    {
+     "date": "2026-11-26",
+     "price": 30.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-27",
+     "price": 30.99,
+     "count": 4
+    },
+    {
+     "date": "2026-11-28",
+     "price": 30.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 37.0,
+     "count": 3
+    }
+   ],
+   "market": 30.99,
+   "count": 3,
    "last_seen": "2026-11-30"
   },
   {
@@ -2189,11 +2287,11 @@
     {
      "date": "2026-11-30",
      "price": 20.0,
-     "count": 4
+     "count": 5
     }
    ],
    "market": 20.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-11-30"
   },
   {
@@ -2406,7 +2504,7 @@
     "doll",
     "pendant"
    ],
-   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant J",
+   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant F",
    "ship": "small",
    "history": [
     {
@@ -2660,11 +2758,11 @@
     {
      "date": "2026-11-30",
      "price": 17.99,
-     "count": 8
+     "count": 7
     }
    ],
    "market": 17.99,
-   "count": 8,
+   "count": 7,
    "last_seen": "2026-11-30"
   },
   {
@@ -3098,55 +3196,6 @@
     }
    ],
    "market": 33.31,
-   "count": 3,
-   "last_seen": "2026-11-28"
-  },
-  {
-   "key": "advent|calendar|days|hot|needoh|schylling|squishmas",
-   "tokens": [
-    "needoh",
-    "squishmas",
-    "advent",
-    "calendar",
-    "days",
-    "schylling",
-    "hot"
-   ],
-   "title": "NeeDoh Squishmas Advent Calendar NEW SEALED 24 Days Schylling 2026 Hot Gift",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-20",
-     "price": 36.9,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 30.99,
-     "count": 4
-    },
-    {
-     "date": "2026-11-25",
-     "price": 30.49,
-     "count": 4
-    },
-    {
-     "date": "2026-11-26",
-     "price": 30.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-27",
-     "price": 30.99,
-     "count": 4
-    },
-    {
-     "date": "2026-11-28",
-     "price": 30.99,
-     "count": 3
-    }
-   ],
-   "market": 30.99,
    "count": 3,
    "last_seen": "2026-11-28"
   },
