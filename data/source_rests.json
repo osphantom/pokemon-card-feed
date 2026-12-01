@@ -3,16 +3,12 @@
   "failures": 48,
   "until": "2026-12-01T22:45:07Z"
  },
- "gn-pokebeach": {
+ "gn-pokemon-center": {
   "failures": 1,
-  "until": "2026-12-01T19:30:40Z"
+  "until": "2026-12-01T19:45:46Z"
  },
- "gn-official": {
+ "gn-market": {
   "failures": 1,
-  "until": "2026-12-01T19:30:40Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-01T19:30:40Z"
+  "until": "2026-12-01T19:45:46Z"
  }
 }
