@@ -2,5 +2,9 @@
  "reddit-deals": {
   "failures": 48,
   "until": "2026-12-01T22:45:07Z"
+ },
+ "gn-lorcana": {
+  "failures": 1,
+  "until": "2026-12-01T17:45:46Z"
  }
 }
