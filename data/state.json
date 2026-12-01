@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "4f8be865a2ab"
+   "hash": "01ce08dd05e8"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -162,6 +162,7 @@
   "2963843108a0f4",
   "29ef0bcba8b98d",
   "2ae03dff2931f6",
+  "2b1a9983eb02ac",
   "2bfb81cda0ff01",
   "2c38603981fd7a",
   "2c548edbab4bb5",
