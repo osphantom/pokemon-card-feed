@@ -2,5 +2,17 @@
  "reddit-deals": {
   "failures": 49,
   "until": "2026-12-02T04:45:33Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-02T03:00:35Z"
+ },
+ "gn-lorcana": {
+  "failures": 1,
+  "until": "2026-12-02T03:00:35Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-02T03:00:35Z"
  }
 }
