@@ -2,5 +2,9 @@
  "reddit-deals": {
   "failures": 52,
   "until": "2026-12-03T02:30:37Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-02T23:00:35Z"
  }
 }
