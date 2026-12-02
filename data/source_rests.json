@@ -2,17 +2,5 @@
  "reddit-deals": {
   "failures": 50,
   "until": "2026-12-02T10:45:37Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-02T05:00:41Z"
- },
- "gn-release": {
-  "failures": 1,
-  "until": "2026-12-02T05:00:41Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-02T05:00:41Z"
  }
 }
