@@ -2,21 +2,5 @@
  "reddit-deals": {
   "failures": 51,
   "until": "2026-12-02T20:27:29Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-02T19:30:49Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-02T19:30:49Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-02T19:30:49Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-02T19:30:49Z"
  }
 }
