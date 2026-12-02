@@ -186,6 +186,7 @@
   "34f22421dd4b2c",
   "3631ba2115cb50",
   "3778d66a4a95ee",
+  "383dd370aeb913",
   "3923ba53d39ffa",
   "39389a8764763b",
   "39790099671ecf",
@@ -1393,7 +1394,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-02T00:31:03Z",
+ "costco_checked_at": "2026-12-02T01:01:10Z",
  "promos_checked_at": "2026-12-01T23:01:00Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 16.05,
@@ -1418,7 +1419,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-02T00:31:03Z",
+ "sams_checked_at": "2026-12-02T01:01:10Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1526,7 +1527,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-01T23:16:00Z",
- "upc_checked_at": "2026-12-02T00:31:03Z",
+ "upc_checked_at": "2026-12-02T01:01:10Z",
  "price_seen": {
   "704144": 264.56,
   "704191": 345.51,
