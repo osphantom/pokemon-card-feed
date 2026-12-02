@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:45:07Z",
+ "generated_at": "2026-12-02T03:45:35Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -172,7 +172,7 @@
     },
     {
      "date": "2026-12-01",
-     "price": 246.94,
+     "price": 239.94,
      "count": 1
     }
    ],
@@ -214,7 +214,7 @@
     },
     {
      "date": "2026-12-01",
-     "price": 145.0,
+     "price": 144.99,
      "count": 8
     }
    ],
@@ -444,7 +444,7 @@
     "friends",
     "puzzle"
    ],
-   "title": "Pokemon Center Great Wave Pikachu & Friends 1,000 Piece Puzzle New Sealed",
+   "title": "Pokemon Center Great Wave Pikachu & Friends Puzzle 1,000 Piece , Sealed!",
    "ship": "bundle",
    "history": [
     {
@@ -459,12 +459,12 @@
     },
     {
      "date": "2026-12-01",
-     "price": 99.95,
-     "count": 3
+     "price": 92.47,
+     "count": 4
     }
    ],
    "market": 99.95,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-01"
   },
   {
@@ -608,6 +608,47 @@
    "last_seen": "2026-12-01"
   },
   {
+   "key": "needoh|sampler|sensory|walmart",
+   "tokens": [
+    "needoh",
+    "sensory",
+    "sampler",
+    "walmart"
+   ],
+   "title": "NeeDoh Sensory Sampler 8-Piece Walmart Exclusive",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-27",
+     "price": 95.0,
+     "count": 8
+    },
+    {
+     "date": "2026-11-28",
+     "price": 85.0,
+     "count": 12
+    },
+    {
+     "date": "2026-11-29",
+     "price": 80.0,
+     "count": 10
+    },
+    {
+     "date": "2026-11-30",
+     "price": 88.98,
+     "count": 7
+    },
+    {
+     "date": "2026-12-01",
+     "price": 105.0,
+     "count": 5
+    }
+   ],
+   "market": 88.98,
+   "count": 5,
+   "last_seen": "2026-12-01"
+  },
+  {
    "key": "advent|calendar|christmas|needoh|schylling",
    "tokens": [
     "schylling",
@@ -616,7 +657,7 @@
     "advent",
     "calendar"
    ],
-   "title": "100% Authentic SEALED 2026 Schylling Needoh Christmas Advent Calendar",
+   "title": "Schylling NeeDoh Christmas Advent Calendar AUTHENTIC",
    "ship": "small",
    "history": [
     {
@@ -661,53 +702,12 @@
     },
     {
      "date": "2026-12-01",
-     "price": 87.49,
+     "price": 88.0,
      "count": 4
     }
    ],
    "market": 88.88,
    "count": 4,
-   "last_seen": "2026-12-01"
-  },
-  {
-   "key": "needoh|sampler|sensory|walmart",
-   "tokens": [
-    "needoh",
-    "sensory",
-    "sampler",
-    "walmart"
-   ],
-   "title": "NeeDoh Sensory Sampler Walmart Exclusive",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-27",
-     "price": 95.0,
-     "count": 8
-    },
-    {
-     "date": "2026-11-28",
-     "price": 85.0,
-     "count": 12
-    },
-    {
-     "date": "2026-11-29",
-     "price": 80.0,
-     "count": 10
-    },
-    {
-     "date": "2026-11-30",
-     "price": 88.98,
-     "count": 7
-    },
-    {
-     "date": "2026-12-01",
-     "price": 80.0,
-     "count": 8
-    }
-   ],
-   "market": 85.0,
-   "count": 8,
    "last_seen": "2026-12-01"
   },
   {
@@ -821,12 +821,12 @@
     },
     {
      "date": "2026-12-01",
-     "price": 86.5,
-     "count": 4
+     "price": 84.0,
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-01"
   },
   {
@@ -1505,6 +1505,97 @@
    "last_seen": "2026-12-01"
   },
   {
+   "key": "angel|blind|box|cat|confirmed|life|mini|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "cat",
+    "life",
+    "series",
+    "mini",
+    "confirmed",
+    "blind",
+    "box"
+   ],
+   "title": "Sonny Angel Cat Life Series Mini Figures - Confirmed Blind Box Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-14",
+     "price": 16.12,
+     "count": 2
+    },
+    {
+     "date": "2026-11-15",
+     "price": 27.5,
+     "count": 1
+    },
+    {
+     "date": "2026-11-16",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-17",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-18",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-19",
+     "price": 37.45,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 38.89,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-25",
+     "price": 37.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 29.94,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 27.34,
+     "count": 2
+    },
+    {
+     "date": "2026-12-01",
+     "price": 38.89,
+     "count": 3
+    }
+   ],
+   "market": 33.72,
+   "count": 3,
+   "last_seen": "2026-12-01"
+  },
+  {
    "key": "advent|christmas|countdown|needoh|schylling|squishmas",
    "tokens": [
     "schylling",
@@ -1690,94 +1781,62 @@
    "last_seen": "2026-12-01"
   },
   {
-   "key": "angel|blind|box|cat|confirmed|life|mini|series|sonny",
+   "key": "6pcs|angel|blind|box|day|love|mini|rainy|random|series|sonny|toys",
    "tokens": [
+    "random",
+    "6pcs",
     "sonny",
     "angel",
-    "cat",
-    "life",
+    "love",
+    "rainy",
+    "day",
     "series",
-    "mini",
-    "confirmed",
     "blind",
-    "box"
+    "box",
+    "mini",
+    "toys"
    ],
-   "title": "Sonny Angel Cat Life Series Mini Figures - Confirmed Blind Box Figure",
+   "title": "random 6pcs Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
    "ship": "small",
    "history": [
     {
      "date": "2026-11-14",
-     "price": 16.12,
-     "count": 2
+     "price": 29.98,
+     "count": 3
     },
     {
      "date": "2026-11-15",
-     "price": 27.5,
-     "count": 1
+     "price": 36.95,
+     "count": 3
     },
     {
      "date": "2026-11-16",
-     "price": 33.72,
-     "count": 2
+     "price": 29.98,
+     "count": 3
     },
     {
      "date": "2026-11-17",
-     "price": 33.72,
-     "count": 2
+     "price": 29.98,
+     "count": 3
     },
     {
      "date": "2026-11-18",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-19",
-     "price": 37.45,
+     "price": 29.98,
      "count": 3
     },
     {
      "date": "2026-11-21",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 38.89,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-25",
-     "price": 37.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 29.94,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 27.34,
+     "price": 34.48,
      "count": 2
     },
     {
      "date": "2026-12-01",
-     "price": 27.34,
-     "count": 2
+     "price": 34.99,
+     "count": 3
     }
    ],
-   "market": 31.83,
-   "count": 2,
+   "market": 29.98,
+   "count": 3,
    "last_seen": "2026-12-01"
   },
   {
@@ -1882,12 +1941,12 @@
     },
     {
      "date": "2026-12-01",
-     "price": 30.39,
-     "count": 4
+     "price": 25.79,
+     "count": 5
     }
    ],
    "market": 29.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-01"
   },
   {
@@ -2131,7 +2190,7 @@
     "doll",
     "pendant"
    ],
-   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant N",
+   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant U",
    "ship": "small",
    "history": [
     {
@@ -2506,11 +2565,11 @@
     },
     {
      "date": "2026-12-01",
-     "price": 15.99,
+     "price": 17.99,
      "count": 3
     }
    ],
-   "market": 16.99,
+   "market": 17.99,
    "count": 3,
    "last_seen": "2026-12-01"
   },
@@ -2608,12 +2667,12 @@
     },
     {
      "date": "2026-12-01",
-     "price": 14.58,
-     "count": 2
+     "price": 15.17,
+     "count": 3
     }
    ],
    "market": 15.49,
-   "count": 2,
+   "count": 3,
    "last_seen": "2026-12-01"
   },
   {
@@ -2657,6 +2716,31 @@
     }
    ],
    "market": 14.99,
+   "count": 1,
+   "last_seen": "2026-12-01"
+  },
+  {
+   "key": "angel|box|decorative|hippers|limited|mini|random|sonny",
+   "tokens": [
+    "random",
+    "sonny",
+    "angel",
+    "hippers",
+    "limited",
+    "box",
+    "decorative",
+    "mini"
+   ],
+   "title": "Random Sonny Angel Hippers Limited Edition Box Decorative Mini Figure Sealed",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "price": 12.99,
+     "count": 1
+    }
+   ],
+   "market": 12.99,
    "count": 1,
    "last_seen": "2026-12-01"
   },
@@ -4192,60 +4276,6 @@
    ],
    "market": 31.99,
    "count": 3,
-   "last_seen": "2026-11-21"
-  },
-  {
-   "key": "6pcs|angel|blind|box|day|love|mini|rainy|random|series|sonny|toys",
-   "tokens": [
-    "random",
-    "6pcs",
-    "sonny",
-    "angel",
-    "love",
-    "rainy",
-    "day",
-    "series",
-    "blind",
-    "box",
-    "mini",
-    "toys"
-   ],
-   "title": "random 6pcs Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-15",
-     "price": 36.95,
-     "count": 3
-    },
-    {
-     "date": "2026-11-16",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-17",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 34.48,
-     "count": 2
-    }
-   ],
-   "market": 29.98,
-   "count": 2,
    "last_seen": "2026-11-21"
   },
   {
