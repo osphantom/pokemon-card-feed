@@ -3,10 +3,6 @@
   "failures": 51,
   "until": "2026-12-02T20:27:29Z"
  },
- "gn-raffles": {
-  "failures": 2,
-  "until": "2026-12-02T18:45:54Z"
- },
  "gn-lorcana": {
   "failures": 2,
   "until": "2026-12-02T19:00:41Z"
