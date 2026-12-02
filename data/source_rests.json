@@ -8,15 +8,19 @@
   "until": "2026-12-02T07:45:36Z"
  },
  "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-02T07:15:36Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-02T07:15:36Z"
+  "failures": 2,
+  "until": "2026-12-02T08:00:36Z"
  },
  "gn-swu": {
+  "failures": 2,
+  "until": "2026-12-02T08:00:36Z"
+ },
+ "gn-raffles": {
   "failures": 1,
-  "until": "2026-12-02T07:15:36Z"
+  "until": "2026-12-02T07:30:36Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-02T07:30:36Z"
  }
 }
