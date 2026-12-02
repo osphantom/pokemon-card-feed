@@ -3,12 +3,8 @@
   "failures": 50,
   "until": "2026-12-02T10:45:37Z"
  },
- "gn-lorcana": {
+ "gn-promo-stores": {
   "failures": 1,
-  "until": "2026-12-02T05:30:36Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-02T05:30:36Z"
+  "until": "2026-12-02T05:45:36Z"
  }
 }
