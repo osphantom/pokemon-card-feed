@@ -4,7 +4,19 @@
   "until": "2026-12-02T10:45:37Z"
  },
  "gn-mtg": {
+  "failures": 2,
+  "until": "2026-12-02T07:45:36Z"
+ },
+ "gn-promo-stores": {
   "failures": 1,
-  "until": "2026-12-02T07:00:35Z"
+  "until": "2026-12-02T07:15:36Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-02T07:15:36Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-02T07:15:36Z"
  }
 }
