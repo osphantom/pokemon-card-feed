@@ -261,7 +261,7 @@
    "source": "Google News: raffles and invites",
    "source_id": "gn-raffles",
    "publisher": "Mashable",
-   "published": "2026-12-01T12:28:07Z",
+   "published": "2026-12-01T12:22:23Z",
    "category": "deals",
    "stores": [],
    "hot": false,
@@ -6484,21 +6484,6 @@
    "stores": [],
    "hot": false,
    "id": "24320ce7bf1fc9",
-   "first_seen": "2026-11-08T17:32:32Z"
-  },
-  {
-   "title": "First Target lottery, Destined Rival 3 pack",
-   "link": "https://www.reddit.com/r/PKMNTCGDeals/comments/1xm0193/first_target_lottery_destined_rival_3_pack/",
-   "source": "r/PKMNTCGDeals",
-   "source_id": "reddit-deals",
-   "publisher": "",
-   "published": "2026-11-02T15:21:29Z",
-   "category": "raffles",
-   "stores": [
-    "Target"
-   ],
-   "hot": true,
-   "id": "9f1a2913d04303",
    "first_seen": "2026-11-08T17:32:32Z"
   }
  ]
