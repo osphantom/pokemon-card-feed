@@ -3,10 +3,6 @@
   "failures": 50,
   "until": "2026-12-02T10:45:37Z"
  },
- "gn-mtg": {
-  "failures": 2,
-  "until": "2026-12-02T07:45:36Z"
- },
  "gn-promo-stores": {
   "failures": 2,
   "until": "2026-12-02T08:00:36Z"
@@ -15,12 +11,8 @@
   "failures": 2,
   "until": "2026-12-02T08:00:36Z"
  },
- "gn-raffles": {
+ "polygon": {
   "failures": 1,
-  "until": "2026-12-02T07:30:36Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-02T07:30:36Z"
+  "until": "2026-12-02T07:58:41Z"
  }
 }
