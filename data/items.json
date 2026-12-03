@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "title": "Pokémon TCG: Valentine’s Box",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPOGRQR0lhZzdCRzVNZjNpVFBJSTk3bUlQdlJqa3J3VE5WYXZteG5ybmljdGhPdnIwZ25iMkJlLUdIeTFVY2lzSjZTVWhEMGlTOENzY2NZbTQzTlBCN0E4NDF4bV9nNW1VdHhmNnBpeFpHQWhkRlRlbQ?oc=5",
+   "source": "Pokemon.com",
+   "source_id": "gn-official",
+   "publisher": "Pokemon.com",
+   "published": "2026-12-03T17:20:02Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "965bdc783f8822",
+   "first_seen": "2026-12-03T17:30:34Z"
+  },
+  {
    "title": "Earn Rewards During Mega Malamar’s Battle Marathon in Pokémon TCG Live",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGxSSkpHUXdlbHhUeS1YMURXZng5MW9QZUl6UFphdS1KT2JaSlhQeDBaQXNFeHA4T2lpdk00MVZWeGxWbGJ2VkRaNHNQMzBHcDVTc3Q0ZFJ4T2MtTjNZcEk1R1U2dE9DbmVOaFBHVmRkdkxYQi1IMTZGcUpDLWtySkk0WUdreGljWmJSb0UxVTZTLXdRdU8zaWZyNU00SWFsOHlF?oc=5",
    "source": "Pokemon.com",
@@ -6633,19 +6646,6 @@
    "stores": [],
    "hot": false,
    "id": "aed726088d0ef5",
-   "first_seen": "2026-11-08T17:32:32Z"
-  },
-  {
-   "title": "Top Selling Pokémon Cards on TCGplayer: October 2026",
-   "link": "https://seller.tcgplayer.com/blog/top-selling-pok%C3%A9mon-cards-on-tcgplayer-october-2026",
-   "source": "TCGplayer Seller Blog",
-   "source_id": "tcgplayer-sellers",
-   "publisher": "",
-   "published": "2026-11-03T17:17:06Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "1189e9acbf56c0",
    "first_seen": "2026-11-08T17:32:32Z"
   }
  ]
