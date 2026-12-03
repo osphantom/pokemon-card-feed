@@ -2,13 +2,5 @@
  "reddit-deals": {
   "failures": 55,
   "until": "2026-12-03T22:00:35Z"
- },
- "gn-pokebeach": {
-  "failures": 1,
-  "until": "2026-12-03T18:30:43Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-03T18:30:43Z"
  }
 }
