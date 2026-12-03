@@ -3,12 +3,8 @@
   "failures": 56,
   "until": "2026-12-04T04:00:35Z"
  },
- "gn-promos": {
+ "gn-onepiece": {
   "failures": 1,
-  "until": "2026-12-03T22:00:35Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-03T22:00:35Z"
+  "until": "2026-12-03T22:15:35Z"
  }
 }
