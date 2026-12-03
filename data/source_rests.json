@@ -2,25 +2,5 @@
  "reddit-deals": {
   "failures": 55,
   "until": "2026-12-03T22:00:35Z"
- },
- "gn-release": {
-  "failures": 2,
-  "until": "2026-12-03T20:45:43Z"
- },
- "gn-promos": {
-  "failures": 2,
-  "until": "2026-12-03T20:45:43Z"
- },
- "gn-mtg": {
-  "failures": 2,
-  "until": "2026-12-03T20:45:43Z"
- },
- "gn-swu": {
-  "failures": 2,
-  "until": "2026-12-03T20:45:43Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-03T20:45:37Z"
  }
 }
