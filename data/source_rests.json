@@ -2,9 +2,5 @@
  "reddit-deals": {
   "failures": 56,
   "until": "2026-12-04T04:00:35Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-03T23:00:36Z"
  }
 }
