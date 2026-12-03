@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:00:39Z",
+ "generated_at": "2026-12-03T02:15:33Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -452,11 +452,11 @@
     {
      "date": "2026-12-02",
      "price": 95.0,
-     "count": 7
+     "count": 6
     }
    ],
    "market": 100.0,
-   "count": 7,
+   "count": 6,
    "last_seen": "2026-12-02"
   },
   {
@@ -495,52 +495,6 @@
    ],
    "market": 99.95,
    "count": 3,
-   "last_seen": "2026-12-02"
-  },
-  {
-   "key": "needoh|sampler|sensory|walmart",
-   "tokens": [
-    "needoh",
-    "sensory",
-    "sampler",
-    "walmart"
-   ],
-   "title": "Needoh Sensory Sampler Walmart Exclusive",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-27",
-     "price": 95.0,
-     "count": 8
-    },
-    {
-     "date": "2026-11-28",
-     "price": 85.0,
-     "count": 12
-    },
-    {
-     "date": "2026-11-29",
-     "price": 80.0,
-     "count": 10
-    },
-    {
-     "date": "2026-11-30",
-     "price": 88.98,
-     "count": 7
-    },
-    {
-     "date": "2026-12-01",
-     "price": 105.0,
-     "count": 5
-    },
-    {
-     "date": "2026-12-02",
-     "price": 105.0,
-     "count": 7
-    }
-   ],
-   "market": 91.99,
-   "count": 7,
    "last_seen": "2026-12-02"
   },
   {
@@ -695,6 +649,52 @@
    "last_seen": "2026-12-02"
   },
   {
+   "key": "needoh|sampler|sensory|walmart",
+   "tokens": [
+    "needoh",
+    "sensory",
+    "sampler",
+    "walmart"
+   ],
+   "title": "Needoh Sensory Sampler Walmart Exclusive",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-27",
+     "price": 95.0,
+     "count": 8
+    },
+    {
+     "date": "2026-11-28",
+     "price": 85.0,
+     "count": 12
+    },
+    {
+     "date": "2026-11-29",
+     "price": 80.0,
+     "count": 10
+    },
+    {
+     "date": "2026-11-30",
+     "price": 88.98,
+     "count": 7
+    },
+    {
+     "date": "2026-12-01",
+     "price": 105.0,
+     "count": 5
+    },
+    {
+     "date": "2026-12-02",
+     "price": 80.0,
+     "count": 9
+    }
+   ],
+   "market": 86.99,
+   "count": 9,
+   "last_seen": "2026-12-02"
+  },
+  {
    "key": "artisan|batch|craft|from|keycaps|unmounted|unused",
    "tokens": [
     "craft",
@@ -811,11 +811,11 @@
     {
      "date": "2026-12-02",
      "price": 84.0,
-     "count": 6
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-02"
   },
   {
@@ -858,11 +858,43 @@
     {
      "date": "2026-12-02",
      "price": 79.99,
-     "count": 16
+     "count": 14
     }
    ],
    "market": 79.99,
-   "count": 16,
+   "count": 14,
+   "last_seen": "2026-12-02"
+  },
+  {
+   "key": "blind|box|exciting|factory|labubu|macaron|mart|monsters|pop|whole",
+   "tokens": [
+    "pop",
+    "mart",
+    "labubu",
+    "monsters",
+    "exciting",
+    "macaron",
+    "blind",
+    "box",
+    "whole",
+    "factory"
+   ],
+   "title": "POP MART LABUBU Monsters Exciting Macaron Blind Box Whole Set FACTORY SEALED",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "price": 75.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 75.0,
+     "count": 3
+    }
+   ],
+   "market": 75.0,
+   "count": 3,
    "last_seen": "2026-12-02"
   },
   {
@@ -1095,12 +1127,12 @@
     },
     {
      "date": "2026-12-02",
-     "price": 69.99,
-     "count": 30
+     "price": 71.19,
+     "count": 28
     }
    ],
    "market": 70.0,
-   "count": 30,
+   "count": 28,
    "last_seen": "2026-12-02"
   },
   {
@@ -1416,12 +1448,12 @@
     },
     {
      "date": "2026-12-02",
-     "price": 33.47,
-     "count": 3
+     "price": 35.21,
+     "count": 4
     }
    ],
    "market": 37.72,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-02"
   },
   {
@@ -1522,7 +1554,7 @@
     },
     {
      "date": "2026-12-02",
-     "price": 25.98,
+     "price": 26.98,
      "count": 2
     }
    ],
@@ -1738,6 +1770,54 @@
    "last_seen": "2026-12-02"
   },
   {
+   "key": "34cm|bag|dust|gifts|jellycat|label|medium|monkey|plush|smudge|stock",
+   "tokens": [
+    "34cm",
+    "jellycat",
+    "smudge",
+    "monkey",
+    "medium",
+    "label",
+    "dust",
+    "bag",
+    "plush",
+    "gifts",
+    "stock"
+   ],
+   "title": "34CM Jellycat Smudge Monkey Medium NWT with Label Dust Bag Plush Gifts USA Stock",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-27",
+     "price": 29.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 29.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 29.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 29.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 29.98,
+     "count": 3
+    }
+   ],
+   "market": 29.98,
+   "count": 3,
+   "last_seen": "2026-12-02"
+  },
+  {
    "key": "calendar|countdown|needoh|or|squeeze|squish|target|ween",
    "tokens": [
     "needoh",
@@ -1844,12 +1924,12 @@
     },
     {
      "date": "2026-12-02",
-     "price": 30.39,
-     "count": 4
+     "price": 25.79,
+     "count": 5
     }
    ],
    "market": 29.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-02"
   },
   {
@@ -2072,7 +2152,7 @@
     },
     {
      "date": "2026-12-02",
-     "price": 28.98,
+     "price": 24.98,
      "count": 3
     }
    ],
@@ -2563,32 +2643,32 @@
     {
      "date": "2026-12-02",
      "price": 17.99,
-     "count": 7
+     "count": 6
     }
    ],
    "market": 17.99,
-   "count": 7,
+   "count": 6,
    "last_seen": "2026-12-02"
   },
   {
    "key": "big|energy|into|labubu",
    "tokens": [
-    "labubu",
     "big",
     "into",
-    "energy"
+    "energy",
+    "labubu"
    ],
-   "title": "Labubu Big into Energy",
+   "title": "Big Into Energy Labubu",
    "ship": "small",
    "history": [
     {
      "date": "2026-12-02",
      "price": 15.99,
-     "count": 4
+     "count": 3
     }
    ],
    "market": 15.99,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-02"
   },
   {
@@ -2690,12 +2770,12 @@
     },
     {
      "date": "2026-12-02",
-     "price": 15.33,
-     "count": 4
+     "price": 15.17,
+     "count": 3
     }
    ],
    "market": 15.49,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-02"
   },
   {
@@ -3268,33 +3348,6 @@
    "last_seen": "2026-11-30"
   },
   {
-   "key": "blind|box|exciting|factory|labubu|macaron|mart|monsters|pop|whole",
-   "tokens": [
-    "pop",
-    "mart",
-    "labubu",
-    "monsters",
-    "exciting",
-    "macaron",
-    "blind",
-    "box",
-    "whole",
-    "factory"
-   ],
-   "title": "POP MART LABUBU Monsters Exciting Macaron Blind Box Whole Set FACTORY SEALED",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-30",
-     "price": 75.0,
-     "count": 3
-    }
-   ],
-   "market": 75.0,
-   "count": 3,
-   "last_seen": "2026-11-30"
-  },
-  {
    "key": "championships|francisco|puzzle|san|world|xp",
    "tokens": [
     "world",
@@ -3524,49 +3577,6 @@
     }
    ],
    "market": 29.99,
-   "count": 3,
-   "last_seen": "2026-11-30"
-  },
-  {
-   "key": "34cm|bag|dust|gifts|jellycat|label|medium|monkey|plush|smudge|stock",
-   "tokens": [
-    "34cm",
-    "jellycat",
-    "smudge",
-    "monkey",
-    "medium",
-    "label",
-    "dust",
-    "bag",
-    "plush",
-    "gifts",
-    "stock"
-   ],
-   "title": "34CM Jellycat Smudge Monkey Medium NWT with Label Dust Bag Plush Gifts USA Stock",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-27",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 29.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 29.98,
-     "count": 3
-    }
-   ],
-   "market": 29.98,
    "count": 3,
    "last_seen": "2026-11-30"
   },
