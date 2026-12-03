@@ -2,29 +2,5 @@
  "reddit-deals": {
   "failures": 55,
   "until": "2026-12-03T22:00:35Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
- },
- "gn-release": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-03T21:15:45Z"
  }
 }
