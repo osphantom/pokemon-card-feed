@@ -30,7 +30,7 @@
   },
   "free-promos": {
    "id": "1569375425384161463",
-   "hash": "caaa1fc8afb9"
+   "hash": "6bdf85b9074b"
   },
   "raffles": {
    "id": "1569386105378447482",
@@ -1467,10 +1467,10 @@
   "virginia"
  ],
  "costco_checked_at": "2026-12-04T22:01:05Z",
- "promos_checked_at": "2026-12-04T16:07:55Z",
+ "promos_checked_at": "2026-12-04T22:16:03Z",
  "promo_markets": {
-  "30th-celebration-mewtwo": 15.2,
-  "delta-reign-kyogre": 5.07
+  "30th-celebration-mewtwo": 15.56,
+  "delta-reign-kyogre": 5.23
  },
  "promos_announced": [
   "30th-celebration-mewtwo",
