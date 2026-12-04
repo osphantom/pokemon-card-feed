@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:00:32Z",
+ "generated_at": "2026-12-04T15:57:09Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -262,14 +262,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg (Collector's Edition)",
    "set": "Commander: Star Trek",
-   "market": 202.36,
+   "market": 217.98,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706173/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg-collectors-edition",
    "catalog": 182.1,
    "verified": true,
-   "count": 4
+   "count": 3
   },
   {
    "game": "Star Wars Unlimited",
@@ -314,14 +314,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Maestros Display",
    "set": "Magnificent Maestros",
-   "market": 184.95,
+   "market": 177.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
    "catalog": 172.89,
    "verified": true,
-   "count": 13
+   "count": 14
   },
   {
    "game": "Star Wars Unlimited",
@@ -698,7 +698,7 @@
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 74.99,
    "verified": true,
-   "count": 13
+   "count": 12
   },
   {
    "game": "Star Wars Unlimited",
@@ -938,7 +938,7 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 29.99,
+   "market": 28.99,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
@@ -951,14 +951,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Klingon Fury",
    "set": "Commander: Star Trek",
-   "market": 42.77,
+   "market": 40.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 32.26,
    "verified": true,
-   "count": 16
+   "count": 17
   },
   {
    "game": "Magic",
@@ -971,7 +971,7 @@
    "url": "https://www.tcgplayer.com/product/709720/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-pack",
    "catalog": 32.25,
    "verified": true,
-   "count": 5
+   "count": 6
   },
   {
    "game": "Lorcana",
@@ -1003,27 +1003,27 @@
    "game": "Digimon",
    "name": "Rubeusdramon Starter Deck",
    "set": "Starter Deck 25: Rubeusdramon",
-   "market": 25.39,
+   "market": 49.99,
    "release": "2026-12-04",
    "presale": true,
    "current": true,
    "url": "https://www.tcgplayer.com/product/730029/digimon-card-game-starter-deck-25-rubeusdramon-rubeusdramon-starter-deck",
    "catalog": 25.39,
-   "verified": false,
-   "count": 1
+   "verified": true,
+   "count": 3
   },
   {
    "game": "Digimon",
    "name": "Yukinamon Starter Deck",
    "set": "Starter Deck 26: Yukinamon",
-   "market": 30.0,
+   "market": 34.99,
    "release": "2026-12-04",
    "presale": true,
    "current": true,
    "url": "https://www.tcgplayer.com/product/730026/digimon-card-game-starter-deck-26-yukinamon-yukinamon-starter-deck",
    "catalog": 24.92,
    "verified": true,
-   "count": 3
+   "count": 5
   },
   {
    "game": "Star Wars Unlimited",
@@ -1179,7 +1179,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.25,
    "verified": true,
-   "count": 27
+   "count": 30
   },
   {
    "game": "One Piece",
@@ -1211,14 +1211,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Booster Box",
    "set": "Fabled",
-   "market": 749.99,
+   "market": 58.0,
    "release": "2025-09-05",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/645298/lorcana-tcg-fabled-disney-lorcana-fabled-booster-box",
    "catalog": 804.75,
    "verified": true,
-   "count": 13
+   "count": 14
   },
   {
    "game": "Riftbound",
@@ -1296,7 +1296,7 @@
    "url": "https://www.tcgplayer.com/product/664819/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-box",
    "catalog": 222.83,
    "verified": true,
-   "count": 15
+   "count": 14
   },
   {
    "game": "Lorcana",
@@ -1328,14 +1328,14 @@
    "game": "One Piece",
    "name": "The Dominance of God Booster Box",
    "set": "OP18: The Dominance of God",
-   "market": 72.99,
+   "market": 64.99,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 183.27,
    "verified": true,
-   "count": 22
+   "count": 23
   },
   {
    "game": "One Piece",
@@ -1491,7 +1491,7 @@
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 101.86,
    "verified": true,
-   "count": 25
+   "count": 24
   },
   {
    "game": "Digimon",
@@ -1712,7 +1712,7 @@
    "url": "https://www.tcgplayer.com/product/735337/magic-star-trek-star-trek-collector-booster-omega-pack",
    "catalog": 66.62,
    "verified": true,
-   "count": 10
+   "count": 11
   },
   {
    "game": "Star Wars Unlimited",
@@ -1842,7 +1842,7 @@
    "url": "https://www.tcgplayer.com/product/668330/lorcana-tcg-winterspell-disney-lorcana-winterspell-collection-starter-set-stitch-edition",
    "catalog": 42.88,
    "verified": true,
-   "count": 18
+   "count": 17
   },
   {
    "game": "Riftbound",
@@ -1900,14 +1900,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Booster Pack",
    "set": "Fabled",
-   "market": 86.98,
+   "market": 54.45,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/649927/lorcana-tcg-fabled-disney-lorcana-fabled-booster-pack",
    "catalog": 29.6,
    "verified": true,
-   "count": 19
+   "count": 21
   },
   {
    "game": "Gundam",
@@ -1926,14 +1926,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]",
    "set": "Reign of Jafar",
-   "market": 27.99,
+   "market": 28.98,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/630012/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-starter-deck-set-of-2",
    "catalog": 28.74,
    "verified": true,
-   "count": 3
+   "count": 4
   },
   {
    "game": "Lorcana",
@@ -2102,7 +2102,7 @@
    "url": "https://www.tcgplayer.com/product/682038/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-2-player-starter-set",
    "catalog": 12.16,
    "verified": true,
-   "count": 4
+   "count": 3
   },
   {
    "game": "Lorcana",
@@ -2147,14 +2147,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Pack",
    "set": "Whispers in the Well",
-   "market": 15.0,
+   "market": 13.3,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/652701/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-pack",
    "catalog": 11.44,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -2180,7 +2180,7 @@
    "url": "https://www.tcgplayer.com/product/664821/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-pack",
    "catalog": 10.56,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Gundam",
