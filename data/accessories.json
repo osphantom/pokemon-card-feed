@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:57:09Z",
+ "generated_at": "2026-12-05T03:00:32Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -245,11 +245,11 @@
     {
      "date": "2026-12-04",
      "price": 145.0,
-     "count": 7
+     "count": 6
     }
    ],
    "market": 145.0,
-   "count": 7,
+   "count": 6,
    "last_seen": "2026-12-04"
   },
   {
@@ -379,12 +379,12 @@
     },
     {
      "date": "2026-12-04",
-     "price": 135.0,
-     "count": 5
+     "price": 133.97,
+     "count": 4
     }
    ],
    "market": 133.97,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-04"
   },
   {
@@ -439,12 +439,35 @@
     },
     {
      "date": "2026-12-04",
-     "price": 132.25,
-     "count": 3
+     "price": 133.62,
+     "count": 4
     }
    ],
    "market": 132.25,
-   "count": 3,
+   "count": 4,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "advent|calendar|christmas|factory|needoh|schylling",
+   "tokens": [
+    "schylling",
+    "needoh",
+    "christmas",
+    "advent",
+    "calendar",
+    "factory"
+   ],
+   "title": "NeeDoh 100% Authentic Schylling Christmas Advent Calendar NEW Factory Sealed",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price": 128.49,
+     "count": 5
+    }
+   ],
+   "market": 128.49,
+   "count": 5,
    "last_seen": "2026-12-04"
   },
   {
@@ -457,7 +480,7 @@
     "mini",
     "backpack"
    ],
-   "title": "Loungefly Pokemon Umbreon & Espeon Ombre Mini Backpack",
+   "title": "Loungefly Pokémon Umbreon & Espeon Ombré Mini Backpack",
    "ship": "bundle",
    "history": [
     {
@@ -558,6 +581,72 @@
    ],
    "market": 99.0,
    "count": 7,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "advent|calendar|needoh|schylling",
+   "tokens": [
+    "schylling",
+    "needoh",
+    "advent",
+    "calendar"
+   ],
+   "title": "💯 Authentic Schylling NeeDoh Advent Calendar 2026 Brand New Sealed",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-20",
+     "price": 99.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 95.0,
+     "count": 4
+    },
+    {
+     "date": "2026-11-22",
+     "price": 99.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-24",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 89.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-26",
+     "price": 90.0,
+     "count": 4
+    },
+    {
+     "date": "2026-11-27",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 89.99,
+     "count": 3
+    }
+   ],
+   "market": 90.0,
+   "count": 3,
    "last_seen": "2026-12-04"
   },
   {
@@ -665,7 +754,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 7 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 9 (2023) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -781,11 +870,11 @@
     {
      "date": "2026-12-04",
      "price": 84.0,
-     "count": 5
+     "count": 7
     }
    ],
    "market": 84.0,
-   "count": 5,
+   "count": 7,
    "last_seen": "2026-12-04"
   },
   {
@@ -837,11 +926,11 @@
     {
      "date": "2026-12-04",
      "price": 80.0,
-     "count": 9
+     "count": 11
     }
    ],
    "market": 82.5,
-   "count": 9,
+   "count": 11,
    "last_seen": "2026-12-04"
   },
   {
@@ -894,11 +983,11 @@
     {
      "date": "2026-12-04",
      "price": 79.99,
-     "count": 15
+     "count": 14
     }
    ],
    "market": 79.99,
-   "count": 15,
+   "count": 14,
    "last_seen": "2026-12-04"
   },
   {
@@ -1166,12 +1255,12 @@
     },
     {
      "date": "2026-12-04",
-     "price": 67.5,
-     "count": 4
+     "price": 65.0,
+     "count": 3
     }
    ],
    "market": 71.99,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-04"
   },
   {
@@ -1552,12 +1641,12 @@
     },
     {
      "date": "2026-12-04",
-     "price": 38.97,
-     "count": 3
+     "price": 39.14,
+     "count": 2
     }
    ],
    "market": 38.47,
-   "count": 3,
+   "count": 2,
    "last_seen": "2026-12-04"
   },
   {
@@ -1691,6 +1780,133 @@
    "last_seen": "2026-12-04"
   },
   {
+   "key": "bag|bashful|duckling|dust|jellycat|kid|medium|original|plush",
+   "tokens": [
+    "jellycat",
+    "bashful",
+    "duckling",
+    "plush",
+    "dust",
+    "bag",
+    "original",
+    "medium",
+    "kid"
+   ],
+   "title": "Jellycat Bashful Duckling Plush Toy NWT With Dust Bag Original Medium Kid Gift",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "price": 33.95,
+     "count": 3
+    }
+   ],
+   "market": 33.95,
+   "count": 3,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "angel|blind|box|cat|confirmed|life|mini|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "cat",
+    "life",
+    "series",
+    "mini",
+    "confirmed",
+    "blind",
+    "box"
+   ],
+   "title": "Sonny Angel Cat Life Series Mini Figures - Confirmed Blind Box Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-14",
+     "price": 16.12,
+     "count": 2
+    },
+    {
+     "date": "2026-11-15",
+     "price": 27.5,
+     "count": 1
+    },
+    {
+     "date": "2026-11-16",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-17",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-18",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-19",
+     "price": 37.45,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 38.89,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 33.72,
+     "count": 2
+    },
+    {
+     "date": "2026-11-25",
+     "price": 37.5,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 29.94,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 27.34,
+     "count": 2
+    },
+    {
+     "date": "2026-12-01",
+     "price": 38.89,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 38.9,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 27.34,
+     "count": 2
+    }
+   ],
+   "market": 33.72,
+   "count": 2,
+   "last_seen": "2026-12-04"
+  },
+  {
    "key": "advent|christmas|countdown|needoh|schylling|squishmas",
    "tokens": [
     "schylling",
@@ -1770,12 +1986,134 @@
     },
     {
      "date": "2026-12-04",
-     "price": 37.69,
-     "count": 5
+     "price": 37.79,
+     "count": 4
     }
    ],
    "market": 33.5,
-   "count": 5,
+   "count": 4,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "angel|blind|box|day|love|mini|rainy|series|sonny|toys",
+   "tokens": [
+    "sonny",
+    "angel",
+    "love",
+    "rainy",
+    "day",
+    "series",
+    "blind",
+    "box",
+    "mini",
+    "toys"
+   ],
+   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-16",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-17",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-18",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-19",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-20",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-21",
+     "price": 29.74,
+     "count": 1
+    },
+    {
+     "date": "2026-11-22",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-23",
+     "price": 31.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 31.49,
+     "count": 1
+    },
+    {
+     "date": "2026-11-25",
+     "price": 30.86,
+     "count": 2
+    },
+    {
+     "date": "2026-11-26",
+     "price": 27.49,
+     "count": 2
+    },
+    {
+     "date": "2026-11-27",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-28",
+     "price": 31.99,
+     "count": 2
+    },
+    {
+     "date": "2026-11-29",
+     "price": 29.98,
+     "count": 2
+    },
+    {
+     "date": "2026-11-30",
+     "price": 34.48,
+     "count": 2
+    },
+    {
+     "date": "2026-12-01",
+     "price": 36.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-02",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-03",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-04",
+     "price": 38.99,
+     "count": 1
+    }
+   ],
+   "market": 31.99,
+   "count": 1,
    "last_seen": "2026-12-04"
   },
   {
@@ -1966,11 +2304,11 @@
     {
      "date": "2026-12-04",
      "price": 32.74,
-     "count": 6
+     "count": 5
     }
    ],
    "market": 29.0,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-04"
   },
   {
@@ -2145,12 +2483,63 @@
     },
     {
      "date": "2026-12-04",
-     "price": 15.98,
+     "price": 24.98,
      "count": 3
     }
    ],
-   "market": 20.48,
+   "market": 23.48,
    "count": 3,
+   "last_seen": "2026-12-04"
+  },
+  {
+   "key": "board|game|hasbro|monopoly",
+   "tokens": [
+    "hasbro",
+    "monopoly",
+    "board",
+    "game"
+   ],
+   "title": "Hasbro Monopoly Pokemon Board Game",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-11-28",
+     "price": 22.82,
+     "count": 2
+    },
+    {
+     "date": "2026-11-29",
+     "price": 22.82,
+     "count": 2
+    },
+    {
+     "date": "2026-11-30",
+     "price": 22.82,
+     "count": 2
+    },
+    {
+     "date": "2026-12-01",
+     "price": 22.82,
+     "count": 2
+    },
+    {
+     "date": "2026-12-02",
+     "price": 21.66,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 22.82,
+     "count": 2
+    },
+    {
+     "date": "2026-12-04",
+     "price": 22.82,
+     "count": 2
+    }
+   ],
+   "market": 22.82,
+   "count": 2,
    "last_seen": "2026-12-04"
   },
   {
@@ -2280,11 +2669,11 @@
     {
      "date": "2026-12-04",
      "price": 20.0,
-     "count": 5
+     "count": 4
     }
    ],
    "market": 20.0,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-04"
   },
   {
@@ -2771,7 +3160,7 @@
     },
     {
      "date": "2026-12-04",
-     "price": 14.76,
+     "price": 15.33,
      "count": 4
     }
    ],
@@ -3117,102 +3506,6 @@
    "last_seen": "2026-12-03"
   },
   {
-   "key": "angel|blind|box|cat|confirmed|life|mini|series|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "cat",
-    "life",
-    "series",
-    "mini",
-    "confirmed",
-    "blind",
-    "box"
-   ],
-   "title": "Sonny Angel Cat Life Series Mini Figures - Confirmed Blind Box Figure",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 16.12,
-     "count": 2
-    },
-    {
-     "date": "2026-11-15",
-     "price": 27.5,
-     "count": 1
-    },
-    {
-     "date": "2026-11-16",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-17",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-18",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-19",
-     "price": 37.45,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 38.89,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 33.72,
-     "count": 2
-    },
-    {
-     "date": "2026-11-25",
-     "price": 37.5,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 29.94,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 27.34,
-     "count": 2
-    },
-    {
-     "date": "2026-12-01",
-     "price": 38.89,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 38.9,
-     "count": 3
-    }
-   ],
-   "market": 33.72,
-   "count": 3,
-   "last_seen": "2026-12-03"
-  },
-  {
    "key": "animal|dog|jellycat|medium|otto|plush|sausage|soft|toys",
    "tokens": [
     "jellycat",
@@ -3241,123 +3534,6 @@
    ],
    "market": 32.99,
    "count": 3,
-   "last_seen": "2026-12-03"
-  },
-  {
-   "key": "angel|blind|box|day|love|mini|rainy|series|sonny|toys",
-   "tokens": [
-    "sonny",
-    "angel",
-    "love",
-    "rainy",
-    "day",
-    "series",
-    "blind",
-    "box",
-    "mini",
-    "toys"
-   ],
-   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-16",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-17",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-18",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-19",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-20",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-21",
-     "price": 29.74,
-     "count": 1
-    },
-    {
-     "date": "2026-11-22",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-23",
-     "price": 31.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 31.49,
-     "count": 1
-    },
-    {
-     "date": "2026-11-25",
-     "price": 30.86,
-     "count": 2
-    },
-    {
-     "date": "2026-11-26",
-     "price": 27.49,
-     "count": 2
-    },
-    {
-     "date": "2026-11-27",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-28",
-     "price": 31.99,
-     "count": 2
-    },
-    {
-     "date": "2026-11-29",
-     "price": 29.98,
-     "count": 2
-    },
-    {
-     "date": "2026-11-30",
-     "price": 34.48,
-     "count": 2
-    },
-    {
-     "date": "2026-12-01",
-     "price": 36.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-02",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-03",
-     "price": 38.99,
-     "count": 1
-    }
-   ],
-   "market": 31.99,
-   "count": 1,
    "last_seen": "2026-12-03"
   },
   {
@@ -3438,52 +3614,6 @@
    ],
    "market": 27.0,
    "count": 3,
-   "last_seen": "2026-12-03"
-  },
-  {
-   "key": "board|game|hasbro|monopoly",
-   "tokens": [
-    "hasbro",
-    "monopoly",
-    "board",
-    "game"
-   ],
-   "title": "Hasbro Monopoly Pokemon Board Game",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-11-28",
-     "price": 22.82,
-     "count": 2
-    },
-    {
-     "date": "2026-11-29",
-     "price": 22.82,
-     "count": 2
-    },
-    {
-     "date": "2026-11-30",
-     "price": 22.82,
-     "count": 2
-    },
-    {
-     "date": "2026-12-01",
-     "price": 22.82,
-     "count": 2
-    },
-    {
-     "date": "2026-12-02",
-     "price": 21.66,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 22.82,
-     "count": 2
-    }
-   ],
-   "market": 22.82,
-   "count": 2,
    "last_seen": "2026-12-03"
   },
   {
@@ -3715,67 +3845,6 @@
    "market": 19.49,
    "count": 3,
    "last_seen": "2026-12-02"
-  },
-  {
-   "key": "advent|calendar|needoh|schylling",
-   "tokens": [
-    "schylling",
-    "needoh",
-    "advent",
-    "calendar"
-   ],
-   "title": "Schylling NeeDoh Advent Calendar",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-20",
-     "price": 99.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 95.0,
-     "count": 4
-    },
-    {
-     "date": "2026-11-22",
-     "price": 99.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-24",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 89.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-26",
-     "price": 90.0,
-     "count": 4
-    },
-    {
-     "date": "2026-11-27",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 90.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 90.0,
-     "count": 3
-    }
-   ],
-   "market": 90.0,
-   "count": 3,
-   "last_seen": "2026-12-01"
   },
   {
    "key": "doll|labubu|love|mart|mini|monsters|pendant|pin|plush|pop|series|vinyl",
