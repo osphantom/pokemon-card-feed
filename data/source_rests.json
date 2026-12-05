@@ -2,5 +2,17 @@
  "reddit-deals": {
   "failures": 62,
   "until": "2026-12-06T01:15:32Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-05T21:30:37Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-05T21:30:37Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-05T21:30:37Z"
  }
 }
