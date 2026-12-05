@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "2c10e8c61d1b"
+   "hash": "332e1f2af108"
   }
  },
  "initialized": true,
@@ -57,6 +57,7 @@
   "0138043beb69d7",
   "018020cde51267",
   "019ec313582fbe",
+  "025e30b8c7c051",
   "02a297260f44aa",
   "02c181fa1324c8",
   "040493920a9d53",
@@ -208,6 +209,7 @@
   "3b9d61966b25b6",
   "3cf03853cca86b",
   "3d6644390f66a0",
+  "3dc522f4e91f13",
   "3e333299ee3d08",
   "3e5c78617ea9f7",
   "3f5b356c2ff730",
@@ -262,6 +264,7 @@
   "5991cedf53f5b5",
   "59d87e1207258f",
   "5ade792349c7fb",
+  "5bad35bede3564",
   "5bb927f61a67bd",
   "5beedb40f21810",
   "5bf148b8493eca",
@@ -530,6 +533,7 @@
   "c504e8c95691b8",
   "c662ffb5be2d4e",
   "c68d527457d611",
+  "c6f557c6b67ca5",
   "c71d6b5b4e09ca",
   "c76d327cf07a63",
   "c77c5daac82b93",
@@ -1474,7 +1478,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-05T13:11:51Z",
+ "costco_checked_at": "2026-12-05T17:55:33Z",
  "promos_checked_at": "2026-12-05T13:11:51Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.56,
@@ -1499,7 +1503,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-05T13:11:51Z",
+ "sams_checked_at": "2026-12-05T17:55:33Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1607,7 +1611,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-05T13:11:51Z",
- "upc_checked_at": "2026-12-05T13:11:51Z",
+ "upc_checked_at": "2026-12-05T17:55:33Z",
  "price_seen": {
   "704144": 260.16,
   "704191": 325.72,
@@ -1688,6 +1692,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-05T03:11:17Z",
+ "restockd_checked_at": "2026-12-05T17:55:33Z",
  "restockd_seen": true
 }

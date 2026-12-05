@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:00:32Z",
+ "generated_at": "2026-12-05T17:45:30Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -35,7 +35,7 @@
    "url": "https://www.tcgplayer.com/product/709724/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-display",
    "catalog": 595.21,
    "verified": false,
-   "count": 0
+   "count": 1
   },
   {
    "game": "Magic",
@@ -113,7 +113,7 @@
    "url": "https://www.tcgplayer.com/product/694826/yugioh-magnificent-monsters-magnificent-monsters-display",
    "catalog": 212.32,
    "verified": true,
-   "count": 36
+   "count": 35
   },
   {
    "game": "Magic",
@@ -308,7 +308,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 175.61,
    "verified": true,
-   "count": 23
+   "count": 24
   },
   {
    "game": "Magic",
@@ -327,7 +327,7 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Maestros Display",
    "set": "Magnificent Maestros",
-   "market": 177.0,
+   "market": 174.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -496,14 +496,14 @@
    "game": "Magic",
    "name": "Star Trek - Play Booster Display",
    "set": "Star Trek",
-   "market": 129.99,
+   "market": 120.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706138/magic-star-trek-star-trek-play-booster-display",
    "catalog": 111.36,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Magic",
@@ -704,7 +704,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 72.99,
+   "market": 71.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -808,14 +808,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 53.99,
+   "market": 57.29,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 52.54,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "Yu-Gi-Oh",
@@ -847,14 +847,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 56.95,
+   "market": 60.92,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 46.36,
    "verified": true,
-   "count": 16
+   "count": 14
   },
   {
    "game": "Magic",
@@ -867,7 +867,7 @@
    "url": "https://www.tcgplayer.com/product/706150/magic-star-trek-star-trek-bundle",
    "catalog": 43.39,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Yu-Gi-Oh",
@@ -880,7 +880,7 @@
    "url": "https://www.tcgplayer.com/product/713238/yugioh-glorious-victors-glorious-victors-booster-box-1st-edition",
    "catalog": 42.11,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "One Piece",
@@ -925,7 +925,7 @@
    "game": "Magic",
    "name": "Star Trek - Collector Booster Pack",
    "set": "Star Trek",
-   "market": 42.99,
+   "market": 42.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -938,7 +938,7 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 34.69,
+   "market": 34.95,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
@@ -971,20 +971,20 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 33.54,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Magic",
    "name": "Mystery Booster Commander Edition - Booster Pack",
    "set": "Mystery Booster Commander Edition",
-   "market": 46.9,
+   "market": 45.9,
    "release": "2026-10-24",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/709720/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-pack",
    "catalog": 33.37,
    "verified": true,
-   "count": 6
+   "count": 7
   },
   {
    "game": "Lorcana",
@@ -1055,14 +1055,14 @@
    "game": "Digimon",
    "name": "Yukinamon Starter Deck",
    "set": "Starter Deck 26: Yukinamon",
-   "market": 34.99,
+   "market": 40.0,
    "release": "2026-12-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/730026/digimon-card-game-starter-deck-26-yukinamon-yukinamon-starter-deck",
    "catalog": 22.39,
    "verified": true,
-   "count": 5
+   "count": 4
   },
   {
    "game": "Lorcana",
@@ -1159,14 +1159,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Glorious Victors Booster Pack [1st Edition]",
    "set": "Glorious Victors",
-   "market": 59.95,
+   "market": 8.53,
    "release": "2026-12-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/713237/yugioh-glorious-victors-glorious-victors-booster-pack-1st-edition",
    "catalog": 8.53,
-   "verified": true,
-   "count": 3
+   "verified": false,
+   "count": 2
   },
   {
    "game": "Yu-Gi-Oh",
@@ -1192,7 +1192,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.34,
    "verified": true,
-   "count": 28
+   "count": 29
   },
   {
    "game": "One Piece",
@@ -1302,14 +1302,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Winterspell Booster Box",
    "set": "Winterspell",
-   "market": 107.99,
+   "market": 109.99,
    "release": "2026-02-20",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/664819/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-box",
    "catalog": 223.3,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -1348,7 +1348,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 188.34,
    "verified": true,
-   "count": 21
+   "count": 20
   },
   {
    "game": "Riftbound",
@@ -1387,7 +1387,7 @@
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 158.81,
    "verified": true,
-   "count": 25
+   "count": 26
   },
   {
    "game": "Lorcana",
@@ -1562,7 +1562,7 @@
    "game": "Gundam",
    "name": "Eternal Nexus Booster Box",
    "set": "Eternal Nexus",
-   "market": 105.0,
+   "market": 99.0,
    "release": null,
    "presale": false,
    "current": false,
@@ -1588,7 +1588,7 @@
    "game": "Gundam",
    "name": "Stardust Trails Booster Box",
    "set": "Stardust Trails",
-   "market": 84.99,
+   "market": 89.99,
    "release": null,
    "presale": false,
    "current": false,
@@ -2024,7 +2024,7 @@
    "url": "https://www.tcgplayer.com/product/704897/one-piece-card-game-st-36-starter-deck-36-yellow-eustasscaptainkid-starter-deck-36-yellow-eustass”captain”kid",
    "catalog": 14.6,
    "verified": true,
-   "count": 29
+   "count": 30
   },
   {
    "game": "One Piece",
@@ -2037,7 +2037,7 @@
    "url": "https://www.tcgplayer.com/product/704894/one-piece-card-game-st-35-starter-deck-35-red-black-sabo-starter-deck-35-red-black-sabo",
    "catalog": 14.36,
    "verified": true,
-   "count": 43
+   "count": 42
   },
   {
    "game": "Lorcana",
@@ -2063,7 +2063,7 @@
    "url": "https://www.tcgplayer.com/product/682038/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-2-player-starter-set",
    "catalog": 12.53,
    "verified": true,
-   "count": 3
+   "count": 4
   },
   {
    "game": "Lorcana",
@@ -2134,7 +2134,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Winterspell Booster Pack",
    "set": "Winterspell",
-   "market": 18.0,
+   "market": 12.99,
    "release": "2026-02-20",
    "presale": false,
    "current": false,

@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "title": "What Pokémon restocked this week (Nov 28 to Dec 5, 2026)",
+   "link": "https://pokerestockapp.com/pokemon/this-week/",
+   "source": "PokeRestock",
+   "source_id": "pokerestock-news",
+   "publisher": "",
+   "published": "2026-12-05T14:19:37Z",
+   "category": "restocks",
+   "stores": [],
+   "hot": false,
+   "id": "5bad35bede3564",
+   "first_seen": "2026-12-05T17:45:30Z"
+  },
+  {
+   "title": "Pokémon TCG 30th Celebration Tins With Sylveon ex and Greninja ex Promos Launched Dec. 4, 2026",
+   "link": "https://pokerestockapp.com/pokemon/news/30th-celebration-tins-sylveon-ex-greninja-ex-dec-4-2026/",
+   "source": "PokeRestock",
+   "source_id": "pokerestock-news",
+   "publisher": "",
+   "published": "2026-12-05T05:41:19Z",
+   "category": "promos",
+   "stores": [],
+   "hot": false,
+   "id": "c6f557c6b67ca5",
+   "first_seen": "2026-12-05T17:45:30Z"
+  },
+  {
    "title": "Standard - Absol Z",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbmZ3RFlIcGphdE9NLURwTlhiMzl5M2lmSC0tYUdkVEVTaVJJUHpVMVlFcUxLekV5dEtOMHcxX0VEUGJ0ck5LR1Y2czR4SnZhWXlsRE5yMTVWQlJ3SVdwNWJoNlc3Q28?oc=5",
    "source": "PokeBeach",
@@ -146,6 +172,21 @@
    "first_seen": "2026-12-04T16:48:08Z"
   },
   {
+   "title": "Magic: The Gathering Nauctis The Sunken Realm Booster Display Box preorders are on sale at Amazon — save over 10%",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0dsOE01ZTEzdFRWc0JXSHhyMVhEbldjbk1xcE0wZHNmVmc1MWxZUjl1WUpnQzc0T0YzTXFZYmxLcjFHcUZIODRkN1g2UGlZSWZabWdoN1IwcVlESS1hQ1JBVzlsMzhza2ZVUkxnSDY3LW53LThtZFJVYWhIUFJxS0NSSFJnSkhVaEoteS1fQnJ6Tmo2WUFqYQ?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "Yahoo",
+   "published": "2026-12-04T14:15:59Z",
+   "category": "preorders",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "3dc522f4e91f13",
+   "first_seen": "2026-12-05T17:45:30Z"
+  },
+  {
    "title": "Last chance to celebrate 30 years of Pokémon? December's final TCG releases collectors shouldn't miss",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZUJHR04zOXVUM0tmb2taR0lqcWxINzRjSmswNzJkbzA5UUZhRXhKRENjQWxGTUpwWU0tSUQwRTRadDg3RVNDZ3hnUzZxMWw2dTJSRmJHTVhFd1Awbnc3dEticWM4SHNXRDYwWVNtYURiUnNSMk1uYnE4VU5QRmZfZUVoUDExM3dvN0FKZDI5ZHNkazVmYTBlcTlDM2oyanZ4T2t3aXY5LXl4ajFXZGdfSXljVllObUtYbDBmZkg2ZFhCbXFsZkRTNTFySzYyQzRNc19HcUQxaGtZOWZwMC1NUzBfNVJlY0lmVmpCLVR1YVRKb1NUUlBteEtBNTlvUXA0X3pjTF83eEgxb2JMZlHSAZMCQVVfeXFMUEp0SWJsaEtKUGhmdHFfVlFXWC11YlVYQ2hCcVZuV1Q4eF9sbEhsVzhMNlZNbDczLVhKNmw2MElna1lkaUpjd1BRX28yZE8ya0U5d0pxTDVadU9DczVYNU9OTkNCN1RIWFBlUlJ4eEREajZaM2Ywb2liZ1FuMlpOLVZqX3lfS0trWjFObWQyWTJyU2ZRXzF0UmswUmVIT3NZMk9JWHYtOXlQS0NKcWVlOXNJYVgyYnA3b3NOUmRGY0liUWNrR1l6RGx0N2pUWG9PSGY4cm5pNnpuajZzZ0dIVUxlYzYxUmU1Y1pvTHM2dFZiRzZndm0tV0N1S3NFVnpiMHVPVXREWGZBS01JZW9TNkJ0MmM?oc=5",
    "source": "Google News: releases",
@@ -198,6 +239,19 @@
    "hot": false,
    "id": "5ccab669d24bf6",
    "first_seen": "2026-12-04T15:57:09Z"
+  },
+  {
+   "title": "Disney Lorcana Cards: Booster Boxes, Packs and Where to Buy",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzV0M4MmlPd2picE0tRktsTmFLX001S295WWJaS0tiVGpBbHB1Z3VGR1g2MGY3bnBCUHRVeEV5X2R3NTRxQ0ZOaC0tc0JtSlNGc0tFUHo1aV9qcXVCZnc?oc=5",
+   "source": "Google News: Lorcana",
+   "source_id": "gn-lorcana",
+   "publisher": "GamesHub",
+   "published": "2026-12-04T11:36:15Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "025e30b8c7c051",
+   "first_seen": "2026-12-05T17:45:30Z"
   },
   {
    "title": "Pokémon TCG Valentine's Box Arrives Jan. 15, 2027, With 20 Collect & Share Booster Packs",
@@ -6718,45 +6772,6 @@
    ],
    "hot": false,
    "id": "06f979c49cf0ef",
-   "first_seen": "2026-11-08T17:32:32Z"
-  },
-  {
-   "title": "Delightful TCG Ranks 7 Stores for Pokemon Singles in 2026",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUGJvdFpiMWJWd1BQT1ZOY19GTEZYSzAzaU5EOGlLS3ZOVTNfOGV3S3FYYTNQWTRzUFhqQlRRcnJZVUZsUTNQM2Z4N19EbV8tZTZBN3V0ai02dldneGYxaVRHZ2pXWEVLd0R0Rmp4ZmtsWVViZDVMaGIyQUFWckg1YzlLcm55NTcxTmowWU9fUnJERC1sTmdPNg?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "openPR.com",
-   "published": "2026-11-05T15:50:04Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "fedca7e46f4feb",
-   "first_seen": "2026-11-08T17:32:32Z"
-  },
-  {
-   "title": "Pokémon TCG Delta Reign preorders delayed over checkout bug",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQckNzZ0FnVUVmY1R2QUVUa25Sbjk3Ymo4Z09RS3RrMHB4dzNmX3BvV0tyNEwwWHhVeTRNMk5LYks3NU1lZHJwd3ZKbEY4VzVvMk9sSFpTU0JEZHdBSFBKZGE4OFItaWVJSVB5Umx4RjBlNlgwenB2SHJuVzQzV3NacklfbEo?oc=5",
-   "source": "Google News: preorders",
-   "source_id": "gn-preorder",
-   "publisher": "Wargamer",
-   "published": "2026-11-05T15:12:03Z",
-   "category": "preorders",
-   "stores": [],
-   "hot": false,
-   "id": "3631ba2115cb50",
-   "first_seen": "2026-11-08T17:32:32Z"
-  },
-  {
-   "title": "Pokemon cards can now be delivered in 15 minutes with massive discounts on rare cards",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUZZYUV1SEtWZk5BS1dIMTVheDlOUjdxcG5wdFRfeG9Zam9OS3Q1d1NHWGNrWFQyYUpPc1k2NzdOR2VQSjFQZ2Rsd1liNHpPMU1GdmRjLWNkdDBwelJmRmFRbldBTWRISklrdE9jUGZob3I5cEdNaDgyQ3VUYTFVempmUTdMV3A5cWwxeFBzcjRMM2lCb2hQWVBJTzdLNHBLdDlCSVlYUko3Ymhvb0VHNkhqQ1hKV0dTbWJicGdaeEZydmVx?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "Dexerto",
-   "published": "2026-11-05T14:54:22Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "a55749d78b954f",
    "first_seen": "2026-11-08T17:32:32Z"
   }
  ]
