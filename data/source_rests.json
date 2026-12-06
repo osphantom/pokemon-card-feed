@@ -6,9 +6,5 @@
  "gn-release": {
   "failures": 2,
   "until": "2026-12-06T23:15:31Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-06T22:45:31Z"
  }
 }
