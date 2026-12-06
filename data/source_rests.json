@@ -2,5 +2,9 @@
  "reddit-deals": {
   "failures": 63,
   "until": "2026-12-06T07:15:39Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-06T05:15:34Z"
  }
 }
