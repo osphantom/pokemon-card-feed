@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:45:30Z",
+ "generated_at": "2026-12-06T17:40:13Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -106,7 +106,7 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Monsters Display",
    "set": "Magnificent Monsters",
-   "market": 229.99,
+   "market": 245.0,
    "release": "2026-09-04",
    "presale": false,
    "current": true,
@@ -308,7 +308,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 175.01,
    "verified": true,
-   "count": 23
+   "count": 24
   },
   {
    "game": "Magic",
@@ -418,7 +418,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Hyperia City Booster Box",
    "set": "Hyperia City",
-   "market": 64.67,
+   "market": 60.0,
    "release": "2026-10-23",
    "presale": false,
    "current": true,
@@ -743,14 +743,14 @@
    "game": "Star Wars Unlimited",
    "name": "Homeworlds - Booster Display",
    "set": "Homeworlds",
-   "market": 69.99,
+   "market": 74.89,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/710961/star-wars-unlimited-homeworlds-homeworlds-booster-display",
    "catalog": 60.34,
    "verified": true,
-   "count": 10
+   "count": 9
   },
   {
    "game": "Magic",
@@ -815,7 +815,7 @@
    "url": "https://www.tcgplayer.com/product/711263/yugioh-beyond-the-brave-beyond-the-brave-booster-box-1st-edition",
    "catalog": 48.81,
    "verified": true,
-   "count": 32
+   "count": 33
   },
   {
    "game": "Magic",
@@ -841,7 +841,7 @@
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 45.37,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Magic",
@@ -873,14 +873,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Glorious Victors Booster Box [1st Edition]",
    "set": "Glorious Victors",
-   "market": 59.88,
+   "market": 60.99,
    "release": "2026-12-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/713238/yugioh-glorious-victors-glorious-victors-booster-box-1st-edition",
    "catalog": 39.96,
    "verified": true,
-   "count": 8
+   "count": 7
   },
   {
    "game": "One Piece",
@@ -919,20 +919,20 @@
    "url": "https://www.tcgplayer.com/product/706141/magic-star-trek-star-trek-collector-booster-pack",
    "catalog": 39.02,
    "verified": true,
-   "count": 38
+   "count": 37
   },
   {
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 34.95,
+   "market": 36.99,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 35.78,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "Riftbound",
@@ -971,7 +971,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 33.95,
    "verified": true,
-   "count": 16
+   "count": 17
   },
   {
    "game": "Lorcana",
@@ -1556,7 +1556,7 @@
    "url": "https://www.tcgplayer.com/product/710652/gundam-card-game-stardust-trails-stardust-trails-booster-box",
    "catalog": 86.73,
    "verified": true,
-   "count": 16
+   "count": 15
   },
   {
    "game": "Star Wars Unlimited",
@@ -2115,7 +2115,7 @@
    "url": "https://www.tcgplayer.com/product/664821/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-pack",
    "catalog": 10.6,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Gundam",
@@ -2180,7 +2180,7 @@
    "url": "https://www.tcgplayer.com/product/678167/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-pack",
    "catalog": 8.92,
    "verified": true,
-   "count": 25
+   "count": 24
   },
   {
    "game": "Lorcana",
