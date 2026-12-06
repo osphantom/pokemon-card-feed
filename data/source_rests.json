@@ -3,8 +3,8 @@
   "failures": 65,
   "until": "2026-12-06T23:40:13Z"
  },
- "gn-release": {
-  "failures": 2,
+ "gn-swu": {
+  "failures": 1,
   "until": "2026-12-06T23:15:31Z"
  }
 }
