@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:26:54Z",
+ "generated_at": "2026-12-07T20:30:33Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -376,11 +376,101 @@
     },
     {
      "date": "2026-12-07",
-     "price": 134.99,
+     "price": 132.25,
      "count": 3
     }
    ],
    "market": 132.25,
+   "count": 3,
+   "last_seen": "2026-12-07"
+  },
+  {
+   "key": "amuseable|blue|christmas|jellycat|large|retired|spruce|tree",
+   "tokens": [
+    "jellycat",
+    "large",
+    "amuseable",
+    "blue",
+    "spruce",
+    "christmas",
+    "tree",
+    "retired"
+   ],
+   "title": "Jellycat LARGE Amuseable Blue Spruce Christmas Tree 18\"-Retired",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-14",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-15",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-16",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-17",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 120.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 110.0,
+     "count": 3
+    }
+   ],
+   "market": 120.0,
    "count": 3,
    "last_seen": "2026-12-07"
   },
@@ -415,11 +505,11 @@
     {
      "date": "2026-12-07",
      "price": 100.0,
-     "count": 6
+     "count": 5
     }
    ],
    "market": 106.59,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-07"
   },
   {
@@ -534,12 +624,12 @@
     },
     {
      "date": "2026-12-07",
-     "price": 95.0,
-     "count": 6
+     "price": 99.0,
+     "count": 5
     }
    ],
    "market": 99.0,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-07"
   },
   {
@@ -730,7 +820,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 9 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 8 (2023) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -1401,6 +1491,131 @@
    "last_seen": "2026-12-07"
   },
   {
+   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
+   "tokens": [
+    "opening",
+    "scene",
+    "mug",
+    "oz",
+    "gengar",
+    "nidorino",
+    "retro",
+    "center"
+   ],
+   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-12",
+     "price": 58.33,
+     "count": 4
+    },
+    {
+     "date": "2026-11-13",
+     "price": 57.67,
+     "count": 3
+    },
+    {
+     "date": "2026-11-14",
+     "price": 58.33,
+     "count": 4
+    },
+    {
+     "date": "2026-11-15",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-16",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-17",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-18",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-19",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-20",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 50.0,
+     "count": 3
+    }
+   ],
+   "market": 50.0,
+   "count": 3,
+   "last_seen": "2026-12-07"
+  },
+  {
    "key": "controller|garden|nano|pikachu|powera|switch|wireless",
    "tokens": [
     "powera",
@@ -1561,12 +1776,12 @@
     },
     {
      "date": "2026-12-07",
-     "price": 38.97,
-     "count": 3
+     "price": 39.14,
+     "count": 2
     }
    ],
    "market": 38.97,
-   "count": 3,
+   "count": 2,
    "last_seen": "2026-12-07"
   },
   {
@@ -2228,148 +2443,11 @@
     },
     {
      "date": "2026-12-07",
-     "price": 25.7,
-     "count": 4
+     "price": 27.4,
+     "count": 3
     }
    ],
    "market": 27.5,
-   "count": 4,
-   "last_seen": "2026-12-07"
-  },
-  {
-   "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
-   "tokens": [
-    "pop",
-    "mart",
-    "mega",
-    "space",
-    "molly",
-    "series",
-    "blind",
-    "box",
-    "confirmed",
-    "doll"
-   ],
-   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "price": 14.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-16",
-     "price": 14.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-17",
-     "price": 23.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 23.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-19",
-     "price": 22.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 16.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 15.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 15.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 63.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 63.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 17.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 24.98,
-     "count": 3
-    }
-   ],
-   "market": 22.98,
    "count": 3,
    "last_seen": "2026-12-07"
   },
@@ -2702,7 +2780,7 @@
     },
     {
      "date": "2026-12-07",
-     "price": 19.49,
+     "price": 19.99,
      "count": 4
     }
    ],
@@ -2860,6 +2938,143 @@
    "last_seen": "2026-12-07"
   },
   {
+   "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
+   "tokens": [
+    "pop",
+    "mart",
+    "mega",
+    "space",
+    "molly",
+    "series",
+    "blind",
+    "box",
+    "confirmed",
+    "doll"
+   ],
+   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 14.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-16",
+     "price": 14.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-17",
+     "price": 23.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-18",
+     "price": 23.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-19",
+     "price": 22.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 16.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 15.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 15.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 63.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 63.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 17.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 15.98,
+     "count": 3
+    }
+   ],
+   "market": 17.99,
+   "count": 3,
+   "last_seen": "2026-12-07"
+  },
+  {
    "key": "30th|anniversary|bottle|mystery|target|type|water",
    "tokens": [
     "target",
@@ -2870,7 +3085,7 @@
     "30th",
     "anniversary"
    ],
-   "title": "Pokemon X Target Mystery Water Type Pokemon Bottle 30th Anniversary (SEALED)",
+   "title": "Pokemon X Target Mystery Water Type Pokemon Bottle 30th Anniversary - Sealed",
    "ship": "pack",
    "history": [
     {
@@ -3132,7 +3347,7 @@
     },
     {
      "date": "2026-12-07",
-     "price": 14.34,
+     "price": 15.33,
      "count": 2
     }
    ],
@@ -3235,126 +3450,6 @@
     }
    ],
    "market": 98.99,
-   "count": 3,
-   "last_seen": "2026-12-06"
-  },
-  {
-   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
-   "tokens": [
-    "opening",
-    "scene",
-    "mug",
-    "oz",
-    "gengar",
-    "nidorino",
-    "retro",
-    "center"
-   ],
-   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-12",
-     "price": 58.33,
-     "count": 4
-    },
-    {
-     "date": "2026-11-13",
-     "price": 57.67,
-     "count": 3
-    },
-    {
-     "date": "2026-11-14",
-     "price": 58.33,
-     "count": 4
-    },
-    {
-     "date": "2026-11-15",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-16",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-17",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-18",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-19",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-20",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 50.0,
-     "count": 3
-    }
-   ],
-   "market": 50.0,
    "count": 3,
    "last_seen": "2026-12-06"
   },
@@ -5008,91 +5103,6 @@
    "market": 19.98,
    "count": 3,
    "last_seen": "2026-11-29"
-  },
-  {
-   "key": "amuseable|blue|christmas|jellycat|large|retired|spruce|tree",
-   "tokens": [
-    "jellycat",
-    "large",
-    "amuseable",
-    "blue",
-    "spruce",
-    "christmas",
-    "tree",
-    "retired"
-   ],
-   "title": "Jellycat LARGE Amuseable Blue Spruce Christmas Tree 18\"-Retired",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-15",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-16",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-17",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 120.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 120.0,
-     "count": 3
-    }
-   ],
-   "market": 120.0,
-   "count": 3,
-   "last_seen": "2026-11-28"
   },
   {
    "key": "advent|calendar|doh|nee|needoh|schylling",
