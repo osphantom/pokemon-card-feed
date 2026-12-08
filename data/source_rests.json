@@ -6,13 +6,5 @@
  "gn-swu": {
   "failures": 2,
   "until": "2026-12-08T06:15:35Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-08T06:00:33Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-08T06:00:33Z"
  }
 }
