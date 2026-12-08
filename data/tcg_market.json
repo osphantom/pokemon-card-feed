@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:11:49Z",
+ "generated_at": "2026-12-08T19:15:31Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -67,14 +67,14 @@
    "game": "Magic",
    "name": "Star Trek - Collector Booster Display",
    "set": "Star Trek",
-   "market": 419.99,
+   "market": 402.57,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706142/magic-star-trek-star-trek-collector-booster-display",
    "catalog": 402.57,
-   "verified": true,
-   "count": 3
+   "verified": false,
+   "count": 2
   },
   {
    "game": "Lorcana",
@@ -321,7 +321,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 176.86,
    "verified": true,
-   "count": 23
+   "count": 24
   },
   {
    "game": "Magic",
@@ -587,14 +587,14 @@
    "game": "Digimon",
    "name": "Chivalrous XIII - Booster Box",
    "set": "Chivalrous XIII",
-   "market": 109.99,
+   "market": 102.5,
    "release": "2026-10-02",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/711381/digimon-card-game-chivalrous-xiii-chivalrous-xiii-booster-box",
    "catalog": 88.36,
    "verified": true,
-   "count": 5
+   "count": 4
   },
   {
    "game": "Magic",
@@ -691,14 +691,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 75.0,
+   "market": 80.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 73.32,
    "verified": true,
-   "count": 13
+   "count": 11
   },
   {
    "game": "Magic",
@@ -808,7 +808,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 54.99,
+   "market": 55.07,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -873,14 +873,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 51.99,
+   "market": 56.95,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 44.67,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "One Piece",
@@ -1016,14 +1016,14 @@
    "game": "One Piece",
    "name": "Double Pack Set Vol. 13",
    "set": "OP18: The Dominance of God",
-   "market": 39.0,
+   "market": 36.0,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13",
    "catalog": 23.17,
    "verified": true,
-   "count": 4
+   "count": 5
   },
   {
    "game": "Star Wars Unlimited",
@@ -1140,7 +1140,7 @@
    "url": "https://www.tcgplayer.com/product/714848/digimon-card-game-ignition-of-x-ignition-of-x-booster-pack",
    "catalog": 9.99,
    "verified": false,
-   "count": 1
+   "count": 2
   },
   {
    "game": "Gundam",
@@ -1205,7 +1205,7 @@
    "url": "https://www.tcgplayer.com/product/645298/lorcana-tcg-fabled-disney-lorcana-fabled-booster-box",
    "catalog": 802.43,
    "verified": true,
-   "count": 15
+   "count": 14
   },
   {
    "game": "Riftbound",
@@ -1263,7 +1263,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Box",
    "set": "Whispers in the Well",
-   "market": 235.0,
+   "market": 230.0,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
@@ -1315,14 +1315,14 @@
    "game": "One Piece",
    "name": "The Dominance of God Booster Box",
    "set": "OP18: The Dominance of God",
-   "market": 72.98,
+   "market": 79.99,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 199.09,
    "verified": true,
-   "count": 17
+   "count": 20
   },
   {
    "game": "Gundam",
@@ -1335,7 +1335,7 @@
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 164.05,
    "verified": true,
-   "count": 27
+   "count": 26
   },
   {
    "game": "Riftbound",
@@ -1465,7 +1465,7 @@
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 102.01,
    "verified": true,
-   "count": 24
+   "count": 22
   },
   {
    "game": "Digimon",
@@ -1517,7 +1517,7 @@
    "url": "https://www.tcgplayer.com/product/711365/riftbound-league-of-legends-trading-card-game-radiance-radiance-booster-display",
    "catalog": 93.66,
    "verified": true,
-   "count": 37
+   "count": 38
   },
   {
    "game": "Riftbound",
@@ -1673,7 +1673,7 @@
    "url": "https://www.tcgplayer.com/product/735337/magic-star-trek-star-trek-collector-booster-omega-pack",
    "catalog": 62.11,
    "verified": true,
-   "count": 10
+   "count": 11
   },
   {
    "game": "Lorcana",
@@ -1855,7 +1855,7 @@
    "url": "https://www.tcgplayer.com/product/649927/lorcana-tcg-fabled-disney-lorcana-fabled-booster-pack",
    "catalog": 29.6,
    "verified": true,
-   "count": 20
+   "count": 18
   },
   {
    "game": "Gundam",
@@ -1991,7 +1991,7 @@
    "game": "One Piece",
    "name": "Starter Deck 35: RED/BLACK Sabo",
    "set": "ST-35: Starter Deck 35 RED/BLACK Sabo",
-   "market": 9.99,
+   "market": 10.0,
    "release": null,
    "presale": false,
    "current": false,
@@ -2011,7 +2011,7 @@
    "url": "https://www.tcgplayer.com/product/704897/one-piece-card-game-st-36-starter-deck-36-yellow-eustasscaptainkid-starter-deck-36-yellow-eustass”captain”kid",
    "catalog": 14.55,
    "verified": true,
-   "count": 29
+   "count": 30
   },
   {
    "game": "Lorcana",
@@ -2037,7 +2037,7 @@
    "url": "https://www.tcgplayer.com/product/682038/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-2-player-starter-set",
    "catalog": 12.49,
    "verified": true,
-   "count": 3
+   "count": 4
   },
   {
    "game": "Gundam",
