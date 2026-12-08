@@ -7,8 +7,12 @@
   "failures": 2,
   "until": "2026-12-08T06:15:35Z"
  },
- "gn-onepiece": {
+ "gn-lorcana": {
   "failures": 1,
-  "until": "2026-12-08T05:45:35Z"
+  "until": "2026-12-08T06:00:33Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-08T06:00:33Z"
  }
 }
