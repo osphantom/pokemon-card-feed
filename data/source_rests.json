@@ -10,5 +10,9 @@
  "gn-onepiece": {
   "failures": 2,
   "until": "2026-12-08T03:45:42Z"
+ },
+ "gn-pokeguardian": {
+  "failures": 1,
+  "until": "2026-12-08T03:45:33Z"
  }
 }
