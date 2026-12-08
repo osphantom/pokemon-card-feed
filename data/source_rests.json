@@ -3,16 +3,8 @@
   "failures": 69,
   "until": "2026-12-08T05:00:33Z"
  },
- "gn-market": {
-  "failures": 2,
-  "until": "2026-12-08T03:45:42Z"
- },
- "gn-onepiece": {
-  "failures": 2,
-  "until": "2026-12-08T03:45:42Z"
- },
- "gn-pokeguardian": {
+ "gn-swu": {
   "failures": 1,
-  "until": "2026-12-08T03:45:33Z"
+  "until": "2026-12-08T04:00:34Z"
  }
 }
