@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "title": "Best Pokémon TCG Black Friday Deal: Grab a 30th Celebration Ultra-Premium Collection for under $310 at Walmart",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0RlVzN2emRMV0lXaUpOanB1cDZwUDU0SWNNLUNrN3J2dWFBWTlaVW9XZEJnYk5ZODlDMEQ4SFJiRUppZXFydkFFSmJ3VHpTb1RtcnU0cVliNnBVR3ZsM3YwRURxYk9MNVc3NFVKek9NaVlxNnFaU3NQQzZGRzhlNmY4eTNNbUtoTWZB?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Mashable",
+   "published": "2026-12-08T19:36:21Z",
+   "category": "deals",
+   "stores": [
+    "Walmart"
+   ],
+   "hot": false,
+   "id": "aa9b103d4f5a4a",
+   "first_seen": "2026-12-08T20:15:32Z"
+  },
+  {
    "title": "Star Wars x Magic: The Gathering Trading Card Game Collab Will Release in 2027",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVy1JaTBvaTdxYU9xR1c4cEtkdFFXVHRORXFpaEVlOW1rbnlvOEl5NVBPWlBzRjVlR09IcGFXNVg0TDlSd1dCZDZ4cmVXdkNaRUZGZU9UaklQbWJ3VWZ5WkFyeVRhb0ltYWZiUjR0NXFzbGxBZDViOU9UWkRaMkp0N0JxQVNVa0kyaDJzQXRONGpVWlF4ZmlZYlRVNUNCYmwtdDRrN1lSTXBGY25MN3NBb29vNmFnS3M?oc=5",
    "source": "Google News: Magic TCG",
@@ -92,6 +107,19 @@
    "hot": false,
    "id": "a2a0d4bef39ffd",
    "first_seen": "2026-12-08T16:30:34Z"
+  },
+  {
+   "title": "Pokémon: Wild Card Second Teaser Trailer Highlights Mikiya, Mimikyu, and TCG Battles",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa1pQNkZsbloyb3VmSURYZUFXNW42TTdhTGhsUjQ0Q1QzLUNkbHVXb1BYX2ZvaEM0NjRma1JzR0s1SkZLRkZtdUlKMjR6NkprRGVmeml4TE1GYzNMY1c0Tkd5X2RIRHRuVFV1bFFQOGZobVJTUFFBV2ZPcjRJdHBPdzRBejB2ODcyOXc?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Noisy Pixel",
+   "published": "2026-12-08T14:12:46Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "5e60f120a54b1a",
+   "first_seen": "2026-12-08T20:15:32Z"
   },
   {
    "title": "Best Pokémon TCG deal: 30th Celebration ETB is now over 50% off at Walmart",
@@ -6520,36 +6548,6 @@
    "hot": false,
    "id": "e12e1de427cfae",
    "first_seen": "2026-11-14T10:15:30Z"
-  },
-  {
-   "title": "Sam's Club 30th Celebration Mini Tins",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hMVFZMkdsSTZ6NThwYVlnSGJQUHE1T3Z1T2UtbEo3ZUduUUwxN29vVFNra1FzSUNvdzViT0FHYVVxLXpEeEpDU1RnRjhlMDRYeE4wT1ZGWFkyaVg5Vk01ZEwwUmQ1TUJNUEFWbDJuQVYtLXlMalZKVEdtbnA?oc=5",
-   "source": "Restockd",
-   "source_id": "gn-restockd",
-   "publisher": "Restockd",
-   "published": "2026-11-08T20:11:29Z",
-   "category": "restocks",
-   "stores": [
-    "Sam's Club"
-   ],
-   "hot": false,
-   "id": "9bdc954dd605b0",
-   "first_seen": "2026-11-15T20:00:35Z"
-  },
-  {
-   "title": "Sam's Club 151 Mini Tins",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hMVFZMkdsSTZ6NThwYVlnSGJQUHE1T3Z1T2UtbEo3ZUduUUwxN29vVFNra1FzSUNvdzViT0FHYVVxLXpEeEpDU1RnRjhlMDRYeE4wT1ZGWFkyaVg5Vk01ZEwwUmQ1TUJNUEFWbDJuQVYtLXlMalZKVEdtbnA?oc=5",
-   "source": "Restockd",
-   "source_id": "gn-restockd",
-   "publisher": "Restockd",
-   "published": "2026-11-08T20:11:29Z",
-   "category": "restocks",
-   "stores": [
-    "Sam's Club"
-   ],
-   "hot": false,
-   "id": "5f2c1dc7ac955b",
-   "first_seen": "2026-11-09T00:59:44Z"
   }
  ]
 }
