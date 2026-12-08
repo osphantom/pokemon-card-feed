@@ -236,6 +236,7 @@
   "42eff294f8a5de",
   "4319b571d087ec",
   "435fb6786c6cb3",
+  "440eba8e6a95e8",
   "441cf58c0331dd",
   "45199c4d018d7c",
   "455915f0b4856f",
@@ -344,6 +345,7 @@
   "75a4ef865c7872",
   "75add540031e86",
   "7611045b69a601",
+  "7638b4c8963561",
   "76be7acab0a3ee",
   "76e530e40c91d8",
   "7725d7b737e208",
@@ -386,6 +388,7 @@
   "86e8407a595b79",
   "877564f83740e9",
   "87a9af4e72d3e2",
+  "87c5022a356dcc",
   "87d057eb8122e7",
   "887ac042859982",
   "888949a0fbe7d1",
@@ -577,6 +580,7 @@
   "cda47b9c299339",
   "ce00cd61e4d976",
   "ce090f40fe3e85",
+  "ce7e6ceca87103",
   "ceb1c9128722c8",
   "cf8086da550d2e",
   "cfdc9424cf1c60",
@@ -645,6 +649,7 @@
   "ec858b29329053",
   "ed83541773e062",
   "edbf8ad390a946",
+  "ee0bd356b83923",
   "ee7f13a032668c",
   "eefbb5da367163",
   "ef98e48f87e7f2",
@@ -718,6 +723,7 @@
   "morning:2026-12-05",
   "morning:2026-12-06",
   "morning:2026-12-07",
+  "morning:2026-12-08",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Target:2026-11-09",
   "raffle-ping:Target:2026-11-18",
@@ -1507,8 +1513,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-08T08:22:08Z",
- "promos_checked_at": "2026-12-08T05:01:11Z",
+ "costco_checked_at": "2026-12-08T15:36:12Z",
+ "promos_checked_at": "2026-12-08T15:36:12Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.53,
   "delta-reign-kyogre": 4.55
@@ -1532,7 +1538,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-08T08:22:08Z",
+ "sams_checked_at": "2026-12-08T15:36:12Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1639,8 +1645,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-08T05:31:00Z",
- "upc_checked_at": "2026-12-08T08:22:08Z",
+ "costco_read_at": "2026-12-08T15:36:12Z",
+ "upc_checked_at": "2026-12-08T15:36:12Z",
  "price_seen": {
   "704144": 262.55,
   "704191": 319.16,
