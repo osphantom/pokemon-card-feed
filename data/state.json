@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "ebd2fc9598d8"
+   "hash": "91c2eb04568a"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -529,6 +529,7 @@
   "b3418feb7d57fd",
   "b387508a9837df",
   "b3d14433a92ca4",
+  "b42aaf49901a08",
   "b552bff513e7d5",
   "b5bf3ca8b161d8",
   "b5d00a37e17624",
@@ -1525,7 +1526,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-08T20:16:00Z",
+ "costco_checked_at": "2026-12-08T21:01:00Z",
  "promos_checked_at": "2026-12-08T15:36:12Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.53,
@@ -1550,7 +1551,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-08T20:16:00Z",
+ "sams_checked_at": "2026-12-08T21:01:00Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1658,7 +1659,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-08T15:36:12Z",
- "upc_checked_at": "2026-12-08T20:16:00Z",
+ "upc_checked_at": "2026-12-08T21:01:00Z",
  "price_seen": {
   "704144": 262.55,
   "704191": 319.16,
