@@ -3,64 +3,12 @@
   "failures": 69,
   "until": "2026-12-08T05:00:33Z"
  },
- "gn-restockd": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-pokebeach": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-official": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-release": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
  "gn-market": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
+  "failures": 2,
+  "until": "2026-12-08T03:45:42Z"
  },
  "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-08T03:00:39Z"
+  "failures": 2,
+  "until": "2026-12-08T03:45:42Z"
  }
 }
