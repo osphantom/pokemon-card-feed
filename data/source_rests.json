@@ -6,9 +6,5 @@
  "gn-mtg": {
   "failures": 2,
   "until": "2026-12-09T16:30:41Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-09T16:00:41Z"
  }
 }
