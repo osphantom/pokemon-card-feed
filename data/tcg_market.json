@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:15:32Z",
+ "generated_at": "2026-12-09T17:15:33Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -119,14 +119,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Monsters Display",
    "set": "Magnificent Monsters",
-   "market": 245.0,
+   "market": 234.99,
    "release": "2026-09-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/694826/yugioh-magnificent-monsters-magnificent-monsters-display",
    "catalog": 213.91,
    "verified": true,
-   "count": 36
+   "count": 37
   },
   {
    "game": "Magic",
@@ -327,7 +327,7 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Maestros Display",
    "set": "Magnificent Maestros",
-   "market": 174.99,
+   "market": 165.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -750,7 +750,7 @@
    "url": "https://www.tcgplayer.com/product/714850/digimon-card-game-ignition-of-x-ignition-of-x-booster-box",
    "catalog": 64.16,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Star Wars Unlimited",
@@ -795,7 +795,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 56.21,
+   "market": 57.24,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -945,7 +945,7 @@
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 37.8,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Riftbound",
@@ -977,14 +977,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Klingon Fury",
    "set": "Commander: Star Trek",
-   "market": 40.0,
+   "market": 37.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 34.32,
    "verified": true,
-   "count": 18
+   "count": 19
   },
   {
    "game": "Lorcana",
@@ -1283,7 +1283,7 @@
    "url": "https://www.tcgplayer.com/product/664819/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-box",
    "catalog": 224.96,
    "verified": true,
-   "count": 13
+   "count": 14
   },
   {
    "game": "Lorcana",
@@ -1322,7 +1322,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 202.66,
    "verified": true,
-   "count": 23
+   "count": 21
   },
   {
    "game": "Gundam",
@@ -1517,7 +1517,7 @@
    "url": "https://www.tcgplayer.com/product/711365/riftbound-league-of-legends-trading-card-game-radiance-radiance-booster-display",
    "catalog": 93.52,
    "verified": true,
-   "count": 39
+   "count": 38
   },
   {
    "game": "Riftbound",

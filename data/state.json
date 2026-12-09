@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "6e156edbf707"
+   "hash": "efce49151d7d"
   }
  },
  "initialized": true,
@@ -191,6 +191,7 @@
   "2c6b1257a4d920",
   "2c96985f8d8784",
   "2d780c0c68ae05",
+  "2ec2100a4394df",
   "2ec6c00f554a94",
   "2f234ea43805ce",
   "2fa57b9418e8b5",
@@ -278,6 +279,7 @@
   "5665cb38260514",
   "5671fbf08b2a94",
   "56861aeb43d085",
+  "56cc846ba5abe5",
   "578ffb6272bda3",
   "57af5b1b5390b8",
   "58da2f8e68ca94",
@@ -1548,7 +1550,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-09T16:46:03Z",
+ "costco_checked_at": "2026-12-09T17:25:53Z",
  "promos_checked_at": "2026-12-09T16:01:10Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.17,
@@ -1573,7 +1575,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-09T16:46:03Z",
+ "sams_checked_at": "2026-12-09T17:25:53Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1681,7 +1683,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-09T16:46:03Z",
- "upc_checked_at": "2026-12-09T16:46:03Z",
+ "upc_checked_at": "2026-12-09T17:25:53Z",
  "price_seen": {
   "704144": 267.19,
   "704191": 309.54,
