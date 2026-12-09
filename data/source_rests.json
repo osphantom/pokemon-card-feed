@@ -10,21 +10,5 @@
  "gn-lorcana": {
   "failures": 2,
   "until": "2026-12-09T14:30:43Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2026-12-09T14:00:43Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-09T14:00:43Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-09T14:00:43Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-09T14:00:43Z"
  }
 }
