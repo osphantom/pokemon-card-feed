@@ -2,5 +2,9 @@
  "reddit-deals": {
   "failures": 75,
   "until": "2026-12-09T22:00:41Z"
+ },
+ "gn-pokeguardian": {
+  "failures": 1,
+  "until": "2026-12-09T21:00:35Z"
  }
 }
