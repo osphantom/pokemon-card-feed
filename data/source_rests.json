@@ -10,17 +10,5 @@
  "gn-swu": {
   "failures": 2,
   "until": "2026-12-09T22:30:45Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2026-12-09T22:00:45Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-09T22:00:45Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-09T22:00:45Z"
  }
 }
