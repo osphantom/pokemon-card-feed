@@ -3,8 +3,20 @@
   "failures": 75,
   "until": "2026-12-09T22:00:41Z"
  },
- "gn-pokeguardian": {
+ "gn-promo-stores": {
   "failures": 1,
-  "until": "2026-12-09T21:00:35Z"
+  "until": "2026-12-09T21:15:41Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-09T21:15:41Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-09T21:15:41Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-09T21:15:41Z"
  }
 }
