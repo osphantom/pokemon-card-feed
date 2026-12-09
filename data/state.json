@@ -712,6 +712,7 @@
   "faf7ebf20e264f",
   "fb0f712bb465ab",
   "fbc4ae278a7c86",
+  "fbcf7fae201f5f",
   "fc0ec2dad55159",
   "fd7f264f3c6970",
   "fdac8ef130eee3",
@@ -827,6 +828,7 @@
   "restockd:2026-12-05:329844e93e",
   "restockd:2026-12-06:ef418b0c9f",
   "restockd:2026-12-08:a61661cb11",
+  "restockd:2026-12-09:0399a923e5",
   "restockd:2026-12-09:a73506c4f7",
   "sams-sheet:984340698:November 16, 2026",
   "window:pc-queue:2026-12-02",
@@ -1764,6 +1766,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-09T06:31:04Z",
+ "restockd_checked_at": "2026-12-09T17:31:04Z",
  "restockd_seen": true
 }
