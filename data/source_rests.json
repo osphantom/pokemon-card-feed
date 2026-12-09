@@ -3,20 +3,8 @@
   "failures": 73,
   "until": "2026-12-09T09:45:34Z"
  },
- "gn-pokebeach": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-09T06:30:37Z"
- },
- "gn-release": {
-  "failures": 1,
-  "until": "2026-12-09T06:30:37Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2026-12-09T06:30:37Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-09T06:30:37Z"
+  "until": "2026-12-09T06:45:34Z"
  }
 }
