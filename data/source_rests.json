@@ -1,22 +1,14 @@
 {
  "reddit-deals": {
-  "failures": 74,
-  "until": "2026-12-09T16:00:34Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-09T15:45:32Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-09T15:45:32Z"
+  "failures": 75,
+  "until": "2026-12-09T22:00:41Z"
  },
  "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-09T15:45:32Z"
+  "failures": 2,
+  "until": "2026-12-09T16:30:41Z"
  },
- "gn-swu": {
+ "gn-lorcana": {
   "failures": 1,
-  "until": "2026-12-09T15:45:32Z"
+  "until": "2026-12-09T16:00:41Z"
  }
 }
