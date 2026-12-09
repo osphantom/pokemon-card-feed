@@ -416,21 +416,6 @@
    "first_seen": "2026-12-07T17:00:37Z"
   },
   {
-   "title": "The Pokémon TCG: 30th Celebration Binder Collection is now below $70 on Amazon — save over $10 compared to last week",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdWdidmoyWk1oUFgwZnNmaDlDOU14MGZpbDdNNndDWTduaEVfT0RfSjAxWUNMajdDc1dmSHE4OVhNUWw2cy1ZRkQxUDBYZjFvSkhUUkswbGpVeEFWOUFZbFFNbVZUc1pWcGVnMFFHcG45ZzdzYjQ1cC1TUlE2cmUwV3FRVWk2VlJfbGRFREtiOEpWYlE0TUtDeGpsbnphellzcmFNdFp5bUJJVFN5Wl9nN0h5bTQzSmtyQUw0RXJpMlFKbTFEbFVYLUxrelltTzE3X0RGc0hvOXpqbGx6RUwtRUJqLWxoM19tQl9ObVJyRnBlejBTV04xZ0dXZElZSzFzWk5yekNyNEdoVHZtdmo1STg3bzl6SnJQSGFSd3lMcw?oc=5",
-   "source": "Google News: preorders",
-   "source_id": "gn-preorder",
-   "publisher": "Dailyhunt",
-   "published": "2026-12-07T14:32:47Z",
-   "category": "deals",
-   "stores": [
-    "Amazon"
-   ],
-   "hot": false,
-   "id": "ce7e6ceca87103",
-   "first_seen": "2026-12-08T15:35:44Z"
-  },
-  {
    "title": "What Pokémon restocked this week (Nov 30 to Dec 7, 2026)",
    "link": "https://pokerestockapp.com/pokemon/this-week/",
    "source": "PokeRestock",
@@ -442,6 +427,21 @@
    "hot": false,
    "id": "74a08ec9a31361",
    "first_seen": "2026-12-07T16:52:09Z"
+  },
+  {
+   "title": "The Pokémon TCG: 30th Celebration Binder Collection is now below $70 on Amazon — save over $10 compared to last week",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdWdidmoyWk1oUFgwZnNmaDlDOU14MGZpbDdNNndDWTduaEVfT0RfSjAxWUNMajdDc1dmSHE4OVhNUWw2cy1ZRkQxUDBYZjFvSkhUUkswbGpVeEFWOUFZbFFNbVZUc1pWcGVnMFFHcG45ZzdzYjQ1cC1TUlE2cmUwV3FRVWk2VlJfbGRFREtiOEpWYlE0TUtDeGpsbnphellzcmFNdFp5bUJJVFN5Wl9nN0h5bTQzSmtyQUw0RXJpMlFKbTFEbFVYLUxrelltTzE3X0RGc0hvOXpqbGx6RUwtRUJqLWxoM19tQl9ObVJyRnBlejBTV04xZ0dXZElZSzFzWk5yekNyNEdoVHZtdmo1STg3bzl6SnJQSGFSd3lMcw?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Dailyhunt",
+   "published": "2026-12-07T13:32:48Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "ce7e6ceca87103",
+   "first_seen": "2026-12-08T15:35:44Z"
   },
   {
    "title": "Amazon Restocks Pokémon TCG 30th Celebration Mini Tins at $22.25, Shipped as a Random Design",
@@ -6576,19 +6576,6 @@
    "hot": false,
    "id": "2727d8d3a3eb2d",
    "first_seen": "2026-11-14T12:15:32Z"
-  },
-  {
-   "title": "Can Pokémon cards really make you rich?",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVlRRGY0NVZ5UDR3bE53SmczUHg3bXd2SFpwSWlXa1p5MmM0WGExVTZ5bV9HdDhDV3pVOXBIUEFvT1RrNnFMSVNTMUgzUlNWWmY0TGhvaE56amR0aW51WTIwQTdGdm1mdTd4V2hjRFVsd0h2di1DUDdQckVCVVFyT24zaDF4NXRSRzFTZlB2cmFMcjZObzRVNC1sUnZyYkcxNkRlZzVqOTFYRW9yODlHRkNxUlVqazZ6YlE?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "NME",
-   "published": "2026-11-09T10:47:43Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "fb0f712bb465ab",
-   "first_seen": "2026-11-09T15:28:14Z"
   }
  ]
 }
