@@ -2,25 +2,5 @@
  "reddit-deals": {
   "failures": 73,
   "until": "2026-12-09T09:45:34Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2026-12-09T04:15:38Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-09T04:15:38Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-09T04:15:38Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-09T04:15:38Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-09T04:15:38Z"
  }
 }
