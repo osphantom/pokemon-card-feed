@@ -4,15 +4,27 @@
   "until": "2026-12-09T16:00:34Z"
  },
  "gn-market": {
-  "failures": 1,
-  "until": "2026-12-09T13:45:48Z"
+  "failures": 2,
+  "until": "2026-12-09T14:30:43Z"
  },
  "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-09T13:45:48Z"
+  "failures": 2,
+  "until": "2026-12-09T14:30:43Z"
  },
- "gn-onepiece": {
+ "gn-raffles": {
   "failures": 1,
-  "until": "2026-12-09T13:45:48Z"
+  "until": "2026-12-09T14:00:43Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-09T14:00:43Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-09T14:00:43Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-09T14:00:43Z"
  }
 }
