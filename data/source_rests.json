@@ -2,5 +2,21 @@
  "reddit-deals": {
   "failures": 75,
   "until": "2026-12-09T22:00:41Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-09T20:30:40Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-09T20:30:40Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-09T20:30:40Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-09T20:30:40Z"
  }
 }
