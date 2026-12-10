@@ -3,8 +3,12 @@
   "failures": 79,
   "until": "2026-12-10T22:30:40Z"
  },
- "gn-mtg": {
+ "gn-pokeguardian": {
   "failures": 1,
-  "until": "2026-12-10T21:30:43Z"
+  "until": "2026-12-10T21:45:58Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-10T21:45:58Z"
  }
 }
