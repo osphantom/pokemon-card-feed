@@ -1,6 +1,10 @@
 {
  "reddit-deals": {
-  "failures": 77,
-  "until": "2026-12-10T10:00:50Z"
+  "failures": 78,
+  "until": "2026-12-10T16:15:44Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-10T10:15:44Z"
  }
 }
