@@ -2,5 +2,13 @@
  "reddit-deals": {
   "failures": 80,
   "until": "2026-12-11T04:45:44Z"
+ },
+ "gn-restockd": {
+  "failures": 1,
+  "until": "2026-12-10T23:16:01Z"
+ },
+ "gn-preorder": {
+  "failures": 1,
+  "until": "2026-12-10T23:16:01Z"
  }
 }
