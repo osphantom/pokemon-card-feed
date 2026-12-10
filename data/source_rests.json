@@ -3,12 +3,28 @@
   "failures": 76,
   "until": "2026-12-10T04:00:45Z"
  },
- "gn-market": {
+ "gn-pokebeach": {
   "failures": 1,
-  "until": "2026-12-10T02:15:48Z"
+  "until": "2026-12-10T02:30:52Z"
  },
- "gn-onepiece": {
+ "gn-pokeguardian": {
   "failures": 1,
-  "until": "2026-12-10T02:15:48Z"
+  "until": "2026-12-10T02:30:52Z"
+ },
+ "gn-official": {
+  "failures": 1,
+  "until": "2026-12-10T02:30:52Z"
+ },
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-10T02:30:52Z"
+ },
+ "gn-lorcana": {
+  "failures": 1,
+  "until": "2026-12-10T02:30:52Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-10T02:30:52Z"
  }
 }
