@@ -2,25 +2,5 @@
  "reddit-deals": {
   "failures": 77,
   "until": "2026-12-10T10:00:50Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-10T04:00:50Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-10T04:00:50Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-10T04:00:50Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-10T04:00:50Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-10T04:00:50Z"
  }
 }
