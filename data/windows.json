@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-02",
+  "verified": "2026-12-10",
   "windows": [
     {
       "id": "pc-queue",
@@ -41,7 +41,7 @@
       "start": "17:00",
       "end": "18:00",
       "status": "reported",
-      "note": "Ran at this time on Oct 14, 21, 28, and Nov 4. Each drawing sets its own window, and the item list usually appears 1 to 2 days ahead.",
+      "note": "Ran at this time on Oct 14, 21, 28, Nov 4, and Dec 9 (2 to 3 PM PT). Each drawing sets its own window, and the item list usually appears 1 to 2 days ahead.",
       "action": "Check the price against the Flip List first. If you're picked, Walmart charges you automatically.",
       "link": "https://www.walmart.com/browse/trading-cards/pokemon-cards/4171_4191_9807313_4252400",
       "calendar_days": [2],

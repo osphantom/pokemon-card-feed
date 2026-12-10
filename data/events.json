@@ -1,5 +1,5 @@
 {
-  "verified": "2026-12-02",
+  "verified": "2026-12-10",
   "events": [
     {
       "id": "mcdonalds-2026",
@@ -100,9 +100,9 @@
       "title": "Valentine's Box street date",
       "date": "2027-01-15",
       "kind": "release",
-      "status": "reported",
+      "status": "official",
       "msrp": 14.99,
-      "note": "20 mini packs of 3 cards each. PokeBeach reports January 15, while one outlet said January 27.",
+      "note": "20 mini packs of 3 cards each. The Pokémon Company confirmed January 15; one outlet had said January 27.",
       "sources": [{"label": "PokeGuardian", "url": "https://www.pokeguardian.com/3429509_pokemon-tcg-valentine-s-box-revealed"}]
     },
     {
