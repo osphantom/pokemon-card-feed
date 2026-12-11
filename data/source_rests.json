@@ -2,5 +2,29 @@
  "reddit-deals": {
   "failures": 83,
   "until": "2026-12-11T23:00:38Z"
+ },
+ "gn-pokeguardian": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
+ },
+ "gn-preorder": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
+ },
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-11T20:31:07Z"
  }
 }
