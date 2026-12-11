@@ -3,28 +3,8 @@
   "failures": 81,
   "until": "2026-12-11T11:00:34Z"
  },
- "gn-preorder": {
+ "gn-onepiece": {
   "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-11T06:00:41Z"
+  "until": "2026-12-11T06:15:34Z"
  }
 }
