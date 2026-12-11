@@ -6,17 +6,5 @@
  "gn-mtg": {
   "failures": 3,
   "until": "2026-12-11T23:15:54Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-11T23:00:39Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-11T23:00:39Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-11T23:00:39Z"
  }
 }
