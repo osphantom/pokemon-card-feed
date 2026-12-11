@@ -865,6 +865,7 @@
   "restockd:2026-12-09:db9e79889c",
   "restockd:2026-12-10:51f730970d",
   "restockd:2026-12-10:c90ed6657d",
+  "restockd:2026-12-11:1c38e7397f",
   "sams-sheet:984340698:November 16, 2026",
   "window:pc-queue:2026-12-02",
   "window:pc-queue:2026-12-09",
@@ -1593,7 +1594,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-11T13:40:30Z",
+ "costco_checked_at": "2026-12-11T14:16:05Z",
  "promos_checked_at": "2026-12-11T11:01:02Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.13,
@@ -1618,7 +1619,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-11T13:40:30Z",
+ "sams_checked_at": "2026-12-11T14:16:05Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1726,7 +1727,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-11T13:01:01Z",
- "upc_checked_at": "2026-12-11T13:40:30Z",
+ "upc_checked_at": "2026-12-11T14:16:05Z",
  "price_seen": {
   "704144": 262.11,
   "704191": 318.28,
@@ -1807,6 +1808,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-11T03:01:09Z",
+ "restockd_checked_at": "2026-12-11T14:16:05Z",
  "restockd_seen": true
 }
