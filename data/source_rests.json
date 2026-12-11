@@ -3,16 +3,8 @@
   "failures": 83,
   "until": "2026-12-11T23:00:38Z"
  },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-11T17:00:38Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-11T17:00:38Z"
- },
  "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-11T17:00:38Z"
+  "failures": 2,
+  "until": "2026-12-11T17:45:35Z"
  }
 }
