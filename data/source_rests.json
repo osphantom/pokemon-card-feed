@@ -3,12 +3,8 @@
   "failures": 80,
   "until": "2026-12-11T04:45:44Z"
  },
- "gn-restockd": {
+ "gn-market": {
   "failures": 1,
-  "until": "2026-12-11T00:16:23Z"
- },
- "gn-pokebeach": {
-  "failures": 1,
-  "until": "2026-12-11T00:16:23Z"
+  "until": "2026-12-11T00:30:37Z"
  }
 }
