@@ -3,12 +3,24 @@
   "failures": 80,
   "until": "2026-12-11T04:45:44Z"
  },
- "gn-release": {
-  "failures": 1,
-  "until": "2026-12-11T02:01:16Z"
- },
  "gn-mtg": {
+  "failures": 2,
+  "until": "2026-12-11T02:45:45Z"
+ },
+ "gn-raffles": {
   "failures": 1,
-  "until": "2026-12-11T02:01:16Z"
+  "until": "2026-12-11T02:15:45Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-11T02:15:45Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-11T02:15:45Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-11T02:15:45Z"
  }
 }

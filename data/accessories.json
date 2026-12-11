@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:15:36Z",
+ "generated_at": "2026-12-11T02:15:45Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -697,12 +697,12 @@
     },
     {
      "date": "2026-12-10",
-     "price": 124.5,
-     "count": 4
+     "price": 110.0,
+     "count": 3
     }
    ],
    "market": 120.0,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-10"
   },
   {
@@ -773,7 +773,7 @@
     "calendar",
     "factory"
    ],
-   "title": "100% Authentic Schylling Needoh Christmas Advent Calendar 2026 Factory SEALED",
+   "title": "Authentic Schylling Needoh Christmas Advent Calendar 2026 Factory SEALED",
    "ship": "small",
    "history": [
     {
@@ -808,7 +808,7 @@
     },
     {
      "date": "2026-12-10",
-     "price": 87.92,
+     "price": 94.72,
      "count": 4
     }
    ],
@@ -998,11 +998,11 @@
     {
      "date": "2026-12-10",
      "price": 90.99,
-     "count": 3
+     "count": 5
     }
    ],
    "market": 90.99,
-   "count": 3,
+   "count": 5,
    "last_seen": "2026-12-10"
   },
   {
@@ -1216,7 +1216,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 8 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 6 (2022) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -1901,12 +1901,42 @@
     },
     {
      "date": "2026-12-10",
-     "price": 69.99,
-     "count": 25
+     "price": 74.95,
+     "count": 23
     }
    ],
-   "market": 70.0,
-   "count": 25,
+   "market": 71.19,
+   "count": 23,
+   "last_seen": "2026-12-10"
+  },
+  {
+   "key": "arcanine|building|lego",
+   "tokens": [
+    "lego",
+    "arcanine",
+    "building"
+   ],
+   "title": "LEGO 72160:  Pokémon Arcanine Building Set, New",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-30",
+     "price": 75.59,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 69.75,
+     "count": 4
+    },
+    {
+     "date": "2026-12-10",
+     "price": 60.0,
+     "count": 3
+    }
+   ],
+   "market": 69.75,
+   "count": 3,
    "last_seen": "2026-12-10"
   },
   {
@@ -2273,12 +2303,12 @@
     },
     {
      "date": "2026-12-10",
-     "price": 13.87,
-     "count": 1
+     "price": 38.97,
+     "count": 3
     }
    ],
-   "market": 37.39,
-   "count": 1,
+   "market": 38.47,
+   "count": 3,
    "last_seen": "2026-12-10"
   },
   {
@@ -2364,6 +2394,124 @@
     }
    ],
    "market": 35.0,
+   "count": 3,
+   "last_seen": "2026-12-10"
+  },
+  {
+   "key": "advent|christmas|countdown|needoh|schylling|squishmas",
+   "tokens": [
+    "schylling",
+    "needoh",
+    "advent",
+    "countdown",
+    "squishmas",
+    "christmas"
+   ],
+   "title": "Schylling NeeDoh Advent Countdown To Squishmas-2026 Christmas gift",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-19",
+     "price": 84.96,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 32.89,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 37.89,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 37.89,
+     "count": 5
+    },
+    {
+     "date": "2026-11-26",
+     "price": 34.1,
+     "count": 6
+    },
+    {
+     "date": "2026-11-27",
+     "price": 34.1,
+     "count": 6
+    },
+    {
+     "date": "2026-11-28",
+     "price": 34.1,
+     "count": 5
+    },
+    {
+     "date": "2026-11-29",
+     "price": 30.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-30",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 37.79,
+     "count": 4
+    },
+    {
+     "date": "2026-12-05",
+     "price": 37.89,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 37.89,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 37.89,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 36.99,
+     "count": 3
+    }
+   ],
+   "market": 34.1,
    "count": 3,
    "last_seen": "2026-12-10"
   },
@@ -2778,11 +2926,111 @@
     {
      "date": "2026-12-10",
      "price": 28.0,
-     "count": 9
+     "count": 8
     }
    ],
    "market": 29.0,
-   "count": 9,
+   "count": 8,
+   "last_seen": "2026-12-10"
+  },
+  {
+   "key": "board|game|monopoly",
+   "tokens": [
+    "monopoly",
+    "board",
+    "game"
+   ],
+   "title": "Monopoly Pokemon Board Game",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-11-20",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 21.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 27.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 27.0,
+     "count": 3
+    }
+   ],
+   "market": 27.0,
+   "count": 3,
    "last_seen": "2026-12-10"
   },
   {
@@ -2929,11 +3177,11 @@
     },
     {
      "date": "2026-12-10",
-     "price": 24.98,
+     "price": 15.99,
      "count": 3
     }
    ],
-   "market": 23.48,
+   "market": 20.48,
    "count": 3,
    "last_seen": "2026-12-10"
   },
@@ -3231,11 +3479,11 @@
     {
      "date": "2026-12-10",
      "price": 19.99,
-     "count": 5
+     "count": 4
     }
    ],
    "market": 19.99,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-10"
   },
   {
@@ -3452,7 +3700,7 @@
     "30th",
     "anniversary"
    ],
-   "title": "Pokemon X Target Mystery Water Type Pokemon Bottle 30th Anniversary (SEALED)",
+   "title": "Pokemon X Target Mystery Water Type Pokemon Bottle 30th Anniversary - Sealed",
    "ship": "pack",
    "history": [
     {
@@ -3603,6 +3851,30 @@
    ],
    "market": 17.99,
    "count": 4,
+   "last_seen": "2026-12-10"
+  },
+  {
+   "key": "angel|blind|box|dinosaur|mini|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "dinosaur",
+    "series",
+    "mini",
+    "blind",
+    "box"
+   ],
+   "title": "Sonny Angel Dinosaur Series Mini Figure Blind Box Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "price": 15.5,
+     "count": 1
+    }
+   ],
+   "market": 15.5,
+   "count": 1,
    "last_seen": "2026-12-10"
   },
   {
@@ -3874,144 +4146,6 @@
    "last_seen": "2026-12-10"
   },
   {
-   "key": "arcanine|building|lego",
-   "tokens": [
-    "lego",
-    "arcanine",
-    "building"
-   ],
-   "title": "LEGO Pokemon Arcanine 72160 Building Set 1190 Pieces BRAND NEW 🐅🔥",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-30",
-     "price": 75.59,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 69.75,
-     "count": 4
-    }
-   ],
-   "market": 72.67,
-   "count": 4,
-   "last_seen": "2026-12-09"
-  },
-  {
-   "key": "advent|christmas|countdown|needoh|schylling|squishmas",
-   "tokens": [
-    "schylling",
-    "needoh",
-    "advent",
-    "countdown",
-    "squishmas",
-    "christmas"
-   ],
-   "title": "Schylling NeeDoh Advent Countdown To Squishmas-2026 Christmas gift",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-19",
-     "price": 84.96,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 32.89,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 37.89,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 37.89,
-     "count": 5
-    },
-    {
-     "date": "2026-11-26",
-     "price": 34.1,
-     "count": 6
-    },
-    {
-     "date": "2026-11-27",
-     "price": 34.1,
-     "count": 6
-    },
-    {
-     "date": "2026-11-28",
-     "price": 34.1,
-     "count": 5
-    },
-    {
-     "date": "2026-11-29",
-     "price": 30.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-30",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 37.79,
-     "count": 4
-    },
-    {
-     "date": "2026-12-05",
-     "price": 37.89,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 37.89,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 37.89,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 29.99,
-     "count": 3
-    }
-   ],
-   "market": 34.1,
-   "count": 3,
-   "last_seen": "2026-12-09"
-  },
-  {
    "key": "angel|blind|box|cat|confirmed|life|mini|series|sonny",
    "tokens": [
     "sonny",
@@ -4130,101 +4264,6 @@
    ],
    "market": 31.83,
    "count": 2,
-   "last_seen": "2026-12-09"
-  },
-  {
-   "key": "board|game|monopoly",
-   "tokens": [
-    "monopoly",
-    "board",
-    "game"
-   ],
-   "title": "Monopoly Pokemon Board Game",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-11-20",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 21.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 27.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 27.0,
-     "count": 3
-    }
-   ],
-   "market": 27.0,
-   "count": 3,
    "last_seen": "2026-12-09"
   },
   {
