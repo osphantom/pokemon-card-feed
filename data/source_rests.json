@@ -10,13 +10,5 @@
  "gn-onepiece": {
   "failures": 2,
   "until": "2026-12-11T03:00:33Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-11T02:30:33Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-11T02:30:33Z"
  }
 }
