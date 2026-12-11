@@ -4,7 +4,11 @@
   "until": "2026-12-11T23:00:38Z"
  },
  "gn-mtg": {
-  "failures": 2,
-  "until": "2026-12-11T21:15:43Z"
+  "failures": 3,
+  "until": "2026-12-11T23:15:54Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-11T21:15:54Z"
  }
 }
