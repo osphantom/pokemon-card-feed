@@ -1,18 +1,6 @@
 {
  "reddit-deals": {
-  "failures": 80,
-  "until": "2026-12-11T04:45:44Z"
- },
- "cardlines": {
-  "failures": 1,
-  "until": "2026-12-11T04:45:36Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-11T04:45:36Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-11T04:45:36Z"
+  "failures": 81,
+  "until": "2026-12-11T11:00:34Z"
  }
 }
