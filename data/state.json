@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "89c3e19db7a3"
+   "hash": "3f6d7b58a990"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -1587,7 +1587,7 @@
   "virginia"
  ],
  "costco_checked_at": "2026-12-11T10:46:02Z",
- "promos_checked_at": "2026-12-11T04:46:22Z",
+ "promos_checked_at": "2026-12-11T11:01:02Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 15.13,
   "delta-reign-kyogre": 4.65
