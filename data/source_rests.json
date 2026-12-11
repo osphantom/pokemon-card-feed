@@ -2,5 +2,25 @@
  "reddit-deals": {
   "failures": 82,
   "until": "2026-12-11T17:00:34Z"
+ },
+ "gn-restockd": {
+  "failures": 1,
+  "until": "2026-12-11T12:00:41Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-11T12:00:41Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-11T12:00:41Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-11T12:00:41Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-11T12:00:41Z"
  }
 }
