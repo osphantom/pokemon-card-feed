@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:15:45Z",
+ "generated_at": "2026-12-11T13:30:43Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -35,7 +35,7 @@
    "url": "https://www.tcgplayer.com/product/709724/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-display",
    "catalog": 638.84,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Magic",
@@ -256,7 +256,7 @@
    "url": "https://www.tcgplayer.com/product/712909/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13-display",
    "catalog": 184.96,
    "verified": false,
-   "count": 0
+   "count": 1
   },
   {
    "game": "Star Wars Unlimited",
@@ -334,7 +334,7 @@
    "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
    "catalog": 160.04,
    "verified": true,
-   "count": 13
+   "count": 12
   },
   {
    "game": "Star Wars Unlimited",
@@ -477,7 +477,7 @@
    "url": "https://www.tcgplayer.com/product/706175/magic-commander-star-trek-star-trek-commander-deck-landing-party-collectors-edition",
    "catalog": 108.55,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Riftbound",
@@ -535,7 +535,7 @@
    "game": "Digimon",
    "name": "Chivalrous XIII - Booster Box",
    "set": "Chivalrous XIII",
-   "market": 114.99,
+   "market": 110.0,
    "release": "2026-10-02",
    "presale": false,
    "current": true,
@@ -678,14 +678,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 79.82,
+   "market": 74.88,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 72.36,
    "verified": true,
-   "count": 11
+   "count": 12
   },
   {
    "game": "Magic",
@@ -795,14 +795,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 57.37,
+   "market": 54.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 52.15,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "Gundam",
@@ -860,14 +860,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 47.99,
+   "market": 49.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 43.3,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Yu-Gi-Oh",
@@ -990,14 +990,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Klingon Fury",
    "set": "Commander: Star Trek",
-   "market": 38.13,
+   "market": 37.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 34.63,
    "verified": true,
-   "count": 21
+   "count": 22
   },
   {
    "game": "Lorcana",
@@ -1016,14 +1016,14 @@
    "game": "One Piece",
    "name": "Double Pack Set Vol. 13",
    "set": "OP18: The Dominance of God",
-   "market": 39.0,
+   "market": 41.99,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13",
    "catalog": 24.19,
    "verified": true,
-   "count": 4
+   "count": 5
   },
   {
    "game": "Star Wars Unlimited",
@@ -1062,7 +1062,7 @@
    "url": "https://www.tcgplayer.com/product/717854/lorcana-tcg-hyperia-city-disney-lorcana-hyperia-city-2-player-starter-set",
    "catalog": 16.63,
    "verified": true,
-   "count": 8
+   "count": 7
   },
   {
    "game": "Digimon",
@@ -1179,7 +1179,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.59,
    "verified": true,
-   "count": 29
+   "count": 28
   },
   {
    "game": "One Piece",
@@ -1309,7 +1309,7 @@
    "url": "https://www.tcgplayer.com/product/678165/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-box",
    "catalog": 221.12,
    "verified": true,
-   "count": 16
+   "count": 15
   },
   {
    "game": "Lorcana",
@@ -1367,14 +1367,14 @@
    "game": "Riftbound",
    "name": "Spiritforged - Booster Display",
    "set": "Spiritforged",
-   "market": 197.25,
+   "market": 184.5,
    "release": "2026-02-13",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/661934/riftbound-league-of-legends-trading-card-game-spiritforged-spiritforged-booster-display",
    "catalog": 158.88,
    "verified": true,
-   "count": 4
+   "count": 5
   },
   {
    "game": "Lorcana",
@@ -1809,7 +1809,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Winterspell Collection Starter Set - Stitch Edition",
    "set": "Winterspell",
-   "market": 41.0,
+   "market": 41.99,
    "release": "2026-03-13",
    "presale": false,
    "current": false,
@@ -2004,14 +2004,14 @@
    "game": "One Piece",
    "name": "Starter Deck 35: RED/BLACK Sabo",
    "set": "ST-35: Starter Deck 35 RED/BLACK Sabo",
-   "market": 10.0,
+   "market": 9.98,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/704894/one-piece-card-game-st-35-starter-deck-35-red-black-sabo-starter-deck-35-red-black-sabo",
    "catalog": 13.8,
    "verified": true,
-   "count": 42
+   "count": 43
   },
   {
    "game": "One Piece",
