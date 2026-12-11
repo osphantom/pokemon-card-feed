@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "title": "Pokémon Mega Greninja ex League Battle Deck Review",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tTncxSV9aeGhVSkVsejYxSnhzX1h4NVhGdzlUSGZKSEg4TXdaWXlUX0VudTMxM3FicWhVTHRqak5udzBNQXhmbU0zbXBfalhSNzVSc182TTVEQzhFaHlPUGEta2xMVHhzSFRzTTN4WnFCbEpWbzFnYjl1Y0k2QQ?oc=5",
+   "source": "Google News: market",
+   "source_id": "gn-market",
+   "publisher": "Cardlines",
+   "published": "2026-12-11T05:35:00Z",
+   "category": "market",
+   "stores": [],
+   "hot": false,
+   "id": "f66ab1bd50254d",
+   "first_seen": "2026-12-11T05:45:36Z"
+  },
+  {
+   "title": "Pokémon Mega Greninja ex League Battle Deck Review: More Than Just a Starter Deck",
+   "link": "https://cardlines.com/pokemon-mega-greninja-ex-league-battle-deck-review/",
+   "source": "Cardlines",
+   "source_id": "cardlines",
+   "publisher": "",
+   "published": "2026-12-11T05:35:00Z",
+   "category": "news",
+   "stores": [],
+   "hot": false,
+   "id": "812c85097f15b6",
+   "first_seen": "2026-12-11T05:45:36Z"
+  },
+  {
    "title": "Best Magic The Gathering Black Friday deal: Marvel Super Heroes Jumpstart Booster Box for 15% off",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOERMbXlZVkJXTjVXVHhWVU5VQmdsM0tBSkJtRU00NlItTTllQkpYQ3NvMk44U1ZCNHNMNE9vVWtqVVhtUXBjUEQ0dDBzdzAwRktDZ0o2V29DemlTZ2FQLWRMbXdZOE1tQXEzMHpuMWRyUmtaX2JQRnhoUTJNb2ZJNnM0ajUzMW16bWcwTEJTdFJuRGt3UlN3MGdLNWc?oc=5",
    "source": "Google News: Magic TCG",
@@ -124,6 +150,21 @@
    "hot": false,
    "id": "fc54e17cbf2f63",
    "first_seen": "2026-12-10T18:15:40Z"
+  },
+  {
+   "title": "Pokémon TCG Phantasmal Flames Booster Bundles are back under market price at Amazon — save almost $15",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlRMVU96RTctTWd2RE1EbDV5NFF2cW9SZDl2VjhWSENmTEcxdEs3VXBQU0hFYmJxaTVVekt1MFVkanEwWUdQWjVmd2FESTN1cDZ0N2dWOW81TEZhN2lwNWozc1UxbFlXME5zOExZYTloaURsaXdncEJHd0dORVR2NGJRTU5WSVd2a2xQWVQxQ1VwZ2ZsaFVuT3N3ZElmdw?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Mashable",
+   "published": "2026-12-10T16:46:04Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "966f79969ac593",
+   "first_seen": "2026-12-11T05:45:36Z"
   },
   {
    "title": "The Pokémon TCG 30th Celebration Poster Collection is under $41 on Amazon (19% off)",
@@ -6507,19 +6548,6 @@
    ],
    "hot": true,
    "id": "9cf896792dd0bc",
-   "first_seen": "2026-11-11T08:24:34Z"
-  },
-  {
-   "title": "What Pokémon restocked this week (Nov 4 to Nov 11, 2026)",
-   "link": "https://pokerestockapp.com/pokemon/this-week/",
-   "source": "PokeRestock",
-   "source_id": "pokerestock-news",
-   "publisher": "",
-   "published": "2026-11-11T05:44:01Z",
-   "category": "restocks",
-   "stores": [],
-   "hot": false,
-   "id": "7d6758747f0bab",
    "first_seen": "2026-11-11T08:24:34Z"
   }
  ]
