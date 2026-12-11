@@ -3,28 +3,12 @@
   "failures": 83,
   "until": "2026-12-11T23:00:38Z"
  },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
- },
  "gn-mtg": {
+  "failures": 2,
+  "until": "2026-12-11T21:15:43Z"
+ },
+ "gn-lorcana": {
   "failures": 1,
-  "until": "2026-12-11T20:31:07Z"
+  "until": "2026-12-11T20:45:43Z"
  }
 }
