@@ -3,12 +3,12 @@
   "failures": 81,
   "until": "2026-12-11T11:00:34Z"
  },
- "gn-preorder": {
+ "gn-official": {
   "failures": 1,
-  "until": "2026-12-11T07:15:56Z"
+  "until": "2026-12-11T07:31:14Z"
  },
- "gn-release": {
+ "gn-market": {
   "failures": 1,
-  "until": "2026-12-11T07:15:56Z"
+  "until": "2026-12-11T07:31:14Z"
  }
 }
