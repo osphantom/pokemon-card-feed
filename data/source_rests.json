@@ -2,5 +2,13 @@
  "reddit-deals": {
   "failures": 86,
   "until": "2026-12-12T17:15:34Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-12T15:15:34Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-12T15:15:34Z"
  }
 }
