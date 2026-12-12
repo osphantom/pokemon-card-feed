@@ -3,20 +3,12 @@
   "failures": 84,
   "until": "2026-12-12T05:00:39Z"
  },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-12T04:00:43Z"
- },
  "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-12T04:00:43Z"
+  "failures": 2,
+  "until": "2026-12-12T04:45:45Z"
  },
- "gn-release": {
+ "gn-market": {
   "failures": 1,
-  "until": "2026-12-12T04:00:43Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-12T04:00:43Z"
+  "until": "2026-12-12T04:15:45Z"
  }
 }
