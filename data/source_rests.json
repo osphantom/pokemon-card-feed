@@ -6,9 +6,5 @@
  "gn-pokemon-center": {
   "failures": 2,
   "until": "2026-12-12T04:45:45Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-12T04:15:45Z"
  }
 }
