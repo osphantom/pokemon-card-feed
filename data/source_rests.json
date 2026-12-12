@@ -3,12 +3,12 @@
   "failures": 85,
   "until": "2026-12-12T11:15:31Z"
  },
- "gn-pokemon-center": {
+ "gn-promo-stores": {
   "failures": 1,
-  "until": "2026-12-12T07:45:42Z"
+  "until": "2026-12-12T08:00:35Z"
  },
- "gn-market": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-12T07:45:42Z"
+  "until": "2026-12-12T08:00:35Z"
  }
 }
