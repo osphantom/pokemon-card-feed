@@ -4,15 +4,15 @@
   "until": "2026-12-12T17:15:34Z"
  },
  "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-12T15:45:40Z"
+  "failures": 2,
+  "until": "2026-12-12T16:30:43Z"
  },
- "gn-lorcana": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-12T15:45:40Z"
+  "until": "2026-12-12T16:00:43Z"
  },
- "gn-onepiece": {
+ "gn-swu": {
   "failures": 1,
-  "until": "2026-12-12T15:45:40Z"
+  "until": "2026-12-12T16:00:43Z"
  }
 }
