@@ -3,10 +3,6 @@
   "failures": 86,
   "until": "2026-12-12T17:15:34Z"
  },
- "gn-mtg": {
-  "failures": 2,
-  "until": "2026-12-12T14:15:41Z"
- },
  "gn-market": {
   "failures": 2,
   "until": "2026-12-12T14:30:41Z"
