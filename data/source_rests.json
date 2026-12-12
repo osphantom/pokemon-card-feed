@@ -2,13 +2,5 @@
  "reddit-deals": {
   "failures": 84,
   "until": "2026-12-12T05:00:39Z"
- },
- "gn-official": {
-  "failures": 1,
-  "until": "2026-12-12T00:15:47Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-12T00:15:47Z"
  }
 }
