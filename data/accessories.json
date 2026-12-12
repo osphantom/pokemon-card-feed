@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:45:35Z",
+ "generated_at": "2026-12-12T23:00:35Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -788,6 +788,31 @@
    "last_seen": "2026-12-12"
   },
   {
+   "key": "box|charizard|chest|collectors|fall|lunch|tin|treasure",
+   "tokens": [
+    "charizard",
+    "collectors",
+    "treasure",
+    "chest",
+    "lunch",
+    "box",
+    "tin",
+    "fall"
+   ],
+   "title": "2020 Pokemon CHARIZARD Collector’s Treasure Chest Lunch Box Tin FALL SEALED NEW",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "price": 97.5,
+     "count": 3
+    }
+   ],
+   "market": 97.5,
+   "count": 3,
+   "last_seen": "2026-12-12"
+  },
+  {
    "key": "advent|calendar|christmas|needoh|schylling",
    "tokens": [
     "schylling",
@@ -1147,11 +1172,11 @@
     {
      "date": "2026-12-12",
      "price": 84.0,
-     "count": 6
+     "count": 7
     }
    ],
    "market": 84.0,
-   "count": 6,
+   "count": 7,
    "last_seen": "2026-12-12"
   },
   {
@@ -1300,6 +1325,31 @@
    "last_seen": "2026-12-12"
   },
   {
+   "key": "dimoo|embrace|figurine|limited|mart|pop|sun|vampire",
+   "tokens": [
+    "pop",
+    "mart",
+    "dimoo",
+    "embrace",
+    "sun",
+    "limited",
+    "vampire",
+    "figurine"
+   ],
+   "title": "Pop Mart Dimoo Embrace The Sun limited edition vampire figure figurine new",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "price": 75.0,
+     "count": 3
+    }
+   ],
+   "market": 75.0,
+   "count": 3,
+   "last_seen": "2026-12-12"
+  },
+  {
    "key": "box|chest|collector|lunch|pikachu|sparks|surging|theme",
    "tokens": [
     "collector",
@@ -1321,12 +1371,12 @@
     },
     {
      "date": "2026-12-12",
-     "price": 74.99,
-     "count": 5
+     "price": 73.99,
+     "count": 4
     }
    ],
-   "market": 74.99,
-   "count": 5,
+   "market": 74.49,
+   "count": 4,
    "last_seen": "2026-12-12"
   },
   {
@@ -1489,11 +1539,11 @@
     {
      "date": "2026-12-12",
      "price": 79.99,
-     "count": 22
+     "count": 20
     }
    ],
    "market": 73.99,
-   "count": 22,
+   "count": 20,
    "last_seen": "2026-12-12"
   },
   {
@@ -1517,12 +1567,12 @@
     },
     {
      "date": "2026-12-12",
-     "price": 70.01,
-     "count": 23
+     "price": 69.99,
+     "count": 22
     }
    ],
-   "market": 72.4,
-   "count": 23,
+   "market": 72.39,
+   "count": 22,
    "last_seen": "2026-12-12"
   },
   {
@@ -1698,7 +1748,7 @@
     "arcanine",
     "building"
    ],
-   "title": "LEGO Pokemon Arcanine 72160 Building Set 1190 Pieces BRAND NEW 🐅🔥",
+   "title": "LEGO 72160:  Pokémon Arcanine Building Set, New",
    "ship": "bundle",
    "history": [
     {
@@ -1724,11 +1774,11 @@
     {
      "date": "2026-12-12",
      "price": 60.0,
-     "count": 3
+     "count": 4
     }
    ],
    "market": 60.0,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-12"
   },
   {
@@ -1967,6 +2017,63 @@
    ],
    "market": 50.0,
    "count": 3,
+   "last_seen": "2026-12-12"
+  },
+  {
+   "key": "amazon|color|dream|drop|needoh|schylling|splash|swirl|vibes|violet",
+   "tokens": [
+    "needoh",
+    "color",
+    "splash",
+    "dream",
+    "drop",
+    "swirl",
+    "violet",
+    "vibes",
+    "amazon",
+    "schylling"
+   ],
+   "title": "NeeDoh Color Splash Dream Drop Swirl Violet Vibes Amazon Exclusive Schylling",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-17",
+     "price": 44.7,
+     "count": 3
+    },
+    {
+     "date": "2026-11-19",
+     "price": 40.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 40.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 40.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 39.5,
+     "count": 4
+    },
+    {
+     "date": "2026-11-26",
+     "price": 40.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 38.5,
+     "count": 4
+    }
+   ],
+   "market": 40.0,
+   "count": 4,
    "last_seen": "2026-12-12"
   },
   {
@@ -2493,11 +2600,11 @@
     {
      "date": "2026-12-12",
      "price": 28.0,
-     "count": 9
+     "count": 8
     }
    ],
    "market": 29.0,
-   "count": 9,
+   "count": 8,
    "last_seen": "2026-12-12"
   },
   {
@@ -2597,12 +2704,12 @@
     },
     {
      "date": "2026-12-12",
-     "price": 21.99,
-     "count": 3
+     "price": 24.49,
+     "count": 4
     }
    ],
    "market": 27.0,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-12"
   },
   {
@@ -2929,11 +3036,11 @@
     {
      "date": "2026-12-12",
      "price": 20.0,
-     "count": 4
+     "count": 5
     }
    ],
    "market": 20.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-12"
   },
   {
@@ -3076,11 +3183,11 @@
     {
      "date": "2026-12-12",
      "price": 19.99,
-     "count": 3
+     "count": 4
     }
    ],
    "market": 19.99,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-12"
   },
   {
@@ -3294,11 +3401,11 @@
     {
      "date": "2026-12-12",
      "price": 18.0,
-     "count": 4
+     "count": 6
     }
    ],
    "market": 18.0,
-   "count": 4,
+   "count": 6,
    "last_seen": "2026-12-12"
   },
   {
@@ -3653,12 +3760,12 @@
     },
     {
      "date": "2026-12-12",
-     "price": 16.49,
-     "count": 5
+     "price": 15.17,
+     "count": 3
     }
    ],
    "market": 15.49,
-   "count": 5,
+   "count": 3,
    "last_seen": "2026-12-12"
   },
   {
@@ -6621,58 +6728,6 @@
     }
    ],
    "market": 72.99,
-   "count": 3,
-   "last_seen": "2026-11-26"
-  },
-  {
-   "key": "amazon|color|dream|drop|needoh|schylling|splash|swirl|vibes|violet",
-   "tokens": [
-    "needoh",
-    "color",
-    "splash",
-    "dream",
-    "drop",
-    "swirl",
-    "violet",
-    "vibes",
-    "amazon",
-    "schylling"
-   ],
-   "title": "NeeDoh Color Splash Dream Drop Swirl Violet Vibes Amazon Exclusive Schylling",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-17",
-     "price": 44.7,
-     "count": 3
-    },
-    {
-     "date": "2026-11-19",
-     "price": 40.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 40.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 40.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 39.5,
-     "count": 4
-    },
-    {
-     "date": "2026-11-26",
-     "price": 40.0,
-     "count": 3
-    }
-   ],
-   "market": 40.0,
    "count": 3,
    "last_seen": "2026-11-26"
   },
