@@ -3,8 +3,12 @@
   "failures": 85,
   "until": "2026-12-12T11:15:31Z"
  },
- "gn-onepiece": {
+ "gn-pokemon-center": {
   "failures": 1,
-  "until": "2026-12-12T07:30:34Z"
+  "until": "2026-12-12T07:45:42Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-12T07:45:42Z"
  }
 }
