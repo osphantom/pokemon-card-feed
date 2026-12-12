@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:45:31Z",
+ "generated_at": "2026-12-12T11:45:35Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -269,7 +269,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 181.55,
    "verified": true,
-   "count": 24
+   "count": 25
   },
   {
    "game": "Magic",
@@ -490,7 +490,7 @@
    "url": "https://www.tcgplayer.com/product/706138/magic-star-trek-star-trek-play-booster-display",
    "catalog": 108.13,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Magic",
@@ -867,7 +867,7 @@
    "url": "https://www.tcgplayer.com/product/711263/yugioh-beyond-the-brave-beyond-the-brave-booster-box-1st-edition",
    "catalog": 45.04,
    "verified": true,
-   "count": 33
+   "count": 34
   },
   {
    "game": "Magic",
@@ -964,14 +964,14 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 39.99,
+   "market": 44.99,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 37.76,
    "verified": true,
-   "count": 8
+   "count": 7
   },
   {
    "game": "Magic",
@@ -984,7 +984,7 @@
    "url": "https://www.tcgplayer.com/product/706141/magic-star-trek-star-trek-collector-booster-pack",
    "catalog": 36.81,
    "verified": true,
-   "count": 39
+   "count": 40
   },
   {
    "game": "Magic",
@@ -1010,7 +1010,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 33.77,
    "verified": true,
-   "count": 22
+   "count": 23
   },
   {
    "game": "Lorcana",
@@ -1094,20 +1094,20 @@
    "game": "Gundam",
    "name": "Starter Deck 13: Silent Barrage",
    "set": "Starter Deck 13: Silent Barrage",
-   "market": 17.98,
+   "market": 16.99,
    "release": "2026-09-25",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/710638/gundam-card-game-starter-deck-13-silent-barrage-starter-deck-13-silent-barrage",
    "catalog": 14.53,
    "verified": true,
-   "count": 39
+   "count": 40
   },
   {
    "game": "Gundam",
    "name": "Starter Deck 12: Raging Onslaught",
    "set": "Starter Deck 12: Raging Onslaught",
-   "market": 19.99,
+   "market": 15.0,
    "release": "2026-09-25",
    "presale": false,
    "current": true,
@@ -1166,7 +1166,7 @@
    "url": "https://www.tcgplayer.com/product/714848/digimon-card-game-ignition-of-x-ignition-of-x-booster-pack",
    "catalog": 9.99,
    "verified": false,
-   "count": 1
+   "count": 2
   },
   {
    "game": "Gundam",
@@ -1179,7 +1179,7 @@
    "url": "https://www.tcgplayer.com/product/710643/gundam-card-game-starter-deck-14-heavy-dominion-starter-deck-14-heavy-dominion",
    "catalog": 8.78,
    "verified": true,
-   "count": 29
+   "count": 30
   },
   {
    "game": "Lorcana",
@@ -1192,7 +1192,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.66,
    "verified": true,
-   "count": 28
+   "count": 27
   },
   {
    "game": "One Piece",
@@ -1276,14 +1276,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Box",
    "set": "Whispers in the Well",
-   "market": 239.0,
+   "market": 233.0,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/652703/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-box",
    "catalog": 240.34,
    "verified": true,
-   "count": 14
+   "count": 15
   },
   {
    "game": "Lorcana",
@@ -1309,7 +1309,7 @@
    "url": "https://www.tcgplayer.com/product/678165/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-box",
    "catalog": 221.59,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Lorcana",
@@ -1335,7 +1335,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 188.15,
    "verified": true,
-   "count": 22
+   "count": 23
   },
   {
    "game": "Gundam",
@@ -1348,7 +1348,7 @@
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 163.21,
    "verified": true,
-   "count": 26
+   "count": 25
   },
   {
    "game": "Riftbound",
@@ -1452,7 +1452,7 @@
    "url": "https://www.tcgplayer.com/product/578093/lorcana-tcg-azurite-sea-disney-lorcana-azurite-sea-booster-box",
    "catalog": 118.79,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Gundam",
@@ -1478,7 +1478,7 @@
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 104.31,
    "verified": true,
-   "count": 20
+   "count": 19
   },
   {
    "game": "Digimon",
@@ -1744,14 +1744,14 @@
    "game": "Magic",
    "name": "Star Trek - Collector Booster Omega Pack",
    "set": "Star Trek",
-   "market": 52.99,
+   "market": 52.0,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/735337/magic-star-trek-star-trek-collector-booster-omega-pack",
    "catalog": 53.82,
    "verified": true,
-   "count": 14
+   "count": 16
   },
   {
    "game": "Riftbound",
