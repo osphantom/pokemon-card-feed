@@ -3,24 +3,12 @@
   "failures": 84,
   "until": "2026-12-12T05:00:39Z"
  },
- "gn-preorder": {
+ "gn-official": {
   "failures": 1,
-  "until": "2026-12-12T00:00:33Z"
+  "until": "2026-12-12T00:15:47Z"
  },
- "gn-market": {
+ "gn-promo-stores": {
   "failures": 1,
-  "until": "2026-12-12T00:00:33Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-12T00:00:33Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-12T00:00:33Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-12T00:00:33Z"
+  "until": "2026-12-12T00:15:47Z"
  }
 }
