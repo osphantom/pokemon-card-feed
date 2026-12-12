@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:30:43Z",
+ "generated_at": "2026-12-12T00:45:31Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -586,6 +586,27 @@
    "last_seen": "2026-12-11"
   },
   {
+   "key": "ages18|building|lego|rayquaza",
+   "tokens": [
+    "lego",
+    "rayquaza",
+    "building",
+    "ages18"
+   ],
+   "title": "LEGO Pokemon Rayquaza 1083 Pieces Building Toy Set Ages18+ NWT",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "price": 109.0,
+     "count": 3
+    }
+   ],
+   "market": 109.0,
+   "count": 3,
+   "last_seen": "2026-12-11"
+  },
+  {
    "key": "advent|calendar|christmas|factory|needoh|schylling",
    "tokens": [
     "schylling",
@@ -635,12 +656,12 @@
     },
     {
      "date": "2026-12-11",
-     "price": 89.44,
-     "count": 5
+     "price": 94.72,
+     "count": 4
     }
    ],
    "market": 100.0,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-11"
   },
   {
@@ -648,9 +669,9 @@
    "tokens": [
     "schylling",
     "needoh",
+    "christmas",
     "advent",
-    "calendar",
-    "christmas"
+    "calendar"
    ],
    "title": "Schylling NeeDoh Christmas Advent Calendar 2026 – New Sealed",
    "ship": "small",
@@ -737,12 +758,12 @@
     },
     {
      "date": "2026-12-11",
-     "price": 90.49,
-     "count": 4
+     "price": 88.95,
+     "count": 6
     }
    ],
    "market": 90.99,
-   "count": 4,
+   "count": 6,
    "last_seen": "2026-12-11"
   },
   {
@@ -1072,11 +1093,11 @@
     {
      "date": "2026-12-11",
      "price": 74.99,
-     "count": 5
+     "count": 6
     }
    ],
    "market": 74.99,
-   "count": 5,
+   "count": 6,
    "last_seen": "2026-12-11"
   },
   {
@@ -1096,11 +1117,11 @@
     {
      "date": "2026-12-11",
      "price": 74.79,
-     "count": 21
+     "count": 22
     }
    ],
    "market": 74.79,
-   "count": 21,
+   "count": 22,
    "last_seen": "2026-12-11"
   },
   {
@@ -1262,12 +1283,12 @@
     },
     {
      "date": "2026-12-11",
-     "price": 74.95,
-     "count": 23
+     "price": 79.99,
+     "count": 22
     }
    ],
    "market": 72.59,
-   "count": 23,
+   "count": 22,
    "last_seen": "2026-12-11"
   },
   {
@@ -1438,16 +1459,16 @@
     "sensory",
     "sampler"
    ],
-   "title": "NeeDoh Sensory Sampler Pack BRAND NEW",
+   "title": "NeeDoh Sensory Sampler Set. Sealed",
    "ship": "small",
    "history": [
     {
      "date": "2026-12-11",
-     "price": 70.01,
+     "price": 70.0,
      "count": 3
     }
    ],
-   "market": 70.01,
+   "market": 70.0,
    "count": 3,
    "last_seen": "2026-12-11"
   },
@@ -1478,11 +1499,11 @@
     },
     {
      "date": "2026-12-11",
-     "price": 64.5,
+     "price": 60.0,
      "count": 3
     }
    ],
-   "market": 67.12,
+   "market": 64.88,
    "count": 3,
    "last_seen": "2026-12-11"
   },
@@ -1499,12 +1520,12 @@
    "history": [
     {
      "date": "2026-12-11",
-     "price": 65.0,
-     "count": 4
+     "price": 60.0,
+     "count": 3
     }
    ],
-   "market": 65.0,
-   "count": 4,
+   "market": 60.0,
+   "count": 3,
    "last_seen": "2026-12-11"
   },
   {
@@ -1710,6 +1731,110 @@
    "last_seen": "2026-12-11"
   },
   {
+   "key": "controller|garden|nano|pikachu|powera|switch|wireless",
+   "tokens": [
+    "powera",
+    "nano",
+    "wireless",
+    "controller",
+    "switch",
+    "pikachu",
+    "garden"
+   ],
+   "title": "PowerA Nano Wireless Pokémon Controller for Switch – Pikachu Garden",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-17",
+     "price": 39.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-18",
+     "price": 39.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-19",
+     "price": 39.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 39.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 39.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 39.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 39.0,
+     "count": 3
+    }
+   ],
+   "market": 39.0,
+   "count": 3,
+   "last_seen": "2026-12-11"
+  },
+  {
    "key": "amazon|color|doh|dream|drop|nee|splash|squeeze|violet",
    "tokens": [
     "amazon",
@@ -1797,6 +1922,37 @@
     }
    ],
    "market": 35.0,
+   "count": 3,
+   "last_seen": "2026-12-11"
+  },
+  {
+   "key": "bag|bunny|cobblehop|dust|gifts|jellycat|leopard|limited|tag",
+   "tokens": [
+    "jellycat",
+    "cobblehop",
+    "leopard",
+    "bunny",
+    "limited",
+    "tag",
+    "dust",
+    "bag",
+    "gifts"
+   ],
+   "title": "Jellycat Cobblehop Leopard Bunny-2026 Gift Limited w/ Tag Dust Bag Gifts",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "price": 32.32,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 32.32,
+     "count": 3
+    }
+   ],
+   "market": 32.32,
    "count": 3,
    "last_seen": "2026-12-11"
   },
@@ -2200,11 +2356,168 @@
     {
      "date": "2026-12-11",
      "price": 28.0,
-     "count": 8
+     "count": 9
     }
    ],
    "market": 29.0,
-   "count": 8,
+   "count": 9,
+   "last_seen": "2026-12-11"
+  },
+  {
+   "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
+   "tokens": [
+    "pop",
+    "mart",
+    "mega",
+    "space",
+    "molly",
+    "series",
+    "blind",
+    "box",
+    "confirmed",
+    "doll"
+   ],
+   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 14.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-16",
+     "price": 14.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-17",
+     "price": 23.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-18",
+     "price": 23.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-19",
+     "price": 22.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 16.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 15.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 15.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 63.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 63.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 17.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 15.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 63.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 24.98,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 15.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 24.98,
+     "count": 3
+    }
+   ],
+   "market": 22.98,
+   "count": 3,
    "last_seen": "2026-12-11"
   },
   {
@@ -2511,11 +2824,11 @@
     {
      "date": "2026-12-11",
      "price": 19.99,
-     "count": 4
+     "count": 5
     }
    ],
    "market": 19.99,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-11"
   },
   {
@@ -2754,163 +3067,6 @@
    "last_seen": "2026-12-11"
   },
   {
-   "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
-   "tokens": [
-    "pop",
-    "mart",
-    "mega",
-    "space",
-    "molly",
-    "series",
-    "blind",
-    "box",
-    "confirmed",
-    "doll"
-   ],
-   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "price": 14.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-16",
-     "price": 14.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-17",
-     "price": 23.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 23.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-19",
-     "price": 22.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 16.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 15.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 15.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 63.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 63.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 17.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 15.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 63.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 24.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 15.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 15.99,
-     "count": 3
-    }
-   ],
-   "market": 17.99,
-   "count": 3,
-   "last_seen": "2026-12-11"
-  },
-  {
    "key": "30th|anniversary|bottle|mystery|target|type|water",
    "tokens": [
     "target",
@@ -3080,6 +3236,35 @@
    "last_seen": "2026-12-11"
   },
   {
+   "key": "angel|blind|box|dinosaur|mini|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "dinosaur",
+    "series",
+    "mini",
+    "blind",
+    "box"
+   ],
+   "title": "Sonny Angel Dinosaur Series Mini Figure Blind Box Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "price": 15.5,
+     "count": 1
+    },
+    {
+     "date": "2026-12-11",
+     "price": 16.25,
+     "count": 1
+    }
+   ],
+   "market": 15.88,
+   "count": 1,
+   "last_seen": "2026-12-11"
+  },
+  {
    "key": "angel|blind|blossom|box|case|cherry|full|hippers|series|sonny",
    "tokens": [
     "sonny",
@@ -3223,7 +3408,7 @@
     },
     {
      "date": "2026-12-11",
-     "price": 15.83,
+     "price": 17.23,
      "count": 4
     }
    ],
@@ -4046,105 +4231,6 @@
    "last_seen": "2026-12-10"
   },
   {
-   "key": "controller|garden|nano|pikachu|powera|switch|wireless",
-   "tokens": [
-    "powera",
-    "nano",
-    "wireless",
-    "controller",
-    "switch",
-    "pikachu",
-    "garden"
-   ],
-   "title": "PowerA Nano Wireless Pokémon Controller for Switch – Pikachu Garden",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-17",
-     "price": 39.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 39.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-19",
-     "price": 39.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 39.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 39.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 39.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 39.0,
-     "count": 3
-    }
-   ],
-   "market": 39.0,
-   "count": 3,
-   "last_seen": "2026-12-10"
-  },
-  {
    "key": "angel|blind|box|decorative|hippers|limited|mini|sonny",
    "tokens": [
     "sonny",
@@ -4363,32 +4449,6 @@
    "last_seen": "2026-12-10"
   },
   {
-   "key": "bag|bunny|cobblehop|dust|gifts|jellycat|leopard|limited|tag",
-   "tokens": [
-    "jellycat",
-    "cobblehop",
-    "leopard",
-    "bunny",
-    "limited",
-    "tag",
-    "dust",
-    "bag",
-    "gifts"
-   ],
-   "title": "Jellycat Cobblehop Leopard Bunny-2026 Gift Limited w/ Tag Dust Bag Gifts",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-12-10",
-     "price": 32.32,
-     "count": 3
-    }
-   ],
-   "market": 32.32,
-   "count": 3,
-   "last_seen": "2026-12-10"
-  },
-  {
    "key": "board|game|monopoly",
    "tokens": [
     "monopoly",
@@ -4486,30 +4546,6 @@
    ],
    "market": 27.0,
    "count": 3,
-   "last_seen": "2026-12-10"
-  },
-  {
-   "key": "angel|blind|box|dinosaur|mini|series|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "dinosaur",
-    "series",
-    "mini",
-    "blind",
-    "box"
-   ],
-   "title": "Sonny Angel Dinosaur Series Mini Figure Blind Box Figure",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-10",
-     "price": 15.5,
-     "count": 1
-    }
-   ],
-   "market": 15.5,
-   "count": 1,
    "last_seen": "2026-12-10"
   },
   {
