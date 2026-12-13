@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "939b222a3efc"
+   "hash": "cc934f51555b"
   }
  },
  "initialized": true,
@@ -804,6 +804,7 @@
   "morning:2026-12-10",
   "morning:2026-12-11",
   "morning:2026-12-12",
+  "morning:2026-12-13",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Target:2026-11-09",
   "raffle-ping:Target:2026-11-18",
@@ -1612,8 +1613,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-13T05:00:56Z",
- "promos_checked_at": "2026-12-12T23:46:09Z",
+ "costco_checked_at": "2026-12-13T13:43:27Z",
+ "promos_checked_at": "2026-12-13T13:43:27Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 14.91,
   "delta-reign-kyogre": 4.4
@@ -1637,7 +1638,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-13T05:00:56Z",
+ "sams_checked_at": "2026-12-13T13:43:27Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1744,8 +1745,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-13T02:30:58Z",
- "upc_checked_at": "2026-12-13T05:00:56Z",
+ "costco_read_at": "2026-12-13T13:43:27Z",
+ "upc_checked_at": "2026-12-13T13:43:27Z",
  "price_seen": {
   "704144": 264.06,
   "704191": 305.33,
@@ -1826,6 +1827,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-13T00:01:02Z",
+ "restockd_checked_at": "2026-12-13T13:43:27Z",
  "restockd_seen": true
 }

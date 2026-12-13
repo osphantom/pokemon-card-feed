@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:00:35Z",
+ "generated_at": "2026-12-13T13:33:36Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -191,7 +191,7 @@
    "url": "https://www.tcgplayer.com/product/711385/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box",
    "catalog": 196.13,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Magic",
@@ -217,7 +217,7 @@
    "url": "https://www.tcgplayer.com/product/712909/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13-display",
    "catalog": 185.87,
    "verified": false,
-   "count": 1
+   "count": 0
   },
   {
    "game": "Lorcana",
@@ -509,14 +509,14 @@
    "game": "Riftbound",
    "name": "Vendetta - Booster Display",
    "set": "Vendetta",
-   "market": 131.83,
+   "market": 120.0,
    "release": "2026-07-31",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/693380/riftbound-league-of-legends-trading-card-game-vendetta-vendetta-booster-display",
    "catalog": 103.4,
    "verified": true,
-   "count": 13
+   "count": 14
   },
   {
    "game": "Riftbound",
@@ -821,7 +821,7 @@
    "game": "Star Wars Unlimited",
    "name": "Homeworlds - Booster Display",
    "set": "Homeworlds",
-   "market": 74.89,
+   "market": 69.99,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
@@ -847,7 +847,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 55.91,
+   "market": 57.23,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -893,7 +893,7 @@
    "url": "https://www.tcgplayer.com/product/711263/yugioh-beyond-the-brave-beyond-the-brave-booster-box-1st-edition",
    "catalog": 44.88,
    "verified": true,
-   "count": 31
+   "count": 32
   },
   {
    "game": "Magic",
@@ -938,14 +938,14 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 44.99,
+   "market": 39.99,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 40.43,
    "verified": true,
-   "count": 7
+   "count": 9
   },
   {
    "game": "Riftbound",
@@ -1055,14 +1055,14 @@
    "game": "One Piece",
    "name": "Double Pack Set Vol. 13",
    "set": "OP18: The Dominance of God",
-   "market": 41.99,
+   "market": 39.0,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13",
    "catalog": 23.48,
    "verified": true,
-   "count": 5
+   "count": 4
   },
   {
    "game": "Star Wars Unlimited",
@@ -1101,7 +1101,7 @@
    "url": "https://www.tcgplayer.com/product/717854/lorcana-tcg-hyperia-city-disney-lorcana-hyperia-city-2-player-starter-set",
    "catalog": 16.77,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Gundam",
@@ -1218,7 +1218,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.7,
    "verified": true,
-   "count": 27
+   "count": 28
   },
   {
    "game": "One Piece",
@@ -1231,7 +1231,7 @@
    "url": "https://www.tcgplayer.com/product/711383/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-pack",
    "catalog": 8.25,
    "verified": false,
-   "count": 0
+   "count": 1
   },
   {
    "game": "Riftbound",
@@ -1250,14 +1250,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Booster Box",
    "set": "Fabled",
-   "market": 749.99,
+   "market": 235.0,
    "release": "2025-09-05",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/645298/lorcana-tcg-fabled-disney-lorcana-fabled-booster-box",
    "catalog": 802.55,
    "verified": true,
-   "count": 14
+   "count": 15
   },
   {
    "game": "Gundam",
@@ -1302,14 +1302,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Box",
    "set": "Whispers in the Well",
-   "market": 233.0,
+   "market": 239.0,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/652703/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-box",
    "catalog": 240.36,
    "verified": true,
-   "count": 15
+   "count": 14
   },
   {
    "game": "Lorcana",
@@ -1328,14 +1328,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Wilds Unknown Booster Box",
    "set": "Wilds Unknown",
-   "market": 144.98,
+   "market": 142.95,
    "release": "2026-05-15",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/678165/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-box",
    "catalog": 221.02,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Lorcana",
@@ -1361,7 +1361,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 165.1,
    "verified": true,
-   "count": 21
+   "count": 20
   },
   {
    "game": "Gundam",
@@ -1419,7 +1419,7 @@
    "game": "Riftbound",
    "name": "Spiritforged - Booster Display",
    "set": "Spiritforged",
-   "market": 159.44,
+   "market": 159.99,
    "release": "2026-02-13",
    "presale": false,
    "current": false,
@@ -1504,7 +1504,7 @@
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 104.31,
    "verified": true,
-   "count": 19
+   "count": 18
   },
   {
    "game": "Digimon",
@@ -1601,14 +1601,14 @@
    "game": "Gundam",
    "name": "Stardust Trails Booster Box",
    "set": "Stardust Trails",
-   "market": 89.99,
+   "market": 74.99,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/710652/gundam-card-game-stardust-trails-stardust-trails-booster-box",
    "catalog": 83.23,
    "verified": true,
-   "count": 17
+   "count": 18
   },
   {
    "game": "One Piece",
@@ -1699,7 +1699,7 @@
    "url": "https://www.tcgplayer.com/product/719823/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-best-buddies-bundle",
    "catalog": 67.98,
    "verified": false,
-   "count": 1
+   "count": 2
   },
   {
    "game": "Lorcana",
@@ -1738,7 +1738,7 @@
    "url": "https://www.tcgplayer.com/product/645305/lorcana-tcg-fabled-disney-lorcana-fabled-starter-deck-emerald-and-ruby",
    "catalog": 54.68,
    "verified": false,
-   "count": 1
+   "count": 0
   },
   {
    "game": "Lorcana",
@@ -1809,14 +1809,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Azurite Sea Starter Deck Display",
    "set": "Azurite Sea",
-   "market": 49.8,
+   "market": 58.5,
    "release": "2024-11-25",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/578128/lorcana-tcg-azurite-sea-disney-lorcana-azurite-sea-starter-deck-display",
    "catalog": 49.8,
-   "verified": false,
-   "count": 2
+   "verified": true,
+   "count": 3
   },
   {
    "game": "Gundam",
@@ -2037,7 +2037,7 @@
    "url": "https://www.tcgplayer.com/product/682038/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-2-player-starter-set",
    "catalog": 13.89,
    "verified": true,
-   "count": 4
+   "count": 3
   },
   {
    "game": "One Piece",
@@ -2108,14 +2108,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Archazia's Island Starter Deck (Ruby & Sapphire)",
    "set": "Archazia's Island",
-   "market": 11.23,
+   "market": 14.95,
    "release": "2025-03-21",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/607802/lorcana-tcg-archazias-island-disney-lorcana-archazias-island-starter-deck-ruby-and-sapphire",
    "catalog": 11.23,
-   "verified": false,
-   "count": 1
+   "verified": true,
+   "count": 3
   },
   {
    "game": "Gundam",
@@ -2180,7 +2180,7 @@
    "url": "https://www.tcgplayer.com/product/678167/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-booster-pack",
    "catalog": 9.31,
    "verified": true,
-   "count": 24
+   "count": 25
   },
   {
    "game": "Yu-Gi-Oh",
@@ -2251,14 +2251,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Reign of Jafar Booster Pack",
    "set": "Reign of Jafar",
-   "market": 10.0,
+   "market": 9.17,
    "release": "2025-06-06",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/623063/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-pack",
    "catalog": 8.12,
    "verified": true,
-   "count": 16
+   "count": 17
   }
  ]
 }

@@ -1,18 +1,6 @@
 {
  "reddit-deals": {
-  "failures": 88,
-  "until": "2026-12-13T05:45:41Z"
- },
- "gn-raffles": {
-  "failures": 3,
-  "until": "2026-12-13T06:45:41Z"
- },
- "gn-onepiece": {
-  "failures": 3,
-  "until": "2026-12-13T06:45:41Z"
- },
- "gn-swu": {
-  "failures": 2,
-  "until": "2026-12-13T05:30:32Z"
+  "failures": 89,
+  "until": "2026-12-13T19:33:36Z"
  }
 }
