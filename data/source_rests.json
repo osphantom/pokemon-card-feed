@@ -2,5 +2,21 @@
  "reddit-deals": {
   "failures": 89,
   "until": "2026-12-13T19:33:36Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-13T16:30:31Z"
+ },
+ "gn-lorcana": {
+  "failures": 1,
+  "until": "2026-12-13T16:30:31Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-13T16:30:31Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-13T16:30:31Z"
  }
 }
