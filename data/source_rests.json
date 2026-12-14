@@ -4,7 +4,23 @@
   "until": "2026-12-14T07:45:36Z"
  },
  "gn-swu": {
+  "failures": 2,
+  "until": "2026-12-14T04:45:35Z"
+ },
+ "gn-pokeguardian": {
   "failures": 1,
-  "until": "2026-12-14T04:00:35Z"
+  "until": "2026-12-14T04:15:35Z"
+ },
+ "gn-preorder": {
+  "failures": 1,
+  "until": "2026-12-14T04:15:35Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-14T04:15:35Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-14T04:15:35Z"
  }
 }
