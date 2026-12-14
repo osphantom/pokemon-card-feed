@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "title": "What Pokémon restocked this week (Dec 7 to Dec 14, 2026)",
+   "link": "https://pokerestockapp.com/pokemon/this-week/",
+   "source": "PokeRestock",
+   "source_id": "pokerestock-news",
+   "publisher": "",
+   "published": "2026-12-14T22:25:44Z",
+   "category": "restocks",
+   "stores": [],
+   "hot": false,
+   "id": "d2ffc1af4084b6",
+   "first_seen": "2026-12-14T23:00:33Z"
+  },
+  {
    "title": "All One Piece TCG sets in release order and upcoming expansions",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBHR2FTeGxCcFNzLWFSSWs1M3h5bUViTXdDTzBQaXdLQ2Rud3dxNWh3eGVmSUsyZVlVWTlmdkxiN3dSU2dvQ3Y3QQ?oc=5",
    "source": "Google News: One Piece TCG",
@@ -145,6 +158,21 @@
    "hot": false,
    "id": "86f3f34d138933",
    "first_seen": "2026-12-14T18:00:30Z"
+  },
+  {
+   "title": "Pokémon Center Opens Flowing Fists Preorders on Dec. 14: $59.99 ETB, $26.94 Booster Bundle, $159.99 Booster Box",
+   "link": "https://pokerestockapp.com/pokemon/news/pokemon-center-flowing-fists-preorders-open-dec-14-etb-booster-box/",
+   "source": "PokeRestock",
+   "source_id": "pokerestock-news",
+   "publisher": "",
+   "published": "2026-12-14T14:21:00Z",
+   "category": "preorders",
+   "stores": [
+    "Pokémon Center"
+   ],
+   "hot": true,
+   "id": "feb9b6c8ee1d73",
+   "first_seen": "2026-12-14T23:00:33Z"
   },
   {
    "title": "Arcane Tinmen Unveils 'Magic: The Gathering x Dragon Shield' Mox Playmats",

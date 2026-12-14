@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:45:44Z",
+ "generated_at": "2026-12-14T23:00:33Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -213,6 +213,32 @@
    ],
    "market": 312.94,
    "count": 1,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "ball|lego|pikachu|poke",
+   "tokens": [
+    "lego",
+    "pikachu",
+    "poke",
+    "ball"
+   ],
+   "title": "LEGO® Pokémon Pikachu and Poké Ball - 72152",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-16",
+     "price": 153.75,
+     "count": 4
+    },
+    {
+     "date": "2026-12-14",
+     "price": 159.99,
+     "count": 3
+    }
+   ],
+   "market": 156.87,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -612,12 +638,12 @@
     },
     {
      "date": "2026-12-14",
-     "price": 117.0,
-     "count": 4
+     "price": 109.0,
+     "count": 3
     }
    ],
    "market": 120.0,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -1001,11 +1027,11 @@
     {
      "date": "2026-12-14",
      "price": 89.0,
-     "count": 4
+     "count": 3
     }
    ],
    "market": 84.0,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -1361,11 +1387,11 @@
     },
     {
      "date": "2026-12-14",
-     "price": 72.5,
+     "price": 70.0,
      "count": 22
     }
    ],
-   "market": 71.25,
+   "market": 70.0,
    "count": 22,
    "last_seen": "2026-12-14"
   },
@@ -1628,6 +1654,27 @@
    "last_seen": "2026-12-14"
   },
   {
+   "key": "box|building|eevee|lego",
+   "tokens": [
+    "lego",
+    "eevee",
+    "building",
+    "box"
+   ],
+   "title": "LEGO Pokemon Eevee #72151 Collectible Building Set 587 Pcs Brand New Sealed Box",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 39.99,
+     "count": 3
+    }
+   ],
+   "market": 39.99,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
    "key": "angel|blind|box|decorative|hippers|limited|mini|sonny",
    "tokens": [
     "sonny",
@@ -1729,11 +1776,11 @@
     },
     {
      "date": "2026-12-14",
-     "price": 15.85,
+     "price": 38.97,
      "count": 3
     }
    ],
-   "market": 37.39,
+   "market": 38.47,
    "count": 3,
    "last_seen": "2026-12-14"
   },
@@ -1751,7 +1798,7 @@
     "mini",
     "toys"
    ],
-   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys",
+   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
    "ship": "small",
    "history": [
     {
@@ -1901,12 +1948,71 @@
     },
     {
      "date": "2026-12-14",
-     "price": 45.99,
-     "count": 1
+     "price": 31.87,
+     "count": 2
     }
    ],
    "market": 31.99,
-   "count": 1,
+   "count": 2,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "advent|calendar|days|hot|needoh|schylling|squishmas",
+   "tokens": [
+    "needoh",
+    "squishmas",
+    "advent",
+    "calendar",
+    "days",
+    "schylling",
+    "hot"
+   ],
+   "title": "NeeDoh Squishmas Advent Calendar NEW SEALED 24 Days Schylling 2026 Hot Gift",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-20",
+     "price": 36.9,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 30.99,
+     "count": 4
+    },
+    {
+     "date": "2026-11-25",
+     "price": 30.49,
+     "count": 4
+    },
+    {
+     "date": "2026-11-26",
+     "price": 30.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-27",
+     "price": 30.99,
+     "count": 4
+    },
+    {
+     "date": "2026-11-28",
+     "price": 30.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 37.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 29.99,
+     "count": 3
+    }
+   ],
+   "market": 30.99,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -2260,12 +2366,12 @@
     },
     {
      "date": "2026-12-14",
-     "price": 25.7,
-     "count": 4
+     "price": 27.4,
+     "count": 3
     }
    ],
    "market": 27.5,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -2375,12 +2481,12 @@
     },
     {
      "date": "2026-12-14",
-     "price": 27.0,
-     "count": 5
+     "price": 21.99,
+     "count": 3
     }
    ],
    "market": 27.0,
-   "count": 5,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -2427,7 +2533,7 @@
     "confirmed",
     "doll"
    ],
-   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
+   "title": "POP MART 100% Mega Space Molly Series 3 Blind Box Confirmed Figure Toy Doll",
    "ship": "bundle",
    "history": [
     {
@@ -2582,6 +2688,34 @@
     }
    ],
    "market": 23.98,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "3d|ball|crystal|gengar|lamp|light|mew|mewtwo|night|pikachu|umbreon",
+   "tokens": [
+    "crystal",
+    "ball",
+    "3d",
+    "pikachu",
+    "mewtwo",
+    "mew",
+    "gengar",
+    "night",
+    "light",
+    "lamp",
+    "umbreon"
+   ],
+   "title": "Pokemon Crystal Ball 3D Pikachu Mewtwo Mew Gengar Night Light Lamp 06 Umbreon",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 23.46,
+     "count": 3
+    }
+   ],
+   "market": 23.46,
    "count": 3,
    "last_seen": "2026-12-14"
   },
@@ -2747,11 +2881,11 @@
     {
      "date": "2026-12-14",
      "price": 20.0,
-     "count": 5
+     "count": 4
     }
    ],
    "market": 20.0,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-14"
   },
   {
@@ -2968,6 +3102,37 @@
    ],
    "market": 18.99,
    "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "big|blind|box|energy|into|labubu|monsters|popmart|vinyl",
+   "tokens": [
+    "popmart",
+    "labubu",
+    "monsters",
+    "big",
+    "into",
+    "energy",
+    "vinyl",
+    "blind",
+    "box"
+   ],
+   "title": "NEW Authentic Popmart Labubu Monsters Big Into Energy Vinyl SEALED Blind Box US",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 18.99,
+     "count": 4
+    }
+   ],
+   "market": 18.99,
+   "count": 4,
    "last_seen": "2026-12-14"
   },
   {
@@ -3309,6 +3474,173 @@
    "last_seen": "2026-12-14"
   },
   {
+   "key": "angel|blind|blossom|box|case|cherry|full|hippers|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "cherry",
+    "blossom",
+    "series",
+    "blind",
+    "box",
+    "full",
+    "case"
+   ],
+   "title": "Sonny Angel HIPPERS Cherry Blossom Series Blind Box Full Case",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-16",
+     "price": 15.33,
+     "count": 2
+    },
+    {
+     "date": "2026-11-17",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-18",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-19",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 34.49,
+     "count": 2
+    },
+    {
+     "date": "2026-11-21",
+     "price": 15.17,
+     "count": 1
+    },
+    {
+     "date": "2026-11-22",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 469.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-24",
+     "price": 242.58,
+     "count": 2
+    },
+    {
+     "date": "2026-11-25",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 33.74,
+     "count": 4
+    },
+    {
+     "date": "2026-11-28",
+     "price": 15.49,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15.49,
+     "count": 1
+    },
+    {
+     "date": "2026-11-30",
+     "price": 15.49,
+     "count": 5
+    },
+    {
+     "date": "2026-12-01",
+     "price": 15.17,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 15.17,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 14.76,
+     "count": 4
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.33,
+     "count": 4
+    },
+    {
+     "date": "2026-12-05",
+     "price": 15.17,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 15.17,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 15.33,
+     "count": 2
+    },
+    {
+     "date": "2026-12-08",
+     "price": 15.49,
+     "count": 1
+    },
+    {
+     "date": "2026-12-09",
+     "price": 16.49,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 15.83,
+     "count": 4
+    },
+    {
+     "date": "2026-12-11",
+     "price": 17.23,
+     "count": 4
+    },
+    {
+     "date": "2026-12-12",
+     "price": 15.17,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 16.49,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 15.17,
+     "count": 3
+    }
+   ],
+   "market": 15.49,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
    "key": "blind|box|dark|glow|living|series|smiski",
    "tokens": [
     "smiski",
@@ -3415,6 +3747,117 @@
    ],
    "market": 14.99,
    "count": 2,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "anime|ball|crystal|eevee|gengar|led|light|mewtwo|night|pikachu",
+   "tokens": [
+    "crystal",
+    "ball",
+    "led",
+    "night",
+    "light",
+    "pikachu",
+    "eevee",
+    "gengar",
+    "mewtwo",
+    "anime"
+   ],
+   "title": "Pokemon Crystal Ball LED Night Light Pikachu Eevee Gengar Mewtwo Anime Gift",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "price": 14.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 14.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 14.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 14.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 14.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 14.95,
+     "count": 3
+    }
+   ],
+   "market": 14.95,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "angel|blind|box|cute|decorative|doll|hippers|mini|party|series|smiski",
+   "tokens": [
+    "hippers",
+    "smiski",
+    "cute",
+    "angel",
+    "party",
+    "series",
+    "decorative",
+    "mini",
+    "doll",
+    "blind",
+    "box"
+   ],
+   "title": "Hippers Smiski Cute Angel Party Series Decorative Mini Figures Doll Blind Box",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-24",
+     "price": 14.95,
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    }
+   ],
+   "market": 13.47,
+   "count": 1,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "dreaming",
+    "series",
+    "blind",
+    "box",
+    "random",
+    "mini"
+   ],
+   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    }
+   ],
+   "market": 12.0,
+   "count": 1,
    "last_seen": "2026-12-14"
   },
   {
@@ -3772,215 +4215,6 @@
    ],
    "market": 16.25,
    "count": 1,
-   "last_seen": "2026-12-13"
-  },
-  {
-   "key": "angel|blind|blossom|box|case|cherry|full|hippers|series|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "hippers",
-    "cherry",
-    "blossom",
-    "series",
-    "blind",
-    "box",
-    "full",
-    "case"
-   ],
-   "title": "Sonny Angel HIPPERS Cherry Blossom Series Blind Box Full Case",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-16",
-     "price": 15.33,
-     "count": 2
-    },
-    {
-     "date": "2026-11-17",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-19",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 34.49,
-     "count": 2
-    },
-    {
-     "date": "2026-11-21",
-     "price": 15.17,
-     "count": 1
-    },
-    {
-     "date": "2026-11-22",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 469.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-24",
-     "price": 242.58,
-     "count": 2
-    },
-    {
-     "date": "2026-11-25",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 33.74,
-     "count": 4
-    },
-    {
-     "date": "2026-11-28",
-     "price": 15.49,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 15.49,
-     "count": 1
-    },
-    {
-     "date": "2026-11-30",
-     "price": 15.49,
-     "count": 5
-    },
-    {
-     "date": "2026-12-01",
-     "price": 15.17,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 15.17,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 14.76,
-     "count": 4
-    },
-    {
-     "date": "2026-12-04",
-     "price": 15.33,
-     "count": 4
-    },
-    {
-     "date": "2026-12-05",
-     "price": 15.17,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 15.17,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 15.33,
-     "count": 2
-    },
-    {
-     "date": "2026-12-08",
-     "price": 15.49,
-     "count": 1
-    },
-    {
-     "date": "2026-12-09",
-     "price": 16.49,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 15.83,
-     "count": 4
-    },
-    {
-     "date": "2026-12-11",
-     "price": 17.23,
-     "count": 4
-    },
-    {
-     "date": "2026-12-12",
-     "price": 15.17,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 16.49,
-     "count": 3
-    }
-   ],
-   "market": 15.49,
-   "count": 3,
-   "last_seen": "2026-12-13"
-  },
-  {
-   "key": "anime|ball|crystal|eevee|gengar|led|light|mewtwo|night|pikachu",
-   "tokens": [
-    "crystal",
-    "ball",
-    "led",
-    "night",
-    "light",
-    "pikachu",
-    "eevee",
-    "gengar",
-    "mewtwo",
-    "anime"
-   ],
-   "title": "Pokemon Crystal Ball LED Night Light Pikachu Eevee Gengar Mewtwo Anime Gift",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-12-09",
-     "price": 14.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 14.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 14.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 14.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 14.95,
-     "count": 3
-    }
-   ],
-   "market": 14.95,
-   "count": 3,
    "last_seen": "2026-12-13"
   },
   {
@@ -5840,32 +6074,6 @@
    "last_seen": "2026-12-05"
   },
   {
-   "key": "big|blind|box|energy|into|labubu|monsters|popmart|vinyl",
-   "tokens": [
-    "popmart",
-    "labubu",
-    "monsters",
-    "big",
-    "into",
-    "energy",
-    "vinyl",
-    "blind",
-    "box"
-   ],
-   "title": "NEW Authentic popmart Labubu Monsters Big Into Energy Vinyl SEALED Blind box",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-05",
-     "price": 18.99,
-     "count": 3
-    }
-   ],
-   "market": 18.99,
-   "count": 3,
-   "last_seen": "2026-12-05"
-  },
-  {
    "key": "backpack|espeon|loungefly|mini|ombre|umbreon",
    "tokens": [
     "loungefly",
@@ -6570,60 +6778,6 @@
    "last_seen": "2026-11-30"
   },
   {
-   "key": "advent|calendar|days|hot|needoh|schylling|squishmas",
-   "tokens": [
-    "needoh",
-    "squishmas",
-    "advent",
-    "calendar",
-    "days",
-    "schylling",
-    "hot"
-   ],
-   "title": "NeeDoh Squishmas Advent Calendar NEW SEALED 24 Days Schylling 2026 Hot Gift",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-20",
-     "price": 36.9,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 30.99,
-     "count": 4
-    },
-    {
-     "date": "2026-11-25",
-     "price": 30.49,
-     "count": 4
-    },
-    {
-     "date": "2026-11-26",
-     "price": 30.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-27",
-     "price": 30.99,
-     "count": 4
-    },
-    {
-     "date": "2026-11-28",
-     "price": 30.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 37.0,
-     "count": 3
-    }
-   ],
-   "market": 30.99,
-   "count": 3,
-   "last_seen": "2026-11-30"
-  },
-  {
    "key": "hasbro|monopoly",
    "tokens": [
     "hasbro",
@@ -7136,34 +7290,6 @@
    "last_seen": "2026-11-24"
   },
   {
-   "key": "angel|blind|box|cute|decorative|doll|hippers|mini|party|series|smiski",
-   "tokens": [
-    "hippers",
-    "smiski",
-    "cute",
-    "angel",
-    "party",
-    "series",
-    "decorative",
-    "mini",
-    "doll",
-    "blind",
-    "box"
-   ],
-   "title": "Hippers Smiski Cute Angel Party Series Decorative Mini Figures Doll Blind Box",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-24",
-     "price": 14.95,
-     "count": 1
-    }
-   ],
-   "market": 14.95,
-   "count": 1,
-   "last_seen": "2026-11-24"
-  },
-  {
    "key": "blind|box|exciting|labubu|macaron|monsters|single",
    "tokens": [
     "labubu",
@@ -7571,27 +7697,6 @@
     }
    ],
    "market": 255.82,
-   "count": 4,
-   "last_seen": "2026-11-16"
-  },
-  {
-   "key": "ball|lego|pikachu|poke",
-   "tokens": [
-    "lego",
-    "pikachu",
-    "poke",
-    "ball"
-   ],
-   "title": "LEGO POKEMON 72152 PIKACHU AND POKE BALL, SEALED",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-16",
-     "price": 153.75,
-     "count": 4
-    }
-   ],
-   "market": 153.75,
    "count": 4,
    "last_seen": "2026-11-16"
   },
