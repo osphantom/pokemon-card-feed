@@ -3,8 +3,12 @@
   "failures": 92,
   "until": "2026-12-14T14:00:41Z"
  },
- "gn-promo-stores": {
+ "gn-raffles": {
   "failures": 1,
-  "until": "2026-12-14T08:00:41Z"
+  "until": "2026-12-14T08:15:38Z"
+ },
+ "gn-swu": {
+  "failures": 1,
+  "until": "2026-12-14T08:15:38Z"
  }
 }
