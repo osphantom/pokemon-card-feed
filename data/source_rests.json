@@ -3,16 +3,8 @@
   "failures": 94,
   "until": "2026-12-15T02:15:35Z"
  },
- "polygon": {
-  "failures": 1,
-  "until": "2026-12-14T23:00:33Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-14T23:00:33Z"
- },
  "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-14T23:00:33Z"
+  "failures": 2,
+  "until": "2026-12-14T23:45:36Z"
  }
 }
