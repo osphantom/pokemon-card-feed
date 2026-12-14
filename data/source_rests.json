@@ -3,12 +3,12 @@
   "failures": 92,
   "until": "2026-12-14T14:00:41Z"
  },
- "gn-official": {
+ "gn-onepiece": {
   "failures": 1,
-  "until": "2026-12-14T09:45:44Z"
+  "until": "2026-12-14T10:00:38Z"
  },
- "gn-preorder": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-14T09:45:44Z"
+  "until": "2026-12-14T10:00:38Z"
  }
 }
