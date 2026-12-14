@@ -2,5 +2,13 @@
  "reddit-deals": {
   "failures": 94,
   "until": "2026-12-15T02:15:35Z"
+ },
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-14T22:00:31Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-14T22:00:31Z"
  }
 }
