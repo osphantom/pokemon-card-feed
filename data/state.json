@@ -810,6 +810,7 @@
   "morning:2026-12-11",
   "morning:2026-12-12",
   "morning:2026-12-13",
+  "morning:2026-12-14",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Target:2026-11-09",
   "raffle-ping:Target:2026-11-18",
@@ -890,6 +891,7 @@
   "restockd:2026-12-11:b83b7bc570",
   "restockd:2026-12-12:1f9edbcdf6",
   "restockd:2026-12-12:ac97bb0841",
+  "restockd:2026-12-14:1e58fa060e",
   "sams-sheet:984340698:November 16, 2026",
   "window:pc-queue:2026-12-02",
   "window:pc-queue:2026-12-09",
@@ -1832,6 +1834,6 @@
   "Amazon:Magic: Star Trek - Collector Booster Display",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-14T00:55:37Z",
+ "restockd_checked_at": "2026-12-14T12:01:01Z",
  "restockd_seen": true
 }
