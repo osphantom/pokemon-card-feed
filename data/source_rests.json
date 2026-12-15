@@ -2,5 +2,13 @@
  "reddit-deals": {
   "failures": 95,
   "until": "2026-12-15T08:30:41Z"
+ },
+ "gn-lorcana": {
+  "failures": 1,
+  "until": "2026-12-15T06:45:33Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-15T06:45:33Z"
  }
 }
