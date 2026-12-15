@@ -6,5 +6,13 @@
  "gn-promo-stores": {
   "failures": 2,
   "until": "2026-12-15T01:15:46Z"
+ },
+ "gn-official": {
+  "failures": 1,
+  "until": "2026-12-15T01:15:33Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-15T01:15:33Z"
  }
 }
