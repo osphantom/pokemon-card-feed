@@ -3,8 +3,24 @@
   "failures": 97,
   "until": "2026-12-15T20:45:33Z"
  },
- "gn-lorcana": {
-  "failures": 2,
-  "until": "2026-12-15T16:00:36Z"
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-15T16:00:46Z"
+ },
+ "gn-release": {
+  "failures": 1,
+  "until": "2026-12-15T16:00:46Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-15T16:00:46Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-15T16:00:46Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-15T16:00:46Z"
  }
 }
