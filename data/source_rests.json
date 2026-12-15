@@ -3,8 +3,16 @@
   "failures": 97,
   "until": "2026-12-15T20:45:33Z"
  },
- "gn-preorder": {
+ "gn-pokemon-center": {
   "failures": 1,
-  "until": "2026-12-15T18:15:47Z"
+  "until": "2026-12-15T18:30:55Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-15T18:30:55Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-15T18:30:55Z"
  }
 }
