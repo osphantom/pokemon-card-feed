@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:15:35Z",
+ "generated_at": "2026-12-15T21:30:33Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -692,11 +692,11 @@
     {
      "date": "2026-12-15",
      "price": 99.99,
-     "count": 4
+     "count": 5
     }
    ],
    "market": 102.48,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-15"
   },
   {
@@ -1583,6 +1583,153 @@
    "last_seen": "2026-12-15"
   },
   {
+   "key": "cubone|gengars|lego|showdown|spooky",
+   "tokens": [
+    "lego",
+    "cubone",
+    "gengars",
+    "spooky",
+    "showdown"
+   ],
+   "title": "LEGO Pokemon 72166 Cubone and Gengar's Spooky Showdown NIB 782 pcs",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "price": 66.45,
+     "count": 3
+    }
+   ],
+   "market": 66.45,
+   "count": 3,
+   "last_seen": "2026-12-15"
+  },
+  {
+   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
+   "tokens": [
+    "opening",
+    "scene",
+    "mug",
+    "oz",
+    "gengar",
+    "nidorino",
+    "retro",
+    "center"
+   ],
+   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-16",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-17",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-18",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-19",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-20",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.99,
+     "count": 3
+    }
+   ],
+   "market": 50.0,
+   "count": 3,
+   "last_seen": "2026-12-15"
+  },
+  {
    "key": "angel|blind|box|decorative|hippers|limited|mini|sonny",
    "tokens": [
     "sonny",
@@ -1689,12 +1836,12 @@
     },
     {
      "date": "2026-12-15",
-     "price": 38.97,
-     "count": 3
+     "price": 25.42,
+     "count": 2
     }
    ],
-   "market": 38.97,
-   "count": 3,
+   "market": 37.98,
+   "count": 2,
    "last_seen": "2026-12-15"
   },
   {
@@ -2641,11 +2788,11 @@
     {
      "date": "2026-12-15",
      "price": 20.0,
-     "count": 5
+     "count": 4
     }
    ],
    "market": 20.0,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-15"
   },
   {
@@ -2866,12 +3013,12 @@
     },
     {
      "date": "2026-12-15",
-     "price": 18.99,
-     "count": 3
+     "price": 19.49,
+     "count": 4
     }
    ],
    "market": 18.99,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-15"
   },
   {
@@ -3240,12 +3387,43 @@
     },
     {
      "date": "2026-12-15",
-     "price": 19.99,
-     "count": 5
+     "price": 18.99,
+     "count": 4
     }
    ],
    "market": 17.99,
-   "count": 5,
+   "count": 4,
+   "last_seen": "2026-12-15"
+  },
+  {
+   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "dreaming",
+    "series",
+    "blind",
+    "box",
+    "random",
+    "mini"
+   ],
+   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "price": 20.0,
+     "count": 1
+    }
+   ],
+   "market": 16.0,
+   "count": 1,
    "last_seen": "2026-12-15"
   },
   {
@@ -3412,12 +3590,12 @@
     },
     {
      "date": "2026-12-15",
-     "price": 19.5,
-     "count": 3
+     "price": 14.49,
+     "count": 2
     }
    ],
    "market": 15.49,
-   "count": 3,
+   "count": 2,
    "last_seen": "2026-12-15"
   },
   {
@@ -3535,34 +3713,24 @@
    "last_seen": "2026-12-15"
   },
   {
-   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "key": "charmeleon|funko|pop|vinyl",
    "tokens": [
-    "sonny",
-    "angel",
-    "hippers",
-    "dreaming",
-    "series",
-    "blind",
-    "box",
-    "random",
-    "mini"
+    "funko",
+    "pop",
+    "vinyl",
+    "charmeleon"
    ],
-   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
-   "ship": "small",
+   "title": "Funko Pop! Vinyl: Pokémon - Charmeleon #1157",
+   "ship": "pack",
    "history": [
     {
-     "date": "2026-12-14",
-     "price": 12.0,
-     "count": 1
-    },
-    {
      "date": "2026-12-15",
-     "price": 12.0,
-     "count": 1
+     "price": 14.0,
+     "count": 2
     }
    ],
-   "market": 12.0,
-   "count": 1,
+   "market": 14.0,
+   "count": 2,
    "last_seen": "2026-12-15"
   },
   {
@@ -4683,126 +4851,6 @@
     }
    ],
    "market": 60.0,
-   "count": 3,
-   "last_seen": "2026-12-12"
-  },
-  {
-   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
-   "tokens": [
-    "opening",
-    "scene",
-    "mug",
-    "oz",
-    "gengar",
-    "nidorino",
-    "retro",
-    "center"
-   ],
-   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-16",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-17",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-18",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-19",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-20",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 50.0,
-     "count": 3
-    }
-   ],
-   "market": 50.0,
    "count": 3,
    "last_seen": "2026-12-12"
   },
