@@ -3,20 +3,8 @@
   "failures": 97,
   "until": "2026-12-15T20:45:33Z"
  },
- "gn-raffles": {
+ "gn-preorder": {
   "failures": 1,
-  "until": "2026-12-15T18:00:35Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-15T18:00:35Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2026-12-15T18:00:35Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-15T18:00:35Z"
+  "until": "2026-12-15T18:15:47Z"
  }
 }
