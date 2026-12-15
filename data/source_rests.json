@@ -10,13 +10,5 @@
  "gn-swu": {
   "failures": 2,
   "until": "2026-12-15T23:15:44Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2026-12-15T22:45:44Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-15T22:45:44Z"
  }
 }
