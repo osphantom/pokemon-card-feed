@@ -3,16 +3,12 @@
   "failures": 94,
   "until": "2026-12-15T02:15:35Z"
  },
- "gn-promo-stores": {
-  "failures": 2,
-  "until": "2026-12-15T01:15:46Z"
- },
- "gn-official": {
+ "gn-raffles": {
   "failures": 1,
-  "until": "2026-12-15T01:15:33Z"
+  "until": "2026-12-15T01:30:40Z"
  },
- "gn-market": {
+ "gn-promos": {
   "failures": 1,
-  "until": "2026-12-15T01:15:33Z"
+  "until": "2026-12-15T01:30:40Z"
  }
 }
