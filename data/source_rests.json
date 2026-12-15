@@ -10,5 +10,9 @@
  "gn-onepiece": {
   "failures": 2,
   "until": "2026-12-15T04:45:37Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-15T04:30:42Z"
  }
 }
