@@ -3,40 +3,8 @@
   "failures": 95,
   "until": "2026-12-15T08:30:41Z"
  },
- "gn-raffles": {
-  "failures": 2,
-  "until": "2026-12-15T03:30:44Z"
- },
- "gn-mtg": {
-  "failures": 2,
-  "until": "2026-12-15T03:30:44Z"
- },
  "gn-swu": {
   "failures": 2,
   "until": "2026-12-15T03:45:44Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
- },
- "gn-official": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-15T03:30:32Z"
  }
 }
