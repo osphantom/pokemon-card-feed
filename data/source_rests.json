@@ -3,8 +3,24 @@
   "failures": 97,
   "until": "2026-12-15T20:45:33Z"
  },
- "gn-mtg": {
+ "gn-pokemon-center": {
   "failures": 1,
-  "until": "2026-12-15T16:45:36Z"
+  "until": "2026-12-15T17:00:46Z"
+ },
+ "gn-market": {
+  "failures": 1,
+  "until": "2026-12-15T17:00:46Z"
+ },
+ "gn-promos": {
+  "failures": 1,
+  "until": "2026-12-15T17:00:46Z"
+ },
+ "gn-promo-stores": {
+  "failures": 1,
+  "until": "2026-12-15T17:00:46Z"
+ },
+ "gn-onepiece": {
+  "failures": 1,
+  "until": "2026-12-15T17:00:46Z"
  }
 }
