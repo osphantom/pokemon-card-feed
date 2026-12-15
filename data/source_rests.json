@@ -4,11 +4,11 @@
   "until": "2026-12-15T20:45:33Z"
  },
  "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-15T15:15:33Z"
+  "failures": 2,
+  "until": "2026-12-15T16:00:36Z"
  },
- "gn-onepiece": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-15T15:15:33Z"
+  "until": "2026-12-15T15:30:36Z"
  }
 }
