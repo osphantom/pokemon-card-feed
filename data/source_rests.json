@@ -2,5 +2,25 @@
  "reddit-deals": {
   "failures": 96,
   "until": "2026-12-15T14:45:32Z"
+ },
+ "gn-pokebeach": {
+  "failures": 1,
+  "until": "2026-12-15T10:30:38Z"
+ },
+ "gn-pokeguardian": {
+  "failures": 1,
+  "until": "2026-12-15T10:30:38Z"
+ },
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-15T10:30:38Z"
+ },
+ "gn-release": {
+  "failures": 1,
+  "until": "2026-12-15T10:30:38Z"
+ },
+ "gn-raffles": {
+  "failures": 1,
+  "until": "2026-12-15T10:30:38Z"
  }
 }
