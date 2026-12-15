@@ -6,9 +6,5 @@
  "gn-lorcana": {
   "failures": 2,
   "until": "2026-12-15T16:00:36Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2026-12-15T15:44:03Z"
  }
 }
