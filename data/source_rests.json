@@ -1,6 +1,18 @@
 {
  "reddit-deals": {
-  "failures": 97,
-  "until": "2026-12-15T20:45:33Z"
+  "failures": 98,
+  "until": "2026-12-16T03:00:37Z"
+ },
+ "gn-restockd": {
+  "failures": 1,
+  "until": "2026-12-15T21:00:37Z"
+ },
+ "gn-pokebeach": {
+  "failures": 1,
+  "until": "2026-12-15T21:00:37Z"
+ },
+ "gn-mtg": {
+  "failures": 1,
+  "until": "2026-12-15T21:00:37Z"
  }
 }
