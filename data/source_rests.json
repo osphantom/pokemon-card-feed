@@ -3,16 +3,8 @@
   "failures": 97,
   "until": "2026-12-15T20:45:33Z"
  },
- "gn-promo-stores": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-15T16:30:38Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2026-12-15T16:30:38Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2026-12-15T16:30:38Z"
+  "until": "2026-12-15T16:45:36Z"
  }
 }
