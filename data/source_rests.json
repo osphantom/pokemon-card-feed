@@ -6,9 +6,5 @@
  "gn-onepiece": {
   "failures": 3,
   "until": "2026-12-16T00:45:44Z"
- },
- "gn-swu": {
-  "failures": 2,
-  "until": "2026-12-15T23:15:44Z"
  }
 }
