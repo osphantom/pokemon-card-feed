@@ -4,19 +4,19 @@
   "until": "2026-12-16T03:00:37Z"
  },
  "gn-onepiece": {
-  "failures": 2,
-  "until": "2026-12-15T22:45:34Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2026-12-15T22:30:32Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2026-12-15T22:30:32Z"
+  "failures": 3,
+  "until": "2026-12-16T00:45:44Z"
  },
  "gn-swu": {
+  "failures": 2,
+  "until": "2026-12-15T23:15:44Z"
+ },
+ "gn-preorder": {
   "failures": 1,
-  "until": "2026-12-15T22:30:32Z"
+  "until": "2026-12-15T22:45:44Z"
+ },
+ "gn-pokemon-center": {
+  "failures": 1,
+  "until": "2026-12-15T22:45:44Z"
  }
 }
