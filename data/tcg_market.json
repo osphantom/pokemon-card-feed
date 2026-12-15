@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:00:33Z",
+ "generated_at": "2026-12-15T10:15:35Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -691,7 +691,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 77.07,
+   "market": 78.67,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -1003,14 +1003,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Klingon Fury",
    "set": "Commander: Star Trek",
-   "market": 37.99,
+   "market": 40.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 31.81,
    "verified": true,
-   "count": 25
+   "count": 24
   },
   {
    "game": "One Piece",
@@ -1348,7 +1348,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 182.5,
    "verified": true,
-   "count": 22
+   "count": 23
   },
   {
    "game": "Gundam",
@@ -1406,14 +1406,14 @@
    "game": "Riftbound",
    "name": "Spiritforged - Booster Display",
    "set": "Spiritforged",
-   "market": 164.99,
+   "market": 175.0,
    "release": "2026-02-13",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/661934/riftbound-league-of-legends-trading-card-game-spiritforged-spiritforged-booster-display",
    "catalog": 153.1,
    "verified": true,
-   "count": 7
+   "count": 6
   },
   {
    "game": "Gundam",
@@ -1549,7 +1549,7 @@
    "game": "Riftbound",
    "name": "Radiance - Booster Display",
    "set": "Radiance",
-   "market": 95.0,
+   "market": 94.99,
    "release": null,
    "presale": false,
    "current": false,
@@ -2069,14 +2069,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Pack",
    "set": "Whispers in the Well",
-   "market": 13.98,
+   "market": 15.0,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/652701/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-pack",
    "catalog": 11.45,
    "verified": true,
-   "count": 11
+   "count": 10
   },
   {
    "game": "Lorcana",
@@ -2108,7 +2108,7 @@
    "game": "Gundam",
    "name": "Starter Deck 10: Generation Pulse",
    "set": "Starter Deck 10: Generation Pulse",
-   "market": 27.89,
+   "market": 30.0,
    "release": null,
    "presale": false,
    "current": false,
@@ -2173,20 +2173,20 @@
    "game": "Riftbound",
    "name": "Unleashed - Booster Pack",
    "set": "Unleashed",
-   "market": 9.99,
+   "market": 10.0,
    "release": "2026-05-08",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/678149/riftbound-league-of-legends-trading-card-game-unleashed-unleashed-booster-pack",
    "catalog": 9.3,
    "verified": true,
-   "count": 34
+   "count": 35
   },
   {
    "game": "Lorcana",
    "name": "Disney Lorcana: Wilds Unknown Booster Pack",
    "set": "Wilds Unknown",
-   "market": 10.5,
+   "market": 10.98,
    "release": "2026-05-15",
    "presale": false,
    "current": false,

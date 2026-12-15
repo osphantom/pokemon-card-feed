@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:00:33Z",
+ "generated_at": "2026-12-15T10:15:35Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -75,11 +75,6 @@
    "title": "Snorlax Bean Bag",
    "ship": "box",
    "history": [
-    {
-     "date": "2026-11-14",
-     "price": 363.94,
-     "count": 3
-    },
     {
      "date": "2026-11-15",
      "price": 476.45,
@@ -209,37 +204,16 @@
      "date": "2026-12-14",
      "price": 599.95,
      "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "price": 599.95,
+     "count": 1
     }
    ],
    "market": 312.94,
    "count": 1,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "ball|lego|pikachu|poke",
-   "tokens": [
-    "lego",
-    "pikachu",
-    "poke",
-    "ball"
-   ],
-   "title": "LEGO® Pokémon Pikachu and Poké Ball - 72152",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-16",
-     "price": 153.75,
-     "count": 4
-    },
-    {
-     "date": "2026-12-14",
-     "price": 159.99,
-     "count": 3
-    }
-   ],
-   "market": 156.87,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "espeon|gaming|headset|kraken|limited|razer|umbreon|v4",
@@ -256,11 +230,6 @@
    "title": "Razer Pokemon Espeon Umbreon Kraken X V4 Gaming Headset Limited Edition NEW",
    "ship": "bundle",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 133.97,
-     "count": 4
-    },
     {
      "date": "2026-11-16",
      "price": 133.97,
@@ -405,11 +374,16 @@
      "date": "2026-12-14",
      "price": 133.97,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 133.97,
+     "count": 4
     }
    ],
    "market": 133.97,
    "count": 4,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "eevee|gaming|headset|kraken|pikachu|razer|v4|wired",
@@ -515,11 +489,16 @@
      "date": "2026-12-14",
      "price": 132.25,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 132.25,
+     "count": 3
     }
    ],
    "market": 132.25,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "amuseable|blue|christmas|jellycat|large|retired|spruce|tree",
@@ -536,11 +515,6 @@
    "title": "Jellycat LARGE Amuseable Blue Spruce Christmas Tree 18\"-Retired",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-14",
-     "price": 120.0,
-     "count": 3
-    },
     {
      "date": "2026-11-15",
      "price": 120.0,
@@ -640,11 +614,16 @@
      "date": "2026-12-14",
      "price": 109.0,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 109.5,
+     "count": 4
     }
    ],
    "market": 120.0,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "count": 4,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "black|friday|needoh|sampler|schylling|sensory|walmart",
@@ -669,64 +648,41 @@
      "date": "2026-12-14",
      "price": 117.1,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 117.1,
+     "count": 3
     }
    ],
    "market": 117.1,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
-   "key": "chest|collectors|eevee|lunchbox|tin|treasure",
+   "key": "battle|charizard|jolteon|lego|play|smart|ultimate|vs",
    "tokens": [
-    "eevee",
-    "collectors",
-    "treasure",
-    "chest",
-    "lunchbox",
-    "tin"
+    "lego",
+    "smart",
+    "play",
+    "charizard",
+    "vs",
+    "jolteon",
+    "ultimate",
+    "battle"
    ],
-   "title": "New Sealed Pokemon 2021 Eevee Collector's Treasure Chest Lunchbox Tin",
-   "ship": "pack",
+   "title": "LEGO Pokémon SMART Play: Charizard vs. Jolteon Ultimate Battle 72167",
+   "ship": "bundle",
    "history": [
     {
-     "date": "2026-12-03",
-     "price": 104.95,
+     "date": "2026-11-19",
+     "price": 108.0,
      "count": 3
     },
     {
-     "date": "2026-12-04",
-     "price": 104.95,
+     "date": "2026-11-26",
+     "price": 104.98,
      "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 104.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 104.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 104.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 104.95,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 97.47,
-     "count": 4
-    },
-    {
-     "date": "2026-12-10",
-     "price": 97.47,
-     "count": 4
     },
     {
      "date": "2026-12-12",
@@ -734,91 +690,42 @@
      "count": 3
     },
     {
-     "date": "2026-12-13",
-     "price": 90.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 90.0,
-     "count": 3
+     "date": "2026-12-15",
+     "price": 99.99,
+     "count": 4
     }
    ],
-   "market": 104.95,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "market": 102.48,
+   "count": 4,
+   "last_seen": "2026-12-15"
   },
   {
-   "key": "advent|calendar|christmas|needoh|schylling",
+   "key": "advent|calendar|christmas|factory|needoh|schylling",
    "tokens": [
     "schylling",
     "needoh",
     "christmas",
     "advent",
-    "calendar"
+    "calendar",
+    "factory"
    ],
-   "title": "Schylling NeeDoh Christmas Advent Calendar 2026 – New Sealed",
+   "title": "Authentic Schylling Needoh Christmas Advent Calendar 2026 Factory SEALED",
    "ship": "small",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 105.0,
+     "date": "2026-12-04",
+     "price": 128.49,
      "count": 5
-    },
-    {
-     "date": "2026-11-21",
-     "price": 99.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 88.97,
-     "count": 4
-    },
-    {
-     "date": "2026-11-26",
-     "price": 80.0,
-     "count": 7
-    },
-    {
-     "date": "2026-11-27",
-     "price": 79.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-28",
-     "price": 93.06,
-     "count": 4
-    },
-    {
-     "date": "2026-11-29",
-     "price": 75.0,
-     "count": 6
-    },
-    {
-     "date": "2026-11-30",
-     "price": 88.88,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 88.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-02",
-     "price": 85.0,
-     "count": 3
     },
     {
      "date": "2026-12-05",
-     "price": 90.99,
-     "count": 3
+     "price": 106.45,
+     "count": 5
     },
     {
      "date": "2026-12-06",
-     "price": 90.99,
-     "count": 3
+     "price": 106.72,
+     "count": 4
     },
     {
      "date": "2026-12-07",
@@ -827,43 +734,142 @@
     },
     {
      "date": "2026-12-08",
-     "price": 90.99,
-     "count": 3
+     "price": 93.2,
+     "count": 4
     },
     {
      "date": "2026-12-09",
-     "price": 90.99,
+     "price": 100.0,
      "count": 3
     },
     {
      "date": "2026-12-10",
-     "price": 90.99,
-     "count": 5
-    },
-    {
-     "date": "2026-12-11",
-     "price": 88.95,
-     "count": 6
-    },
-    {
-     "date": "2026-12-12",
-     "price": 88.95,
-     "count": 6
-    },
-    {
-     "date": "2026-12-13",
-     "price": 112.99,
+     "price": 94.72,
      "count": 4
     },
     {
-     "date": "2026-12-14",
-     "price": 134.99,
+     "date": "2026-12-11",
+     "price": 94.72,
+     "count": 4
+    },
+    {
+     "date": "2026-12-12",
+     "price": 87.22,
+     "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 97.75,
      "count": 3
     }
    ],
-   "market": 90.99,
+   "market": 98.88,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
+  },
+  {
+   "key": "gaming|gengar|headset|kitty|kraken|razer|v2",
+   "tokens": [
+    "razer",
+    "kraken",
+    "kitty",
+    "v2",
+    "gengar",
+    "gaming",
+    "headset"
+   ],
+   "title": "Razer Kraken Kitty V2 Pokemon Gengar Edition Gaming Headset",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-17",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-18",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 87.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-01",
+     "price": 87.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-02",
+     "price": 87.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-03",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 89.99,
+     "count": 3
+    }
+   ],
+   "market": 88.99,
+   "count": 3,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "artisan|batch|craft|from|keycaps|unmounted|unused",
@@ -879,11 +885,6 @@
    "title": "S-Craft Artisan Pokemon Keycaps from Batch 6 (2022) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 84.0,
-     "count": 7
-    },
     {
      "date": "2026-11-16",
      "price": 84.0,
@@ -1028,11 +1029,16 @@
      "date": "2026-12-14",
      "price": 89.0,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 84.0,
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "count": 5,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "gaming|headset|kanto|kraken|razer|starters|v4|wired",
@@ -1183,11 +1189,16 @@
      "date": "2026-12-14",
      "price": 75.0,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 75.0,
+     "count": 3
     }
    ],
    "market": 75.0,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "gogh|museum|pikachu|plush|van",
@@ -1201,11 +1212,6 @@
    "title": "Van Gogh Museum Pikachu Plush",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 69.99,
-     "count": 27
-    },
     {
      "date": "2026-11-16",
      "price": 69.99,
@@ -1350,11 +1356,16 @@
      "date": "2026-12-14",
      "price": 79.99,
      "count": 20
+    },
+    {
+     "date": "2026-12-15",
+     "price": 79.99,
+     "count": 20
     }
    ],
    "market": 73.99,
    "count": 20,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "box|needoh|sampler|schylling|sensory|squishies|unopened",
@@ -1389,11 +1400,16 @@
      "date": "2026-12-14",
      "price": 70.0,
      "count": 22
+    },
+    {
+     "date": "2026-12-15",
+     "price": 70.0,
+     "count": 21
     }
    ],
    "market": 70.0,
-   "count": 22,
-   "last_seen": "2026-12-14"
+   "count": 21,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "cube|doh|nee|nice|orange|squeeze|squishy|stack|tactile",
@@ -1411,11 +1427,6 @@
    "title": "Nee Doh Nice Cube Stack Pack Orange Tactile Squishy Squeeze Toy Set Exclusive",
    "ship": "small",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 78.0,
-     "count": 3
-    },
     {
      "date": "2026-11-16",
      "price": 74.99,
@@ -1560,119 +1571,16 @@
      "date": "2026-12-14",
      "price": 67.5,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 67.5,
+     "count": 4
     }
    ],
-   "market": 68.75,
+   "market": 67.5,
    "count": 4,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "215u|controller|green|hori|horipad|nsx|pixel|switch|turbo|wireless",
-   "tokens": [
-    "hori",
-    "wireless",
-    "horipad",
-    "turbo",
-    "pixel",
-    "green",
-    "switch",
-    "controller",
-    "nsx",
-    "215u"
-   ],
-   "title": "New Hori Wireless Horipad Turbo Pokemon Pixel Green NSX-215U Controller Switch",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-29",
-     "price": 56.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 56.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 53.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 53.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 53.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 53.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 53.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 53.99,
-     "count": 3
-    }
-   ],
-   "market": 53.99,
-   "count": 3,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "box|building|eevee|lego",
-   "tokens": [
-    "lego",
-    "eevee",
-    "building",
-    "box"
-   ],
-   "title": "LEGO Pokemon Eevee #72151 Collectible Building Set 587 Pcs Brand New Sealed Box",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-12-14",
-     "price": 39.99,
-     "count": 3
-    }
-   ],
-   "market": 39.99,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "angel|blind|box|decorative|hippers|limited|mini|sonny",
@@ -1778,11 +1686,16 @@
      "date": "2026-12-14",
      "price": 38.97,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 38.97,
+     "count": 3
     }
    ],
-   "market": 38.47,
+   "market": 38.97,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "angel|blind|box|day|love|mini|rainy|series|sonny|toys",
@@ -1801,11 +1714,6 @@
    "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA",
    "ship": "small",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 31.99,
-     "count": 1
-    },
     {
      "date": "2026-11-16",
      "price": 31.99,
@@ -1950,11 +1858,16 @@
      "date": "2026-12-14",
      "price": 31.87,
      "count": 2
+    },
+    {
+     "date": "2026-12-15",
+     "price": 45.99,
+     "count": 1
     }
    ],
    "market": 31.99,
-   "count": 2,
-   "last_seen": "2026-12-14"
+   "count": 1,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "advent|calendar|days|hot|needoh|schylling|squishmas",
@@ -2009,116 +1922,16 @@
      "date": "2026-12-14",
      "price": 29.99,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 29.99,
+     "count": 3
     }
    ],
    "market": 30.99,
    "count": 3,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "angel|blind|box|cat|christmas|series|single|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "cat",
-    "christmas",
-    "series",
-    "single",
-    "blind",
-    "box"
-   ],
-   "title": "Sonny Angel Cat Christmas Series Single Blind Box -New 2026",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-15",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-16",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-20",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-29",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 29.99,
-     "count": 3
-    }
-   ],
-   "market": 29.99,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "calendar|countdown|needoh|or|squeeze|squish|target|ween",
@@ -2135,11 +1948,6 @@
    "title": "Needoh Squish or Squeeze Squish-O-Ween Countdown Calendar Target Exclusive",
    "ship": "small",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 38.0,
-     "count": 5
-    },
     {
      "date": "2026-11-16",
      "price": 38.0,
@@ -2284,11 +2092,16 @@
      "date": "2026-12-14",
      "price": 32.74,
      "count": 8
+    },
+    {
+     "date": "2026-12-15",
+     "price": 32.74,
+     "count": 8
     }
    ],
    "market": 29.0,
    "count": 8,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "expert|game|guess|pro|ready|trainer|ultra",
@@ -2304,11 +2117,6 @@
    "title": "Pokemon Trainer Expert Game. Ready Set Guess.  Ultra Pro. Brand New",
    "ship": "box",
    "history": [
-    {
-     "date": "2026-11-14",
-     "price": 30.0,
-     "count": 3
-    },
     {
      "date": "2026-11-16",
      "price": 27.5,
@@ -2368,11 +2176,16 @@
      "date": "2026-12-14",
      "price": 27.4,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 27.4,
+     "count": 3
     }
    ],
    "market": 27.5,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "board|game|monopoly",
@@ -2483,41 +2296,16 @@
      "date": "2026-12-14",
      "price": 21.99,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 30.98,
+     "count": 3
     }
    ],
    "market": 27.0,
    "count": 3,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "bean|exciting|labubu|macaron|mart|now|pop|sesame",
-   "tokens": [
-    "pop",
-    "mart",
-    "exciting",
-    "macaron",
-    "labubu",
-    "now",
-    "sesame",
-    "bean"
-   ],
-   "title": "Pop Mart Authentic Exciting Macaron Labubu Pop Now - Sesame Bean",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-13",
-     "price": 25.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 25.0,
-     "count": 3
-    }
-   ],
-   "market": 25.0,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
@@ -2536,11 +2324,6 @@
    "title": "POP MART 100% Mega Space Molly Series 3 Blind Box Confirmed Figure Toy Doll",
    "ship": "bundle",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 14.98,
-     "count": 3
-    },
     {
      "date": "2026-11-16",
      "price": 14.98,
@@ -2685,39 +2468,16 @@
      "date": "2026-12-14",
      "price": 24.98,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 15.99,
+     "count": 3
     }
    ],
    "market": 23.98,
    "count": 3,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "3d|ball|crystal|gengar|lamp|light|mew|mewtwo|night|pikachu|umbreon",
-   "tokens": [
-    "crystal",
-    "ball",
-    "3d",
-    "pikachu",
-    "mewtwo",
-    "mew",
-    "gengar",
-    "night",
-    "light",
-    "lamp",
-    "umbreon"
-   ],
-   "title": "Pokemon Crystal Ball 3D Pikachu Mewtwo Mew Gengar Night Light Lamp 06 Umbreon",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-12-14",
-     "price": 23.46,
-     "count": 3
-    }
-   ],
-   "market": 23.46,
-   "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "gaming|grande|large|mouse|mousepad|pad|snorlax",
@@ -2733,11 +2493,6 @@
    "title": "Pokemon Snorlax Grande Mousepad Large Gaming Mouse Pad",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 20.0,
-     "count": 3
-    },
     {
      "date": "2026-11-16",
      "price": 20.0,
@@ -2882,11 +2637,16 @@
      "date": "2026-12-14",
      "price": 20.0,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 20.0,
+     "count": 5
     }
    ],
    "market": 20.0,
-   "count": 4,
-   "last_seen": "2026-12-14"
+   "count": 5,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "blind|box|have|labubu|mart|monsters|plush|pop|seat|vinyl",
@@ -3039,11 +2799,16 @@
      "date": "2026-12-14",
      "price": 19.99,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.99,
+     "count": 3
     }
    ],
    "market": 19.99,
-   "count": 4,
-   "last_seen": "2026-12-14"
+   "count": 3,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "big|blind|box|energy|into|labubu|mart|monsters|pendant|plush|pop|vinyl",
@@ -3098,11 +2863,16 @@
      "date": "2026-12-14",
      "price": 18.99,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.99,
+     "count": 3
     }
    ],
    "market": 18.99,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "big|blind|box|energy|into|labubu|monsters|popmart|vinyl",
@@ -3117,7 +2887,7 @@
     "blind",
     "box"
    ],
-   "title": "NEW Authentic Popmart Labubu Monsters Big Into Energy Vinyl SEALED Blind Box US",
+   "title": "USA-NEW Authentic popmart Labubu Monsters Big Into Energy Vinyl SEALED Blind box",
    "ship": "small",
    "history": [
     {
@@ -3129,11 +2899,16 @@
      "date": "2026-12-14",
      "price": 18.99,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.99,
+     "count": 3
     }
    ],
    "market": 18.99,
-   "count": 4,
-   "last_seen": "2026-12-14"
+   "count": 3,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "gaming|gengar|grande|large|mouse|mousepad|pad",
@@ -3149,11 +2924,6 @@
    "title": "P-Pokemon-Gengar Grande Mousepad Large Gaming Mouse Pad",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 18.0,
-     "count": 5
-    },
     {
      "date": "2026-11-16",
      "price": 18.0,
@@ -3298,11 +3068,16 @@
      "date": "2026-12-14",
      "price": 18.0,
      "count": 5
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.0,
+     "count": 5
     }
    ],
    "market": 18.0,
    "count": 5,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "30th|anniversary|bottle|mystery|target|type|water",
@@ -3318,11 +3093,6 @@
    "title": "Pokemon X Target Mystery Water Type Pokemon Bottle 30th Anniversary (SEALED)",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-15",
-     "price": 17.99,
-     "count": 5
-    },
     {
      "date": "2026-11-16",
      "price": 17.99,
@@ -3467,11 +3237,16 @@
      "date": "2026-12-14",
      "price": 18.99,
      "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.99,
+     "count": 5
     }
    ],
    "market": 17.99,
-   "count": 4,
-   "last_seen": "2026-12-14"
+   "count": 5,
+   "last_seen": "2026-12-15"
   },
   {
    "key": "angel|blind|blossom|box|case|cherry|full|hippers|series|sonny",
@@ -3634,11 +3409,16 @@
      "date": "2026-12-14",
      "price": 15.17,
      "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.5,
+     "count": 3
     }
    ],
    "market": 15.49,
    "count": 3,
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "blind|box|dark|glow|living|series|smiski",
@@ -3743,10 +3523,528 @@
      "date": "2026-12-14",
      "price": 15.42,
      "count": 2
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.99,
+     "count": 1
     }
    ],
    "market": 14.99,
-   "count": 2,
+   "count": 1,
+   "last_seen": "2026-12-15"
+  },
+  {
+   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "dreaming",
+    "series",
+    "blind",
+    "box",
+    "random",
+    "mini"
+   ],
+   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "price": 12.0,
+     "count": 1
+    }
+   ],
+   "market": 12.0,
+   "count": 1,
+   "last_seen": "2026-12-15"
+  },
+  {
+   "key": "ball|lego|pikachu|poke",
+   "tokens": [
+    "lego",
+    "pikachu",
+    "poke",
+    "ball"
+   ],
+   "title": "LEGO® Pokémon Pikachu and Poké Ball - 72152",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-16",
+     "price": 153.75,
+     "count": 4
+    },
+    {
+     "date": "2026-12-14",
+     "price": 159.99,
+     "count": 3
+    }
+   ],
+   "market": 156.87,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "chest|collectors|eevee|lunchbox|tin|treasure",
+   "tokens": [
+    "eevee",
+    "collectors",
+    "treasure",
+    "chest",
+    "lunchbox",
+    "tin"
+   ],
+   "title": "New Sealed Pokemon 2021 Eevee Collector's Treasure Chest Lunchbox Tin",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-03",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 104.95,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 97.47,
+     "count": 4
+    },
+    {
+     "date": "2026-12-10",
+     "price": 97.47,
+     "count": 4
+    },
+    {
+     "date": "2026-12-12",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 90.0,
+     "count": 3
+    }
+   ],
+   "market": 104.95,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "advent|calendar|christmas|needoh|schylling",
+   "tokens": [
+    "schylling",
+    "needoh",
+    "christmas",
+    "advent",
+    "calendar"
+   ],
+   "title": "Schylling NeeDoh Christmas Advent Calendar 2026 – New Sealed",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-21",
+     "price": 99.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 88.97,
+     "count": 4
+    },
+    {
+     "date": "2026-11-26",
+     "price": 80.0,
+     "count": 7
+    },
+    {
+     "date": "2026-11-27",
+     "price": 79.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-28",
+     "price": 93.06,
+     "count": 4
+    },
+    {
+     "date": "2026-11-29",
+     "price": 75.0,
+     "count": 6
+    },
+    {
+     "date": "2026-11-30",
+     "price": 88.88,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 88.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-02",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 90.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 90.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 100.0,
+     "count": 5
+    },
+    {
+     "date": "2026-12-08",
+     "price": 90.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 90.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 90.99,
+     "count": 5
+    },
+    {
+     "date": "2026-12-11",
+     "price": 88.95,
+     "count": 6
+    },
+    {
+     "date": "2026-12-12",
+     "price": 88.95,
+     "count": 6
+    },
+    {
+     "date": "2026-12-13",
+     "price": 112.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-14",
+     "price": 134.99,
+     "count": 3
+    }
+   ],
+   "market": 90.99,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "215u|controller|green|hori|horipad|nsx|pixel|switch|turbo|wireless",
+   "tokens": [
+    "hori",
+    "wireless",
+    "horipad",
+    "turbo",
+    "pixel",
+    "green",
+    "switch",
+    "controller",
+    "nsx",
+    "215u"
+   ],
+   "title": "New Hori Wireless Horipad Turbo Pokemon Pixel Green NSX-215U Controller Switch",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-11-29",
+     "price": 56.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 56.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 53.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 53.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 53.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 53.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 53.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 53.99,
+     "count": 3
+    }
+   ],
+   "market": 53.99,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "box|building|eevee|lego",
+   "tokens": [
+    "lego",
+    "eevee",
+    "building",
+    "box"
+   ],
+   "title": "LEGO Pokemon Eevee #72151 Collectible Building Set 587 Pcs Brand New Sealed Box",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 39.99,
+     "count": 3
+    }
+   ],
+   "market": 39.99,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "angel|blind|box|cat|christmas|series|single|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "cat",
+    "christmas",
+    "series",
+    "single",
+    "blind",
+    "box"
+   ],
+   "title": "Sonny Angel Cat Christmas Series Single Blind Box -New 2026",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-15",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-16",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-20",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-29",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 29.99,
+     "count": 3
+    }
+   ],
+   "market": 29.99,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "bean|exciting|labubu|macaron|mart|now|pop|sesame",
+   "tokens": [
+    "pop",
+    "mart",
+    "exciting",
+    "macaron",
+    "labubu",
+    "now",
+    "sesame",
+    "bean"
+   ],
+   "title": "Pop Mart Authentic Exciting Macaron Labubu Pop Now - Sesame Bean",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "price": 25.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 25.0,
+     "count": 3
+    }
+   ],
+   "market": 25.0,
+   "count": 3,
+   "last_seen": "2026-12-14"
+  },
+  {
+   "key": "3d|ball|crystal|gengar|lamp|light|mew|mewtwo|night|pikachu|umbreon",
+   "tokens": [
+    "crystal",
+    "ball",
+    "3d",
+    "pikachu",
+    "mewtwo",
+    "mew",
+    "gengar",
+    "night",
+    "light",
+    "lamp",
+    "umbreon"
+   ],
+   "title": "Pokemon Crystal Ball 3D Pikachu Mewtwo Mew Gengar Night Light Lamp 06 Umbreon",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 23.46,
+     "count": 3
+    }
+   ],
+   "market": 23.46,
+   "count": 3,
    "last_seen": "2026-12-14"
   },
   {
@@ -3831,32 +4129,6 @@
     }
    ],
    "market": 13.47,
-   "count": 1,
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "hippers",
-    "dreaming",
-    "series",
-    "blind",
-    "box",
-    "random",
-    "mini"
-   ],
-   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-14",
-     "price": 12.0,
-     "count": 1
-    }
-   ],
-   "market": 12.0,
    "count": 1,
    "last_seen": "2026-12-14"
   },
@@ -4218,104 +4490,6 @@
    "last_seen": "2026-12-13"
   },
   {
-   "key": "battle|charizard|jolteon|lego|play|smart|ultimate|vs",
-   "tokens": [
-    "lego",
-    "smart",
-    "play",
-    "charizard",
-    "vs",
-    "jolteon",
-    "ultimate",
-    "battle"
-   ],
-   "title": "LEGO Pokémon SMART Play: Charizard vs. Jolteon Ultimate Battle 72167",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-19",
-     "price": 108.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 104.98,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 90.0,
-     "count": 3
-    }
-   ],
-   "market": 104.98,
-   "count": 3,
-   "last_seen": "2026-12-12"
-  },
-  {
-   "key": "advent|calendar|christmas|factory|needoh|schylling",
-   "tokens": [
-    "schylling",
-    "needoh",
-    "christmas",
-    "advent",
-    "calendar",
-    "factory"
-   ],
-   "title": "Authentic Schylling Needoh Christmas Advent Calendar 2026 Factory SEALED",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-04",
-     "price": 128.49,
-     "count": 5
-    },
-    {
-     "date": "2026-12-05",
-     "price": 106.45,
-     "count": 5
-    },
-    {
-     "date": "2026-12-06",
-     "price": 106.72,
-     "count": 4
-    },
-    {
-     "date": "2026-12-07",
-     "price": 100.0,
-     "count": 5
-    },
-    {
-     "date": "2026-12-08",
-     "price": 93.2,
-     "count": 4
-    },
-    {
-     "date": "2026-12-09",
-     "price": 100.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 94.72,
-     "count": 4
-    },
-    {
-     "date": "2026-12-11",
-     "price": 94.72,
-     "count": 4
-    },
-    {
-     "date": "2026-12-12",
-     "price": 87.22,
-     "count": 4
-    }
-   ],
-   "market": 100.0,
-   "count": 4,
-   "last_seen": "2026-12-12"
-  },
-  {
    "key": "box|charizard|chest|collectors|fall|lunch|tin|treasure",
    "tokens": [
     "charizard",
@@ -4527,11 +4701,6 @@
    "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
    "ship": "pack",
    "history": [
-    {
-     "date": "2026-11-14",
-     "price": 58.33,
-     "count": 4
-    },
     {
      "date": "2026-11-15",
      "price": 53.84,
@@ -5091,110 +5260,6 @@
    "last_seen": "2026-12-10"
   },
   {
-   "key": "gaming|gengar|headset|kitty|kraken|razer|v2",
-   "tokens": [
-    "razer",
-    "kraken",
-    "kitty",
-    "v2",
-    "gengar",
-    "gaming",
-    "headset"
-   ],
-   "title": "Razer Kraken Kitty V2 Pokemon Gengar Edition Gaming Headset",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 88.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-15",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-17",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-18",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 87.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-01",
-     "price": 87.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-02",
-     "price": 87.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-03",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 85.0,
-     "count": 3
-    }
-   ],
-   "market": 88.99,
-   "count": 3,
-   "last_seen": "2026-12-10"
-  },
-  {
    "key": "hand|needoh|sampler|sensory|walmart",
    "tokens": [
     "needoh",
@@ -5292,11 +5357,6 @@
    "title": "Pokemon Monopoly Board Game Johto Edition Brand New",
    "ship": "box",
    "history": [
-    {
-     "date": "2026-11-14",
-     "price": 46.45,
-     "count": 4
-    },
     {
      "date": "2026-11-16",
      "price": 41.99,
@@ -5512,11 +5572,6 @@
    "ship": "small",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 16.12,
-     "count": 2
-    },
-    {
      "date": "2026-11-15",
      "price": 27.5,
      "count": 1
@@ -5612,7 +5667,7 @@
      "count": 2
     }
    ],
-   "market": 31.83,
+   "market": 33.72,
    "count": 2,
    "last_seen": "2026-12-09"
   },
@@ -6158,11 +6213,6 @@
    "ship": "small",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 29.98,
-     "count": 3
-    },
-    {
      "date": "2026-11-15",
      "price": 36.95,
      "count": 3
@@ -6208,7 +6258,7 @@
      "count": 3
     }
    ],
-   "market": 34.73,
+   "market": 34.99,
    "count": 3,
    "last_seen": "2026-12-04"
   },
@@ -6682,11 +6732,6 @@
    "ship": "bundle",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 48.0,
-     "count": 4
-    },
-    {
      "date": "2026-11-15",
      "price": 48.0,
      "count": 4
@@ -7067,11 +7112,6 @@
    "ship": "small",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 115.9,
-     "count": 4
-    },
-    {
      "date": "2026-11-15",
      "price": 70.99,
      "count": 5
@@ -7117,7 +7157,7 @@
      "count": 3
     }
    ],
-   "market": 72.99,
+   "market": 70.99,
    "count": 3,
    "last_seen": "2026-11-26"
   },
@@ -7496,11 +7536,6 @@
    "ship": "pack",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 49.99,
-     "count": 3
-    },
-    {
      "date": "2026-11-18",
      "price": 49.99,
      "count": 3
@@ -7681,11 +7716,6 @@
    "ship": "box",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 255.82,
-     "count": 5
-    },
-    {
      "date": "2026-11-15",
      "price": 234.98,
      "count": 6
@@ -7696,7 +7726,7 @@
      "count": 4
     }
    ],
-   "market": 255.82,
+   "market": 246.44,
    "count": 4,
    "last_seen": "2026-11-16"
   },
@@ -7880,11 +7910,6 @@
    "ship": "pack",
    "history": [
     {
-     "date": "2026-11-14",
-     "price": 22.99,
-     "count": 3
-    },
-    {
      "date": "2026-11-15",
      "price": 22.99,
      "count": 3
@@ -7893,49 +7918,6 @@
    "market": 22.99,
    "count": 3,
    "last_seen": "2026-11-15"
-  },
-  {
-   "key": "angel|blind|box|random|series|sonny|valentines",
-   "tokens": [
-    "sonny",
-    "angel",
-    "valentines",
-    "series",
-    "random",
-    "blind",
-    "box"
-   ],
-   "title": "Sonny Angel 🌈Authentic Valentines 2019 series Figure [ 1 Random Blind Box ]",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 139.99,
-     "count": 3
-    }
-   ],
-   "market": 139.99,
-   "count": 3,
-   "last_seen": "2026-11-14"
-  },
-  {
-   "key": "eevee|lego",
-   "tokens": [
-    "lego",
-    "eevee"
-   ],
-   "title": "LEGO Pokemon Eevee 72151 NEW SEALED",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-11-14",
-     "price": 44.98,
-     "count": 3
-    }
-   ],
-   "market": 44.98,
-   "count": 3,
-   "last_seen": "2026-11-14"
   }
  ]
 }
