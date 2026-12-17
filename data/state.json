@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "64a3f580edc8"
+   "hash": "bb3e5b0a945e"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -180,6 +180,7 @@
   "24e557d47ec2cb",
   "24ef043abcaa50",
   "24f1feafd1ec73",
+  "25436e881efb93",
   "256ad7403933a1",
   "2634a884f31158",
   "263a81f8ed79f9",
@@ -631,6 +632,7 @@
   "bf621ecd56afa2",
   "c05c5cc8c3b67b",
   "c0669fa131e07c",
+  "c08d5c9f9b7d28",
   "c0aa0ce54c7466",
   "c0d3320cec2b36",
   "c0dae4f7e4725e",
@@ -648,6 +650,7 @@
   "c504e8c95691b8",
   "c5261785020226",
   "c559df05bdc13d",
+  "c5a629c279fa85",
   "c662ffb5be2d4e",
   "c67d91c9bd93c9",
   "c68d527457d611",
@@ -657,6 +660,7 @@
   "c77c5daac82b93",
   "c7b420fda97a56",
   "c7d32309da86ee",
+  "c84f7291cd1ab0",
   "c88be8c0000f9a",
   "c89eb5d7b6a6d8",
   "c98a098bf2f4e1",
@@ -679,6 +683,7 @@
   "cf8086da550d2e",
   "cfb7cb05a7d157",
   "cfdc9424cf1c60",
+  "d0459902974701",
   "d07709a1d7d81f",
   "d0b001cd94d8f8",
   "d0bac1ffd70654",
@@ -783,6 +788,7 @@
   "f4c1b6996901a6",
   "f4dc773ab727c0",
   "f518e6b442751a",
+  "f56cde9e44a299",
   "f58447a93c6c59",
   "f5e72fda75b81c",
   "f621534737c732",
@@ -867,6 +873,7 @@
   "morning:2026-12-15",
   "morning:2026-12-16",
   "raffle-ping:Pokémon Center:2026-12-02",
+  "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
   "raffle-ping:Target:2026-11-18",
   "raffle-ping:Walmart:2026-11-10",
@@ -1685,7 +1692,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-16T18:23:07Z",
+ "costco_checked_at": "2026-12-17T00:04:03Z",
  "promos_checked_at": "2026-12-16T18:23:07Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 11.86,
@@ -1710,7 +1717,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-16T18:23:07Z",
+ "sams_checked_at": "2026-12-17T00:04:03Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1818,7 +1825,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-16T18:23:07Z",
- "upc_checked_at": "2026-12-16T18:23:07Z",
+ "upc_checked_at": "2026-12-17T00:04:03Z",
  "price_seen": {
   "704144": 279.04,
   "704191": 344.47,
