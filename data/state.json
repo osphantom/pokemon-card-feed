@@ -1697,8 +1697,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-17T05:47:44Z",
- "promos_checked_at": "2026-12-17T05:47:44Z",
+ "costco_checked_at": "2026-12-17T11:56:34Z",
+ "promos_checked_at": "2026-12-17T11:56:34Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 12.08,
   "delta-reign-kyogre": 4.52
@@ -1722,7 +1722,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-17T05:47:44Z",
+ "sams_checked_at": "2026-12-17T11:56:34Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1829,8 +1829,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-17T05:47:44Z",
- "upc_checked_at": "2026-12-17T05:47:44Z",
+ "costco_read_at": "2026-12-17T11:56:34Z",
+ "upc_checked_at": "2026-12-17T11:56:34Z",
  "price_seen": {
   "704144": 275.88,
   "704191": 329.31,
