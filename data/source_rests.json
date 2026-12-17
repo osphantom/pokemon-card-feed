@@ -1,14 +1,18 @@
 {
  "reddit-deals": {
-  "failures": 102,
-  "until": "2026-12-17T17:56:07Z"
+  "failures": 103,
+  "until": "2026-12-18T03:30:16Z"
  },
- "gn-pokemon-center": {
+ "gn-restockd": {
   "failures": 1,
-  "until": "2026-12-17T17:38:50Z"
+  "until": "2026-12-17T21:30:16Z"
  },
- "gn-market": {
+ "gn-pokebeach": {
   "failures": 1,
-  "until": "2026-12-17T17:38:50Z"
+  "until": "2026-12-17T21:30:16Z"
+ },
+ "gn-official": {
+  "failures": 1,
+  "until": "2026-12-17T21:30:16Z"
  }
 }
