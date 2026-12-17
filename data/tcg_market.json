@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:37:49Z",
+ "generated_at": "2026-12-17T17:38:50Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -61,7 +61,7 @@
    "url": "https://www.tcgplayer.com/product/733554/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-collector-booster-display",
    "catalog": 424.82,
    "verified": false,
-   "count": 1
+   "count": 0
   },
   {
    "game": "Magic",
@@ -451,7 +451,7 @@
    "url": "https://www.tcgplayer.com/product/733551/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-booster-display",
    "catalog": 122.85,
    "verified": false,
-   "count": 2
+   "count": 0
   },
   {
    "game": "Magic",
@@ -477,7 +477,7 @@
    "url": "https://www.tcgplayer.com/product/706138/magic-star-trek-star-trek-play-booster-display",
    "catalog": 111.05,
    "verified": true,
-   "count": 9
+   "count": 10
   },
   {
    "game": "Riftbound",
@@ -678,14 +678,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 75.0,
+   "market": 79.03,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 72.41,
    "verified": true,
-   "count": 12
+   "count": 11
   },
   {
    "game": "Magic",
@@ -828,7 +828,7 @@
    "url": "https://www.tcgplayer.com/product/733553/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-collector-booster-pack",
    "catalog": 53.27,
    "verified": false,
-   "count": 1
+   "count": 0
   },
   {
    "game": "Magic",
@@ -886,7 +886,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 49.99,
+   "market": 50.27,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -899,14 +899,14 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 46.99,
+   "market": 49.99,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 45.32,
    "verified": true,
-   "count": 7
+   "count": 6
   },
   {
    "game": "Magic",
@@ -964,14 +964,14 @@
    "game": "Magic",
    "name": "Mystery Booster Commander Edition - Booster Pack",
    "set": "Mystery Booster Commander Edition",
-   "market": 45.9,
+   "market": 46.48,
    "release": "2026-10-24",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/709720/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-pack",
    "catalog": 39.11,
    "verified": true,
-   "count": 7
+   "count": 6
   },
   {
    "game": "Riftbound",
@@ -1010,7 +1010,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 33.51,
    "verified": true,
-   "count": 27
+   "count": 26
   },
   {
    "game": "Lorcana",
@@ -1179,7 +1179,7 @@
    "url": "https://www.tcgplayer.com/product/733550/magic-nauctis-the-sunken-realm-nauctis-the-sunken-realm-booster-pack",
    "catalog": 10.49,
    "verified": false,
-   "count": 2
+   "count": 0
   },
   {
    "game": "Gundam",
@@ -1205,7 +1205,7 @@
    "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
    "catalog": 8.98,
    "verified": true,
-   "count": 27
+   "count": 28
   },
   {
    "game": "Digimon",
@@ -1354,27 +1354,27 @@
    "game": "One Piece",
    "name": "The Dominance of God Booster Box",
    "set": "OP18: The Dominance of God",
-   "market": 64.99,
+   "market": 64.91,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 179.94,
    "verified": true,
-   "count": 29
+   "count": 34
   },
   {
    "game": "Riftbound",
    "name": "Origins - Booster Display",
    "set": "Origins",
-   "market": 220.0,
+   "market": 169.95,
    "release": "2025-10-31",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/635368/riftbound-league-of-legends-trading-card-game-origins-origins-booster-display",
    "catalog": 169.43,
    "verified": true,
-   "count": 6
+   "count": 7
   },
   {
    "game": "Star Wars Unlimited",
@@ -1413,7 +1413,7 @@
    "url": "https://www.tcgplayer.com/product/623064/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-box",
    "catalog": 156.11,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "Riftbound",
@@ -1432,14 +1432,14 @@
    "game": "Riftbound",
    "name": "Spiritforged - Booster Display",
    "set": "Spiritforged",
-   "market": 159.99,
+   "market": 175.0,
    "release": "2026-02-13",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/661934/riftbound-league-of-legends-trading-card-game-spiritforged-spiritforged-booster-display",
    "catalog": 153.23,
    "verified": true,
-   "count": 7
+   "count": 6
   },
   {
    "game": "Gundam",
@@ -1504,7 +1504,7 @@
    "url": "https://www.tcgplayer.com/product/578093/lorcana-tcg-azurite-sea-disney-lorcana-azurite-sea-booster-box",
    "catalog": 117.95,
    "verified": true,
-   "count": 15
+   "count": 16
   },
   {
    "game": "Gundam",
@@ -1601,14 +1601,14 @@
    "game": "Gundam",
    "name": "Eternal Nexus Booster Box",
    "set": "Eternal Nexus",
-   "market": 95.0,
+   "market": 99.0,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/693103/gundam-card-game-eternal-nexus-eternal-nexus-booster-box",
    "catalog": 85.53,
    "verified": true,
-   "count": 18
+   "count": 17
   },
   {
    "game": "Star Wars Unlimited",
@@ -1913,14 +1913,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]",
    "set": "Reign of Jafar",
-   "market": 34.98,
+   "market": 29.98,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/630012/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-starter-deck-set-of-2",
    "catalog": 30.18,
    "verified": true,
-   "count": 4
+   "count": 3
   },
   {
    "game": "Lorcana",
@@ -1959,7 +1959,7 @@
    "url": "https://www.tcgplayer.com/product/649927/lorcana-tcg-fabled-disney-lorcana-fabled-booster-pack",
    "catalog": 28.74,
    "verified": true,
-   "count": 17
+   "count": 18
   },
   {
    "game": "Lorcana",
@@ -2284,7 +2284,7 @@
    "url": "https://www.tcgplayer.com/product/623063/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-pack",
    "catalog": 8.12,
    "verified": true,
-   "count": 17
+   "count": 16
   }
  ]
 }
