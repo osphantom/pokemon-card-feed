@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "title": "The Pokémon TCG 30th Celebration Booster Bundle is close to market price with a record-low Walmart deal",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdndSNk1Ma0hkYXdweW9Ob1pfXzFLUEUtSUc5aEhtNUdEMzJERXpPZnNTMnQ2dU5OamVreUlJd3paX3oxX0ZNdlBSd0xjMVpNWG9Tb2IybVZrbFdzV1k0LUtHV3ZnZFR5N3B4cUJnMnE4RzNHWEk0M0luRnRjVUZJZFhVcE5ZZ1pq?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Mashable",
+   "published": "2026-12-18T18:37:27Z",
+   "category": "deals",
+   "stores": [
+    "Walmart"
+   ],
+   "hot": false,
+   "id": "b057ceb0b20d74",
+   "first_seen": "2026-12-18T21:35:36Z"
+  },
+  {
+   "title": "The Pokémon TCG Charizard ex Special Collection is close to market price on Amazon — save over $10",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUdlVVE3LTZqeTE3aHhaX09lbzk2S0psb1ZiVlBDeUNhVWFROGNaR293LUpKQ0Y3M0JISVFyNjhjaTEzelA5RjlKblBYbHFjRVlEQ09ZY1pZb1ZZYi1pbVRSeklILWVXZUU3SDVPTHZSVjZ6QS10anlfYjJVcm54RFk4THBJbW9n?oc=5",
+   "source": "Google News: raffles and invites",
+   "source_id": "gn-raffles",
+   "publisher": "Mashable",
+   "published": "2026-12-18T17:35:52Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "94de667c204346",
+   "first_seen": "2026-12-18T21:35:36Z"
+  },
+  {
    "title": "Coinbase launches service for opening, storing, and selling authenticated Pokémon cards",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mdFBJczliM09reTFKWGdVOGF5MVg0a0dwYkhMald2SHE2WEFhRUs0aEoxbGVtdW1PMUZIVzVMRnBxX20tN0NQZUNzQ3pWMVFkcG5mUlppNA?oc=5",
    "source": "Google News: market",
@@ -457,6 +487,19 @@
    "hot": false,
    "id": "f56cde9e44a299",
    "first_seen": "2026-12-17T00:03:36Z"
+  },
+  {
+   "title": "Best Pokémon Card Stocking Stuffers Under $25 (2026)",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1hWenFUeW5IWFZHUHR2MGx3cTFiQ3FvMjMtRDVIOGxVZ1JzVlh0d3VOdDFQUmxCRVVOMk9XVzJBN3VVNzhwNXpfRFF0dlExUk84bEo3VlppWEFNOGRfcHg1TWk0VkVwMFRGRmVna2FGZlI1N2hDeV83SDFzZjgwRVJTQzkzMGNPM0lGSFM1Yw?oc=5",
+   "source": "Google News: market",
+   "source_id": "gn-market",
+   "publisher": "The Game Haus",
+   "published": "2026-12-16T20:53:32Z",
+   "category": "deals",
+   "stores": [],
+   "hot": false,
+   "id": "408f82fe967227",
+   "first_seen": "2026-12-18T21:35:36Z"
   },
   {
    "title": "Regal is Giving Away an Exclusive Dr. Doom Magic: The Gathering Card for Avengers: Doomsday",
@@ -6641,19 +6684,6 @@
    "hot": false,
    "id": "227255ace36f1e",
    "first_seen": "2026-11-18T22:45:32Z"
-  },
-  {
-   "title": "Gold & Silver TCG Products to Release Alongside Pokemon ex★ Series!",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWtvZTVDTW5YV0F0WGdCakxJaVlfYXREVnkzT2ozTmYtbXh3TzJ5SjYzaHpCbFRHQ3JzY21MeUlUX3d0WnVLU05hY2dscDRBeWl0VTczRFd5T05odmtIaFV4a2ptamttV1NsZVl5QmxJRkpjSEs4T0Q3LXpONG8xQWZvMFBUYy1hYXVIQXU5WWNoWkE5TzBnOGJna0pnMkszS1hkbjA5YnZaZw?oc=5",
-   "source": "PokeBeach",
-   "source_id": "gn-pokebeach",
-   "publisher": "PokeBeach",
-   "published": "2026-11-18T18:28:26Z",
-   "category": "releases",
-   "stores": [],
-   "hot": false,
-   "id": "0a238cc041b39b",
-   "first_seen": "2026-11-18T19:41:58Z"
   }
  ]
 }
