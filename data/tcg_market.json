@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:14:03Z",
+ "generated_at": "2026-12-18T17:54:09Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -340,14 +340,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Maestros Display",
    "set": "Magnificent Maestros",
-   "market": 174.99,
+   "market": 161.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
    "catalog": 143.28,
    "verified": true,
-   "count": 11
+   "count": 12
   },
   {
    "game": "Riftbound",
@@ -438,7 +438,7 @@
    "url": "https://www.tcgplayer.com/product/706239/lorcana-tcg-hyperia-city-disney-lorcana-hyperia-city-booster-box",
    "catalog": 121.51,
    "verified": true,
-   "count": 40
+   "count": 42
   },
   {
    "game": "Magic",
@@ -483,14 +483,14 @@
    "game": "Magic",
    "name": "Star Trek - Play Booster Display",
    "set": "Star Trek",
-   "market": 120.0,
+   "market": 129.95,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706138/magic-star-trek-star-trek-play-booster-display",
    "catalog": 109.19,
    "verified": true,
-   "count": 9
+   "count": 8
   },
   {
    "game": "Magic",
@@ -789,7 +789,7 @@
    "url": "https://www.tcgplayer.com/product/714850/digimon-card-game-ignition-of-x-ignition-of-x-booster-box",
    "catalog": 58.79,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Star Wars Unlimited",
@@ -899,14 +899,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 50.27,
+   "market": 49.39,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 44.9,
    "verified": true,
-   "count": 17
+   "count": 15
   },
   {
    "game": "Yu-Gi-Oh",
@@ -1010,7 +1010,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 33.97,
    "verified": true,
-   "count": 25
+   "count": 24
   },
   {
    "game": "Lorcana",
@@ -1049,7 +1049,7 @@
    "url": "https://www.tcgplayer.com/product/735364/one-piece-card-game-st-38-starter-deck-38-baroque-works-starter-deck-38-baroque-works",
    "catalog": 24.38,
    "verified": false,
-   "count": 0
+   "count": 1
   },
   {
    "game": "Star Wars Unlimited",
@@ -1101,7 +1101,7 @@
    "url": "https://www.tcgplayer.com/product/717854/lorcana-tcg-hyperia-city-disney-lorcana-hyperia-city-2-player-starter-set",
    "catalog": 16.52,
    "verified": true,
-   "count": 8
+   "count": 9
   },
   {
    "game": "Digimon",
@@ -1309,7 +1309,7 @@
    "url": "https://www.tcgplayer.com/product/664819/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-box",
    "catalog": 233.07,
    "verified": true,
-   "count": 17
+   "count": 18
   },
   {
    "game": "Lorcana",
@@ -1374,7 +1374,7 @@
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 168.22,
    "verified": true,
-   "count": 37
+   "count": 38
   },
   {
    "game": "Riftbound",

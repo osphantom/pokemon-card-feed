@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:14:03Z",
+ "generated_at": "2026-12-18T17:54:09Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -1078,12 +1078,12 @@
     },
     {
      "date": "2026-12-18",
-     "price": 89.0,
-     "count": 4
+     "price": 84.0,
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-18"
   },
   {
@@ -1470,11 +1470,11 @@
     {
      "date": "2026-12-18",
      "price": 67.99,
-     "count": 18
+     "count": 19
     }
    ],
    "market": 69.99,
-   "count": 18,
+   "count": 19,
    "last_seen": "2026-12-18"
   },
   {
@@ -1649,6 +1649,154 @@
    "last_seen": "2026-12-18"
   },
   {
+   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
+   "tokens": [
+    "opening",
+    "scene",
+    "mug",
+    "oz",
+    "gengar",
+    "nidorino",
+    "retro",
+    "center"
+   ],
+   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-18",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-19",
+     "price": 53.84,
+     "count": 4
+    },
+    {
+     "date": "2026-11-20",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-21",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-22",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-23",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-16",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "price": 49.99,
+     "count": 3
+    }
+   ],
+   "market": 50.0,
+   "count": 3,
+   "last_seen": "2026-12-18"
+  },
+  {
+   "key": "jellycat|limited|mitzi|plush|reindeer|retired",
+   "tokens": [
+    "jellycat",
+    "mitzi",
+    "reindeer",
+    "plush",
+    "retired",
+    "limited"
+   ],
+   "title": "Jellycat Mitzi Reindeer Plush Toy – Retired Collectible Limited Edition Stuffed",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "price": 44.49,
+     "count": 3
+    }
+   ],
+   "market": 44.49,
+   "count": 3,
+   "last_seen": "2026-12-18"
+  },
+  {
    "key": "angel|blind|box|decorative|hippers|limited|mini|sonny",
    "tokens": [
     "sonny",
@@ -1760,12 +1908,12 @@
     },
     {
      "date": "2026-12-18",
-     "price": 41.73,
-     "count": 4
+     "price": 38.97,
+     "count": 3
     }
    ],
    "market": 37.39,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-18"
   },
   {
@@ -2064,6 +2212,38 @@
    "last_seen": "2026-12-18"
   },
   {
+   "key": "box|caps|key|keyboard|target",
+   "tokens": [
+    "target",
+    "keyboard",
+    "key",
+    "caps",
+    "box"
+   ],
+   "title": "Pokemon x Target Keyboard Key Caps NEW IN BOX!!!",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 23.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "price": 23.99,
+     "count": 3
+    }
+   ],
+   "market": 23.99,
+   "count": 3,
+   "last_seen": "2026-12-18"
+  },
+  {
    "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
    "tokens": [
     "pop",
@@ -2227,12 +2407,36 @@
     },
     {
      "date": "2026-12-18",
-     "price": 24.98,
+     "price": 17.99,
      "count": 3
     }
    ],
-   "market": 24.98,
+   "market": 23.98,
    "count": 3,
+   "last_seen": "2026-12-18"
+  },
+  {
+   "key": "12oz|15oz|ceramic|coffee|cup|fans|mug",
+   "tokens": [
+    "mug",
+    "ceramic",
+    "coffee",
+    "cup",
+    "12oz",
+    "15oz",
+    "fans"
+   ],
+   "title": "Pokémon Mug, Ceramic Coffee Cup 12oz 15oz, Pokémon Gift for Fans",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "price": 20.98,
+     "count": 5
+    }
+   ],
+   "market": 20.98,
+   "count": 5,
    "last_seen": "2026-12-18"
   },
   {
@@ -2616,12 +2820,12 @@
     },
     {
      "date": "2026-12-18",
-     "price": 19.99,
-     "count": 5
+     "price": 18.99,
+     "count": 4
     }
    ],
    "market": 18.74,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-18"
   },
   {
@@ -2786,11 +2990,11 @@
     {
      "date": "2026-12-18",
      "price": 18.0,
-     "count": 6
+     "count": 4
     }
    ],
    "market": 18.0,
-   "count": 6,
+   "count": 4,
    "last_seen": "2026-12-18"
   },
   {
@@ -2957,12 +3161,12 @@
     },
     {
      "date": "2026-12-18",
-     "price": 15.17,
-     "count": 3
+     "price": 15.99,
+     "count": 2
     }
    ],
    "market": 15.49,
-   "count": 3,
+   "count": 2,
    "last_seen": "2026-12-18"
   },
   {
@@ -3086,11 +3290,52 @@
     },
     {
      "date": "2026-12-18",
-     "price": 15.99,
+     "price": 16.99,
      "count": 1
     }
    ],
    "market": 14.99,
+   "count": 1,
+   "last_seen": "2026-12-18"
+  },
+  {
+   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "dreaming",
+    "series",
+    "blind",
+    "box",
+    "random",
+    "mini"
+   ],
+   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "price": 20.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "price": 12.0,
+     "count": 1
+    }
+   ],
+   "market": 12.0,
    "count": 1,
    "last_seen": "2026-12-18"
   },
@@ -3198,126 +3443,6 @@
    ],
    "market": 60.0,
    "count": 5,
-   "last_seen": "2026-12-17"
-  },
-  {
-   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
-   "tokens": [
-    "opening",
-    "scene",
-    "mug",
-    "oz",
-    "gengar",
-    "nidorino",
-    "retro",
-    "center"
-   ],
-   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-18",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-19",
-     "price": 53.84,
-     "count": 4
-    },
-    {
-     "date": "2026-11-20",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-21",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-22",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-23",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-16",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 49.99,
-     "count": 3
-    }
-   ],
-   "market": 50.0,
-   "count": 3,
    "last_seen": "2026-12-17"
   },
   {
@@ -3595,33 +3720,6 @@
    "last_seen": "2026-12-17"
   },
   {
-   "key": "box|caps|key|keyboard|target",
-   "tokens": [
-    "target",
-    "keyboard",
-    "key",
-    "caps",
-    "box"
-   ],
-   "title": "Pokemon x Target Keyboard Key Caps NEW IN BOX!!!",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 23.99,
-     "count": 3
-    }
-   ],
-   "market": 21.99,
-   "count": 3,
-   "last_seen": "2026-12-17"
-  },
-  {
    "key": "blind|box|faced|have|labubu|mart|plush|pop|seat|vinyl",
    "tokens": [
     "pop",
@@ -3887,42 +3985,6 @@
    ],
    "market": 18.99,
    "count": 3,
-   "last_seen": "2026-12-17"
-  },
-  {
-   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
-   "tokens": [
-    "sonny",
-    "angel",
-    "hippers",
-    "dreaming",
-    "series",
-    "blind",
-    "box",
-    "random",
-    "mini"
-   ],
-   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-14",
-     "price": 12.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "price": 20.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "price": 12.0,
-     "count": 1
-    }
-   ],
-   "market": 12.0,
-   "count": 1,
    "last_seen": "2026-12-17"
   },
   {
