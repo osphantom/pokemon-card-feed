@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "978b77064e26"
+   "hash": "8c357e0d64f1"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -159,6 +159,7 @@
   "1b2fba4485fa54",
   "1bc6de424b3727",
   "1c871203d29f1f",
+  "1c879e9549d92e",
   "1cd8e3838e904a",
   "1d0e1d513bbbce",
   "1d8c919dbab227",
@@ -616,14 +617,17 @@
   "b5bf3ca8b161d8",
   "b5d00a37e17624",
   "b6cb2eb6b85d8b",
+  "b7006db14e7605",
   "b701f6a8792947",
   "b75b8704b331a2",
+  "b76582c1b7174f",
   "b7a80ee2a83986",
   "b7b293ef8386d0",
   "b7e8c2bb7c8113",
   "b7ebe679d2f570",
   "b89b938f802e33",
   "b8ea69da27f155",
+  "b90fb813a8fc48",
   "b9a0ff67e56a8d",
   "b9bf2518cca5c9",
   "b9fc04f8c40e9c",
@@ -671,6 +675,7 @@
   "c68d527457d611",
   "c6f557c6b67ca5",
   "c71d6b5b4e09ca",
+  "c75ee2fa015243",
   "c76d327cf07a63",
   "c77c5daac82b93",
   "c7b420fda97a56",
@@ -759,6 +764,7 @@
   "e356e62a7bb18f",
   "e3752a1abb5913",
   "e3e059f8a7a0ec",
+  "e43ca6fce13cca",
   "e4c3bdf7c84917",
   "e620597509fb58",
   "e63b306374a823",
@@ -766,6 +772,7 @@
   "e67e511e442384",
   "e6887a1ab4ef95",
   "e6e3481685fa19",
+  "e79e933f8e76b8",
   "e7f9d08580d23c",
   "e7fa8417d87da7",
   "e86f884abc79d2",
@@ -893,6 +900,7 @@
   "morning:2026-12-15",
   "morning:2026-12-16",
   "morning:2026-12-17",
+  "morning:2026-12-18",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1721,8 +1729,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-18T06:23:26Z",
- "promos_checked_at": "2026-12-18T06:23:26Z",
+ "costco_checked_at": "2026-12-18T12:43:24Z",
+ "promos_checked_at": "2026-12-18T12:43:24Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 11.47,
   "delta-reign-kyogre": 4.75
@@ -1746,7 +1754,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-18T06:23:26Z",
+ "sams_checked_at": "2026-12-18T12:43:24Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1853,8 +1861,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-18T06:23:26Z",
- "upc_checked_at": "2026-12-18T06:23:26Z",
+ "costco_read_at": "2026-12-18T12:43:24Z",
+ "upc_checked_at": "2026-12-18T12:43:24Z",
  "price_seen": {
   "704144": 276.99,
   "704191": 323.12,
