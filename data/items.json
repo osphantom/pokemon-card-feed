@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "title": "New Pokemon TCG Flowing Fists Card Revealed",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNDZNdk5QRDUzeEhaM2hxcVJ4T1VJS2xseHI3RjE1WF85cEs3Ulo4OGpyQ3ZMamdKQmE4S2RfWHhneXFlMC12UVF3TS1yTVROTlRaR2lpUXYyeVdhTjl1RmlpSlJ2YUN1VVJKSnpnclh2cnBDaE9KMDhtd3VXRUxxSVJ3WQ?oc=5",
+   "source": "Google News: releases",
+   "source_id": "gn-release",
+   "publisher": "OpenCritic",
+   "published": "2026-12-18T00:19:05Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "32e7209187d8b3",
+   "first_seen": "2026-12-18T00:53:57Z"
+  },
+  {
+   "title": "Pokémon TCG: Prize Pack—Series Ten Card List",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOOUNBZl8yaVFzT2ZTeEZIWXBMOGxRai1mWWs1SGZwTzByODFHclp3YVlERW5oU0VwdUcxQTRaZERoU3RDMHo3VTJSY2x3Uzk1ZklINWtsbm5mdnBDQ0Z4NmpSZ20zdkNucXdJTEhiTVpfbVp0LTZCWXJkVVUwVWNRNUUtak5DMHItd0kyVi1SaVFqaFA2TWFIaHg3S1dHakt6MERkdkwwWWUzT25GS3RCTGVmZHJ0cURqMHRya2pqSkxpR2FTLXJINFFwMi1UZjlWM0xxUEpJZUUxMlFZS2p6NnlnR09yLWEzb0FWVWdTSVFsZw?oc=5",
+   "source": "Pokemon.com",
+   "source_id": "gn-official",
+   "publisher": "Pokemon.com",
+   "published": "2026-12-17T22:31:00Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "db573d59b2b31c",
+   "first_seen": "2026-12-18T00:53:57Z"
+  },
+  {
    "title": "Pokémon TCG: Wonderful Waters Mini Tin",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYm1RZVFrenJTUHVGcjNJMVRDd3RGY05EYXVWNV9hQ2MwejhVZ2hDWHFNalNQcXRnSXp3Q25sVTRyUFBpSmhzLVg2aWdOY1ZkV0lxUVl2eTVuWUwzTUtJajM4d0tQQVZtVlhSUG5rU3VtRUlMdTd1cGM2SDRBclgwdTB5aGlPd28?oc=5",
    "source": "Pokemon.com",
@@ -118,6 +144,19 @@
    "hot": false,
    "id": "ecd5e335375783",
    "first_seen": "2026-12-17T17:38:50Z"
+  },
+  {
+   "title": "Pokemon - How much of each legendary or mythical are there?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3pLZmxFanZTbHpDZDNqOWRCdzZCTS1HOUV4MHc4TjRPckdYam44TEI2Rk5FTHZZTDFmbVZIRXJFeEoxTF9PYUJUakh0ckRwZDZ0VTgybGtYYWxmR3FhRk0xYXZzZzZGMjNsVUdjMHNLRXZDN3lBcUhnQUI1TGRyY0c1VUVCWkpQVXhBZkxyQVQxUEZPaFhJLTVvZ1owdw?oc=5",
+   "source": "PokeBeach",
+   "source_id": "gn-pokebeach",
+   "publisher": "PokeBeach",
+   "published": "2026-12-17T15:55:29Z",
+   "category": "news",
+   "stores": [],
+   "hot": false,
+   "id": "bca5d6733d0242",
+   "first_seen": "2026-12-18T00:53:57Z"
   },
   {
    "title": "Mega Lucario Z ex Premium Collection Revealed",
@@ -625,6 +664,21 @@
    "hot": true,
    "id": "c2d4dd909470cc",
    "first_seen": "2026-12-17T17:38:50Z"
+  },
+  {
+   "title": "Costco Pokémon Ascended Heroes Mini Tins",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5XTUc3enRURGtWWmVKNDdqSEFKNDItOTBZWlBPM2NSZVRKTlVxUFZWUDlaR3VfSS1zR3RZUTN5T3Y5ampQS1JFbVNvWWxOWEhvLUEwUm9reGJfc1cyWXA4eTF1UEs3VUNwZTJiVGl6dkZmY005QU45a2NjTkVqWmFjT0hfNDF4?oc=5",
+   "source": "Restockd",
+   "source_id": "gn-restockd",
+   "publisher": "Restockd",
+   "published": "2026-12-15T08:00:00Z",
+   "category": "restocks",
+   "stores": [
+    "Costco"
+   ],
+   "hot": false,
+   "id": "c135c93e8cdbb0",
+   "first_seen": "2026-12-18T00:53:57Z"
   },
   {
    "title": "Costco Pokémon 30th Celebration Mew & Mewtwo Figure Collection",
@@ -6410,32 +6464,6 @@
    "hot": false,
    "id": "418dcd3ad76c46",
    "first_seen": "2026-11-18T22:45:32Z"
-  },
-  {
-   "title": "eBay Report Spotlights Pokémon Cards as Top Collecting Trend",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ0J4LWRXVm9lLXRXUzgySkJ4cW5uQVZJYlFvSk80M1dLTHdPY1FxTmZYSjk4cHcwaHhnWUEtQVB5NHBUekE1b2N5V2lQVTJmRW9UbTJqaTVjdERSb201MEZDX2tMSkI2aV9SWUhMRWhBNmp2UnJIMXA4amtJb216ejVaT1hjU3lNbFhzN0Q0NTJYZUdHLXc?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "Wisevoter",
-   "published": "2026-11-17T23:02:13Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "2c38603981fd7a",
-   "first_seen": "2026-11-20T12:45:33Z"
-  },
-  {
-   "title": "Ultimate Pokémon TCG Christmas Gift Guide 2026",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR2dhb1B3VDNldTFJdWxtWGJUU3RMT2l4b09zUm5HbjF1dGE5UUFNWmJWeW9MYmFxMXJQMGk3OGlKdTNGRElJSEt2RF8yZGNRZzJ1NWVobER6UTZfNndENEtlLUV2ZEZtQ2I3VWNOLW9pSFF4WElzVWpjdE5YOWZFNXFINGNUNlE?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "Joseph Writer Anderson",
-   "published": "2026-11-17T22:13:35Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "b117b7453c0f4e",
-   "first_seen": "2026-11-18T01:16:01Z"
   }
  ]
 }
