@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:55:24Z",
+ "generated_at": "2026-12-19T19:30:24Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -67,14 +67,14 @@
    "game": "Magic",
    "name": "Star Trek - Collector Booster Display",
    "set": "Star Trek",
-   "market": 380.06,
+   "market": 380.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706142/magic-star-trek-star-trek-collector-booster-display",
    "catalog": 380.06,
-   "verified": false,
-   "count": 2
+   "verified": true,
+   "count": 3
   },
   {
    "game": "Yu-Gi-Oh",
@@ -347,7 +347,7 @@
    "url": "https://www.tcgplayer.com/product/711214/yugioh-magnificent-maestros-magnificent-maestros-display",
    "catalog": 148.99,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Riftbound",
@@ -795,14 +795,14 @@
    "game": "Star Wars Unlimited",
    "name": "Homeworlds - Booster Display",
    "set": "Homeworlds",
-   "market": 69.99,
+   "market": 68.98,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/710961/star-wars-unlimited-homeworlds-homeworlds-booster-display",
    "catalog": 56.1,
    "verified": true,
-   "count": 9
+   "count": 10
   },
   {
    "game": "Digimon",
@@ -828,7 +828,7 @@
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 53.02,
    "verified": true,
-   "count": 13
+   "count": 12
   },
   {
    "game": "Magic",
@@ -873,14 +873,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Glorious Victors Booster Box [1st Edition]",
    "set": "Glorious Victors",
-   "market": 55.0,
+   "market": 49.0,
    "release": "2026-12-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/713238/yugioh-glorious-victors-glorious-victors-booster-box-1st-edition",
    "catalog": 48.93,
    "verified": true,
-   "count": 10
+   "count": 12
   },
   {
    "game": "Magic",
@@ -899,14 +899,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 48.99,
+   "market": 50.49,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 45.32,
    "verified": true,
-   "count": 16
+   "count": 15
   },
   {
    "game": "Magic",
@@ -932,7 +932,7 @@
    "url": "https://www.tcgplayer.com/product/711263/yugioh-beyond-the-brave-beyond-the-brave-booster-box-1st-edition",
    "catalog": 44.36,
    "verified": true,
-   "count": 29
+   "count": 31
   },
   {
    "game": "Magic",
@@ -1029,14 +1029,14 @@
    "game": "One Piece",
    "name": "Double Pack Set Vol. 13",
    "set": "OP18: The Dominance of God",
-   "market": 39.0,
+   "market": 36.0,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/712907/one-piece-card-game-op18-the-dominance-of-god-double-pack-set-vol-13",
    "catalog": 25.1,
    "verified": true,
-   "count": 4
+   "count": 5
   },
   {
    "game": "One Piece",
@@ -1413,7 +1413,7 @@
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 153.0,
    "verified": true,
-   "count": 27
+   "count": 28
   },
   {
    "game": "Riftbound",
@@ -1510,7 +1510,7 @@
    "game": "Gundam",
    "name": "Phantom Aria Booster Box",
    "set": "Phantom Aria",
-   "market": 110.0,
+   "market": 109.88,
    "release": "2026-04-24",
    "presale": false,
    "current": false,
@@ -1634,7 +1634,7 @@
    "url": "https://www.tcgplayer.com/product/710652/gundam-card-game-stardust-trails-stardust-trails-booster-box",
    "catalog": 78.34,
    "verified": true,
-   "count": 20
+   "count": 19
   },
   {
    "game": "Riftbound",
@@ -1692,14 +1692,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Wilds Unknown Best Buddies Bundle",
    "set": "Wilds Unknown",
-   "market": 68.99,
+   "market": 69.99,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/719823/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-best-buddies-bundle",
    "catalog": 68.99,
-   "verified": false,
-   "count": 2
+   "verified": true,
+   "count": 3
   },
   {
    "game": "Lorcana",
@@ -2050,7 +2050,7 @@
    "url": "https://www.tcgplayer.com/product/704897/one-piece-card-game-st-36-starter-deck-36-yellow-eustasscaptainkid-starter-deck-36-yellow-eustass”captain”kid",
    "catalog": 13.18,
    "verified": true,
-   "count": 28
+   "count": 27
   },
   {
    "game": "One Piece",
@@ -2167,7 +2167,7 @@
    "url": "https://www.tcgplayer.com/product/678149/riftbound-league-of-legends-trading-card-game-unleashed-unleashed-booster-pack",
    "catalog": 9.57,
    "verified": true,
-   "count": 34
+   "count": 35
   },
   {
    "game": "Yu-Gi-Oh",
