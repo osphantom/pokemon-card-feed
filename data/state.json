@@ -91,6 +91,7 @@
   "0b2fa1f204981e",
   "0b6f3fd4c54a90",
   "0ba926ef9b6022",
+  "0bbaac516f1099",
   "0bbba2c089b266",
   "0beb20e790a69c",
   "0c57bf9b1a0112",
@@ -101,6 +102,7 @@
   "0eada0d5210707",
   "0ef6e140a3c63a",
   "0f359f632a96c3",
+  "0f6ec839cd7618",
   "0fbac2c0f65f04",
   "0fcd3763859e04",
   "100e5c711e2459",
@@ -473,6 +475,7 @@
   "88f4e6591c15c8",
   "89959e5bf5c711",
   "89e8d603c4eeab",
+  "89ecf1415f893b",
   "89ef8aac6b24cb",
   "89fed7cc0c7941",
   "8a52213d29536c",
@@ -636,6 +639,7 @@
   "b75b8704b331a2",
   "b76582c1b7174f",
   "b7a80ee2a83986",
+  "b7b21eb7258d87",
   "b7b293ef8386d0",
   "b7e8c2bb7c8113",
   "b7ebe679d2f570",
@@ -809,6 +813,7 @@
   "ec2d0c72a73346",
   "ec84ddf51bc1ef",
   "ec858b29329053",
+  "eca34e25999807",
   "ecd5e335375783",
   "ed7ad8974c3a4f",
   "ed83541773e062",
@@ -1751,7 +1756,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-19T06:05:01Z",
+ "costco_checked_at": "2026-12-19T11:29:45Z",
  "promos_checked_at": "2026-12-19T06:05:01Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 11.5,
@@ -1776,7 +1781,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-19T06:05:01Z",
+ "sams_checked_at": "2026-12-19T11:29:45Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1890,7 +1895,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-19T06:05:01Z",
- "upc_checked_at": "2026-12-19T06:05:01Z",
+ "upc_checked_at": "2026-12-19T11:29:45Z",
  "price_seen": {
   "704144": 300.13,
   "704191": 322.93,
