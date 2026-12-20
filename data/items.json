@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "title": "Standard - Mega Rayquazar",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tVXVNVGVsdmUtQkV4VDFmMTJqNE5mbjhhMHM4WWF4MzZUbk5oaWxQWFdRQ2U5cmR0b29pak9rdjUzWUdzWVlBNFdqc1k4dktMc09vUURWV2RXdm14VGxuallZZVRGLXhDYUNxa3NfN0Y?oc=5",
+   "source": "PokeBeach",
+   "source_id": "gn-pokebeach",
+   "publisher": "PokeBeach",
+   "published": "2026-12-19T23:26:11Z",
+   "category": "news",
+   "stores": [],
+   "hot": false,
+   "id": "33bc5cd11345a0",
+   "first_seen": "2026-12-20T06:24:33Z"
+  },
+  {
    "title": "Walmart Pokémon drawing Monday 5–6 p.m. ET: 30th Binder, Unova Heavy Hitters and more",
    "link": "https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-monday-5-6-pm-et-30th/",
    "source": "TCG Drop Radar newsletter",
@@ -6340,45 +6353,6 @@
    "hot": false,
    "id": "202bf6bfd55a94",
    "first_seen": "2026-11-21T00:30:35Z"
-  },
-  {
-   "title": "\"Aura Seeker\" All 78 Main Set Cards Revealed!",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdFVnY01jQW13RUJGa2xkNlRXYlBzZlBlZnlhcTg5djc4dEthdEc3anI3RmhhWVllRmVraWYxZ3AtcmpfU2pjWmk1b1hUOU9pOVZGOTdGU2lVRWtiVE84UkoybkVzSWlJcld3WmZxN1lmWWl1eHY5Z2g0d2F1RkVUTXh3?oc=5",
-   "source": "PokeBeach",
-   "source_id": "gn-pokebeach",
-   "publisher": "PokeBeach",
-   "published": "2026-11-20T05:09:35Z",
-   "category": "releases",
-   "stores": [],
-   "hot": false,
-   "id": "cda47b9c299339",
-   "first_seen": "2026-11-20T05:30:33Z"
-  },
-  {
-   "title": "Pokémon Delta Reign Build & Battle Box Releases on November 20th: Promos And Is It Worth Buying?",
-   "link": "https://cardlines.com/pokemon-delta-reign-build-battle-box/",
-   "source": "Cardlines",
-   "source_id": "cardlines",
-   "publisher": "",
-   "published": "2026-11-20T04:46:00Z",
-   "category": "promos",
-   "stores": [],
-   "hot": false,
-   "id": "e620597509fb58",
-   "first_seen": "2026-11-20T06:15:47Z"
-  },
-  {
-   "title": "Pokémon Delta Reign Build & Battle Box: Promos & Contents",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GY2w5YWJRU19oVmFQVHJTbkNmZG5yeW9Uc0lYUlJkaEJqdl9TbHVlMWVPRjAzeEtqTk1FZ3ZXalNhTEQxT3ZxalRIMlQzVlozZkNCYWxfd0R0b3FySmU0VkIwZGNzMnJWWFNn?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "Cardlines",
-   "published": "2026-11-20T04:46:00Z",
-   "category": "promos",
-   "stores": [],
-   "hot": false,
-   "id": "33cd80cb3da614",
-   "first_seen": "2026-11-20T06:15:47Z"
   }
  ]
 }
