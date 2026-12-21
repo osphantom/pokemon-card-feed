@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:51:33Z",
+ "generated_at": "2026-12-21T11:30:36Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -243,7 +243,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 179.11,
    "verified": true,
-   "count": 21
+   "count": 22
   },
   {
    "game": "Magic",
@@ -496,14 +496,14 @@
    "game": "Riftbound",
    "name": "Vendetta - Booster Display",
    "set": "Vendetta",
-   "market": 131.83,
+   "market": 150.0,
    "release": "2026-07-31",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/693380/riftbound-league-of-legends-trading-card-game-vendetta-vendetta-booster-display",
    "catalog": 105.14,
    "verified": true,
-   "count": 13
+   "count": 12
   },
   {
    "game": "Digimon",
@@ -828,7 +828,7 @@
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 55.02,
    "verified": true,
-   "count": 11
+   "count": 12
   },
   {
    "game": "Magic",
@@ -945,7 +945,7 @@
    "url": "https://www.tcgplayer.com/product/711263/yugioh-beyond-the-brave-beyond-the-brave-booster-box-1st-edition",
    "catalog": 42.3,
    "verified": true,
-   "count": 31
+   "count": 29
   },
   {
    "game": "Riftbound",
@@ -1010,7 +1010,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 35.39,
    "verified": true,
-   "count": 25
+   "count": 24
   },
   {
    "game": "Lorcana",
@@ -1211,7 +1211,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Attack of the Vine! Booster Pack",
    "set": "Attack of the Vine!",
-   "market": 9.49,
+   "market": 9.99,
    "release": "2026-07-24",
    "presale": false,
    "current": true,
@@ -1237,14 +1237,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Booster Box",
    "set": "Fabled",
-   "market": 749.99,
+   "market": 769.99,
    "release": "2025-09-05",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/645298/lorcana-tcg-fabled-disney-lorcana-fabled-booster-box",
    "catalog": 804.46,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Riftbound",
@@ -1367,14 +1367,14 @@
    "game": "One Piece",
    "name": "The Dominance of God Booster Box",
    "set": "OP18: The Dominance of God",
-   "market": 64.88,
+   "market": 64.87,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/712901/one-piece-card-game-op18-the-dominance-of-god-the-dominance-of-god-booster-box",
    "catalog": 160.94,
    "verified": true,
-   "count": 36
+   "count": 43
   },
   {
    "game": "Riftbound",
@@ -1413,20 +1413,20 @@
    "url": "https://www.tcgplayer.com/product/623064/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-box",
    "catalog": 154.29,
    "verified": true,
-   "count": 7
+   "count": 8
   },
   {
    "game": "Gundam",
    "name": "Freedom Ascension Booster Box",
    "set": "Freedom Ascension",
-   "market": 59.99,
+   "market": 49.99,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/693621/gundam-card-game-freedom-ascension-freedom-ascension-booster-box",
    "catalog": 152.56,
    "verified": true,
-   "count": 28
+   "count": 27
   },
   {
    "game": "Gundam",
@@ -1523,14 +1523,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Collection Starter Set",
    "set": "Fabled",
-   "market": 115.0,
+   "market": 114.95,
    "release": "2025-10-03",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/646033/lorcana-tcg-fabled-disney-lorcana-fabled-collection-starter-set",
    "catalog": 105.12,
    "verified": true,
-   "count": 19
+   "count": 20
   },
   {
    "game": "Lorcana",
@@ -1764,7 +1764,7 @@
    "url": "https://www.tcgplayer.com/product/607804/lorcana-tcg-archazias-island-disney-lorcana-archazias-island-starter-deck-display",
    "catalog": 54.52,
    "verified": false,
-   "count": 2
+   "count": 1
   },
   {
    "game": "Lorcana",
@@ -1920,7 +1920,7 @@
    "url": "https://www.tcgplayer.com/product/649927/lorcana-tcg-fabled-disney-lorcana-fabled-booster-pack",
    "catalog": 29.1,
    "verified": true,
-   "count": 18
+   "count": 19
   },
   {
    "game": "Lorcana",
@@ -2037,7 +2037,7 @@
    "url": "https://www.tcgplayer.com/product/704897/one-piece-card-game-st-36-starter-deck-36-yellow-eustasscaptainkid-starter-deck-36-yellow-eustass”captain”kid",
    "catalog": 13.42,
    "verified": true,
-   "count": 26
+   "count": 25
   },
   {
    "game": "Gundam",
@@ -2095,14 +2095,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Winterspell Booster Pack",
    "set": "Winterspell",
-   "market": 44.43,
+   "market": 31.99,
    "release": "2026-02-20",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/664821/lorcana-tcg-winterspell-disney-lorcana-winterspell-booster-pack",
    "catalog": 10.69,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -2147,14 +2147,14 @@
    "game": "Yu-Gi-Oh",
    "name": "Magnificent Monsters Booster Pack",
    "set": "Magnificent Monsters",
-   "market": 29.99,
+   "market": 25.95,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/715292/yugioh-magnificent-monsters-magnificent-monsters-booster-pack",
    "catalog": 9.33,
    "verified": true,
-   "count": 5
+   "count": 6
   },
   {
    "game": "Lorcana",
@@ -2219,7 +2219,7 @@
    "url": "https://www.tcgplayer.com/product/623063/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-pack",
    "catalog": 8.12,
    "verified": true,
-   "count": 17
+   "count": 18
   },
   {
    "game": "Riftbound",

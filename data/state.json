@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "f2499f6f8e56"
+   "hash": "4357a78fb3fa"
   }
  },
  "initialized": true,
@@ -209,6 +209,7 @@
   "295ddef6fe75b5",
   "29608c02f53b13",
   "2963843108a0f4",
+  "29b5bd2de056ce",
   "29ef0bcba8b98d",
   "2a94fe43719a96",
   "2ae03dff2931f6",
@@ -511,6 +512,7 @@
   "902f7d99cd88d9",
   "903f67ecebb5a2",
   "90f58ec134962a",
+  "9101f745276205",
   "914e0683fbc066",
   "91543cf7bdc0cb",
   "923edf97e5dd4e",
@@ -1773,8 +1775,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-21T03:58:00Z",
- "promos_checked_at": "2026-12-21T03:58:00Z",
+ "costco_checked_at": "2026-12-21T11:40:02Z",
+ "promos_checked_at": "2026-12-21T11:40:02Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 9.41,
   "delta-reign-kyogre": 4.6
@@ -1798,7 +1800,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-21T03:58:00Z",
+ "sams_checked_at": "2026-12-21T11:40:02Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1911,8 +1913,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-21T03:58:00Z",
- "upc_checked_at": "2026-12-21T03:58:00Z",
+ "costco_read_at": "2026-12-21T11:40:02Z",
+ "upc_checked_at": "2026-12-21T11:40:02Z",
  "price_seen": {
   "704144": 283.3,
   "704191": 353.55,
@@ -1995,6 +1997,6 @@
   "Pokémon Center:Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-21T00:01:16Z",
+ "restockd_checked_at": "2026-12-21T11:40:02Z",
  "restockd_seen": true
 }
