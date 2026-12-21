@@ -1,6 +1,133 @@
 {
  "items": [
   {
+   "title": "This Crazy Deck Only Plays One Basic Pokemon!",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRE80LVdHdVBPX2p5bHFTUkxMSFRSMnVsUEhOY3djam9CNS1pWmpyMTJSU2xKNkhjRXFfOEZ3dksxSUVRSmQyZ2pIcjI3RWstNE9zMmw4ckRlYngxUVE1TE90SXdMMUdHU1kyLXBoSDZRanI0S0xJTGVxcjh4U295OFZmR0M?oc=5",
+   "source": "PokeBeach",
+   "source_id": "gn-pokebeach",
+   "publisher": "PokeBeach",
+   "published": "2026-12-21T19:40:39Z",
+   "category": "news",
+   "stores": [],
+   "hot": false,
+   "id": "4624617cac04de",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box drops to an all-time low price",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1R0UXRSQzdZQ2xndTJjY0ZKbVlVNk95cmwyX0tXc2RFZUZnQ2ZVemg4R2daS0d2V0ZubElscXBBaUlmVWF6RWI5ZFM4NkIxdV9BSXJlLWJMSXhueWZSRVU5ZmtlYkpoNlVacHlRenlYbjNaTDBGUGtLYnlUOHRGS1U5OUt2RWJTWGdkVQ?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Mashable",
+   "published": "2026-12-21T19:07:13Z",
+   "category": "restocks",
+   "stores": [],
+   "hot": true,
+   "id": "6871d7a7674900",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "Have Snow Much Fun with This Winter Wonderland Pokémon TCG Binder Layout",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWVialZ1dVk4cmw2SnNkZ0Y0alpMVHR2TDVoR2lhUFJ0UXhnNGFuQWFBdFpuMEFROW51dUF1OG5Dam1FRGdpV0h2UUpYend1ZGp0NWtscFdza2k2TWlUZUhhWTIwZFluajNsX1BfUHExWG90ZXhrY2tmTkxveFB0SXN6cVZpQWZLc09vMGZXa05PbmtiYlB0dHROcE5xWUJWSzBVQllpazZ5VHhG?oc=5",
+   "source": "Pokemon.com",
+   "source_id": "gn-official",
+   "publisher": "Pokemon.com",
+   "published": "2026-12-21T17:07:18Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "3527098d511a76",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "The Magic: The Gathering Reality Fracture Play Booster Display Box is under market price at Amazon — save $20",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUm1lV05UZDQ5NW5GV0NseWVGelVlYjlQSVZYTzhTWDNUS2FMZ2NHTlRlU1g1YVJRam1jZ0VhSk0wc0EtYU9CX19aQTBZaGNPOHFpcWZHUklmNFZ1bjBXVXZnNVdSazBPSHF6SkIyTFo4eUVuWWFGeFhWVnRPTVR4UVdGXzVXenNxOS1Yd2Q5Y0JMcTJq?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "Mashable",
+   "published": "2026-12-21T14:42:22Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "a2198722237ecd",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "Magic: The Gathering's Marvel Super Heroes Bundle is back under $50 on Amazon",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUh5ZEppcGRBeHlNcW5HcHJudFFTWEx4WWd3cDlWNFFGYzNZbDVGU1N6bnNvY3FERjhabElnVi1NdFpmN1VWMl9JWXJtTkZTYTEyazMyMFJITGh1c2dFTG9EaWMtVTZDNzlna0JYWU05WU1hZWNSTXJGZVJZZ2xLTXlKVF9hdXpiNFR0ZQ?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "Mashable",
+   "published": "2026-12-21T14:34:46Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "7a0f7bc3b72d15",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "Amazon just dropped the 'Magic: The Gathering' Marvel Super Heroes Draft Night box to its lowest price ever",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEN2WnZfVFEtUWp2VDBDeU9Uc3lTZEN3VWdFdm1MT3h1V01WTzBDWVZULVFXZ2NqNHFqaEd0bzQyYjFMNm43aHlscHRJSEMwMXlHa1VQalNqWnRRUzI0c2VIRmdWQVJNRmlQcjNzWWNuUDNYZkJycWRrejZueUY0R1Uxc0pJbnB4M3hweE82OG9KTHc?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "Mashable",
+   "published": "2026-12-21T14:00:26Z",
+   "category": "restocks",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "67a314318484cd",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "New 'Magic: The Gathering' Dragon Shield Sleeves Will Showcase 'Kamigawa' Commanders' Art",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNejBWclBUV3J4TEk3d3RLZFBVQmc3OGlsUTd6TEV3STJfdjVCTkxicEFpQUlXZ0RseThSZEtXdWJyZndEZTRwaHY0OEVuS2FHYjBsTXZ3TkYzWHQxSFpsRXhzVnZ6Q1RjcFMxdDdVR2kwTnBMS3dzSklKYTEwNkxUck5kNVVFS0JiZXJYaTFablNzbHgzVmlVSHNLOVRDU1JvSWQ5MVZaWVp1WWxkaExobjhrRWswUW0xU29FVGlWYkFWM0E?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "ICv2",
+   "published": "2026-12-21T13:18:19Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "34f9310ffe7c56",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "Best Pokémon TCG deal: Flowing Fists Elite Trainer Box is already down to a record-low price at Walmart",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE5XLWQyM2hzTDlCTHdPUXZVRzF2SWh5NU9Fb2JBeFRWaHhRcmFfdW1feTRsUlhNbVBTdFhIWGVVcFRGdzVKSmpvSVRCZXRNUnA4dHNuVUpqdm9fUGNnZkxSb0swU19NVlRPb29QdUhDUS0wRmNjU1lQZXctVW9pQ2wzWGhDd3pIaDVQMDdwRlVhZk0zS0xCVlRiOGw4MUE?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "Mashable",
+   "published": "2026-12-21T13:14:44Z",
+   "category": "deals",
+   "stores": [
+    "Walmart"
+   ],
+   "hot": false,
+   "id": "b1a0ec4373add9",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
+   "title": "The Pokémon TCG Charizard ex Special Collection is close to market price on Amazon — save over $10",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNUdlVVE3LTZqeTE3aHhaX09lbzk2S0psb1ZiVlBDeUNhVWFROGNaR293LUpKQ0Y3M0JISVFyNjhjaTEzelA5RjlKblBYbHFjRVlEQ09ZY1pZb1ZZYi1pbVRSeklILWVXZUU3SDVPTHZSVjZ6QS10anlfYjJVcm54RFk4THBJbW9n?oc=5",
+   "source": "Google News: raffles and invites",
+   "source_id": "gn-raffles",
+   "publisher": "Mashable",
+   "published": "2026-12-21T12:16:26Z",
+   "category": "deals",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "14e172c5d02081",
+   "first_seen": "2026-12-21T20:23:26Z"
+  },
+  {
    "title": "More than a childhood hobby: Inside the local Pokémon TCG community",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnNQcHNoZW9jdDNLdWN2Um9BaFRYUW5hWEtYWGpMbUNwY1V0cXE1bzFYbUxIb08xNElnd2FEazk5MVk4ai1BLTNXdFktdERfYVRDQS1hSll2UlNrdmRMeTlIc0pZb2tudVJBM2psejQ1MTZRM2lfaUpGVUN1dWtiY0V4S0lreDVndUdTYVpWRURhLVRXUW5paXItb29qVmFmYXQ3bUR6SlBwdkppTzhrVndtZmtlWjA?oc=5",
    "source": "Google News: market",
@@ -12,6 +139,19 @@
    "hot": false,
    "id": "9101f745276205",
    "first_seen": "2026-12-21T11:30:36Z"
+  },
+  {
+   "title": "Pokémon TCG AI Battle Challenge Final: Eight Teams, a $50,000 Top Prize and a 1,431-Entry Card List",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83ZWtMcFJRUTFJTVNlTGNDNHFudy01RTdhZExvVjdoaTNVQ3Y4d1Vhb05LNUcySGRuU1gtNkJiS2NDSWdISVFHTVRpZkRZY1BLdElGLUNGOU5INmIwcVk2S0tjZ3hudU1OMnJIdDd3?oc=5",
+   "source": "Google News: releases",
+   "source_id": "gn-release",
+   "publisher": "Polkastarter",
+   "published": "2026-12-21T07:00:00Z",
+   "category": "deals",
+   "stores": [],
+   "hot": false,
+   "id": "6715cf4e26af77",
+   "first_seen": "2026-12-21T20:23:26Z"
   },
   {
    "title": "Pokémon TCG Prize Pack Series Ten Arrives on New Year's Day",
@@ -198,6 +338,19 @@
    "hot": false,
    "id": "eca34e25999807",
    "first_seen": "2026-12-19T11:29:18Z"
+  },
+  {
+   "title": "Fantasy Flight Games Weighs in on 'Magic: The Gathering - Star Wars' Crossover",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWFMxdVB0MGxlU3ZoQWxTNkdfV01sN3lRZzlzZmxNS2l0ZWhJcFowcGpkclFvRkszMGppNFFabEJGa0Fta1JuV3Nfb19LeElSY2RfU2Y0Q2g1VUFaVGhoeXlVd1djbzZDTTYxVWFidUVuSHUtR3pIMnN0V2FsV2VUQ194b01qUV9nTTFTZE9nbWFoWU9WOVNwUTVwVG1OMFpINFY4Vjk2YjdxSHNwaHc?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "ICv2",
+   "published": "2026-12-19T06:15:44Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "e4ff221e57e8ca",
+   "first_seen": "2026-12-21T20:23:26Z"
   },
   {
    "title": "7 Valuable Stantler Pokémon Cards Worth Hitching to Santa’s Sleigh",
@@ -6206,47 +6359,6 @@
    "hot": false,
    "id": "88f4e6591c15c8",
    "first_seen": "2026-11-24T17:17:37Z"
-  },
-  {
-   "title": "Standard - Love Lurantis - EX but it feels incredibly boring to play!",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYURic3BRdkZQRWRTS0VwcnZ1Z3NkNGc4c2FqdUExNXdyUlctV0VYYndiY0I5UHlRUFQ5SGpSeWdaWUNMU3YtUlJ3QnBzNUN6WmJEMS0wcU9fU0RjQnFFQlNDeFkxeGVlUUQ0MVFYQ0Z6OTlUTi01TmlBeHQyMVIzXzZsZmVrUW9NdFMxbTBnTTJXcWQ1eTItUFdKWHBPejJ4LVVYMHE1aUd2d1NJTThN?oc=5",
-   "source": "PokeBeach",
-   "source_id": "gn-pokebeach",
-   "publisher": "PokeBeach",
-   "published": "2026-11-21T18:39:17Z",
-   "category": "news",
-   "stores": [],
-   "hot": false,
-   "id": "858fc5cba6acbd",
-   "first_seen": "2026-11-21T23:00:33Z"
-  },
-  {
-   "title": "Costco Pokémon 30th Celebration Ultra-Premium Collection",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsZ3lQUEZ2WG9IS1M5R2h2NnY1dWlRZHNoTFdxVUZ3UnUzZXlGVUpQMkV3eVNmbWNhWXlkTjdvRWIxc1lJTldWaXBycGJtUGxuaHNsVFFXeUtqMU14T09yZm1pWFFRdWNpVDl2OHl3UVBfazA1UTUyWS03OV8?oc=5",
-   "source": "Restockd",
-   "source_id": "gn-restockd",
-   "publisher": "Restockd",
-   "published": "2026-11-21T18:26:19Z",
-   "category": "restocks",
-   "stores": [
-    "Costco"
-   ],
-   "hot": true,
-   "id": "3f607081312caa",
-   "first_seen": "2026-11-22T20:00:43Z"
-  },
-  {
-   "title": "What Pokémon restocked this week (Nov 14 to Nov 21, 2026)",
-   "link": "https://pokerestockapp.com/pokemon/this-week/",
-   "source": "PokeRestock",
-   "source_id": "pokerestock-news",
-   "publisher": "",
-   "published": "2026-11-21T13:34:29Z",
-   "category": "restocks",
-   "stores": [],
-   "hot": false,
-   "id": "faccac4c83b5ba",
-   "first_seen": "2026-11-21T16:25:02Z"
   }
  ]
 }
