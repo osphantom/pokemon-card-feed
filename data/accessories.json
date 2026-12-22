@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:30:36Z",
+ "generated_at": "2026-12-22T02:18:10Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -270,49 +270,12 @@
     },
     {
      "date": "2026-12-21",
-     "price": 199.99,
-     "count": 8
+     "price": 203.99,
+     "count": 6
     }
    ],
    "market": 222.5,
-   "count": 8,
-   "last_seen": "2026-12-21"
-  },
-  {
-   "key": "be|mart|meant|molly|pendant|plush|pop|seller|series|vinyl",
-   "tokens": [
-    "pop",
-    "mart",
-    "molly",
-    "meant",
-    "be",
-    "series",
-    "vinyl",
-    "plush",
-    "pendant",
-    "seller"
-   ],
-   "title": "POP MART MOLLY MEANT TO BE Series Vinyl Plush Pendant US SELLER",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-19",
-     "price": 38.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-20",
-     "price": 197.94,
-     "count": 3
-    },
-    {
-     "date": "2026-12-21",
-     "price": 197.94,
-     "count": 3
-    }
-   ],
-   "market": 197.94,
-   "count": 3,
+   "count": 6,
    "last_seen": "2026-12-21"
   },
   {
@@ -477,12 +440,12 @@
     },
     {
      "date": "2026-12-21",
-     "price": 133.97,
-     "count": 4
+     "price": 132.95,
+     "count": 3
     }
    ],
    "market": 133.97,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-21"
   },
   {
@@ -700,7 +663,7 @@
     "lego",
     "rayquaza"
    ],
-   "title": "Lego 72168 Pokemon Rayquaza New",
+   "title": "LEGO 72168 Pokemon Rayquaza NEW",
    "ship": "bundle",
    "history": [
     {
@@ -725,11 +688,11 @@
     },
     {
      "date": "2026-12-21",
-     "price": 109.98,
+     "price": 99.99,
      "count": 3
     }
    ],
-   "market": 109.98,
+   "market": 104.95,
    "count": 3,
    "last_seen": "2026-12-21"
   },
@@ -779,6 +742,82 @@
    ],
    "market": 97.5,
    "count": 3,
+   "last_seen": "2026-12-21"
+  },
+  {
+   "key": "advent|calendar|needoh|schylling",
+   "tokens": [
+    "schylling",
+    "needoh",
+    "advent",
+    "calendar"
+   ],
+   "title": "Needoh Advent Calendar 2026 Schylling Authentic",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-21",
+     "price": 95.0,
+     "count": 4
+    },
+    {
+     "date": "2026-11-22",
+     "price": 99.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-24",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 89.99,
+     "count": 5
+    },
+    {
+     "date": "2026-11-26",
+     "price": 90.0,
+     "count": 4
+    },
+    {
+     "date": "2026-11-27",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-28",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 90.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 79.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-21",
+     "price": 62.5,
+     "count": 4
+    }
+   ],
+   "market": 89.99,
+   "count": 4,
    "last_seen": "2026-12-21"
   },
   {
@@ -942,7 +981,7 @@
     },
     {
      "date": "2026-12-21",
-     "price": 84.0,
+     "price": 89.0,
      "count": 5
     }
    ],
@@ -1283,6 +1322,30 @@
    "last_seen": "2026-12-21"
   },
   {
+   "key": "cobra|espeon|gaming|mouse|razer|umbreon|wired",
+   "tokens": [
+    "razer",
+    "cobra",
+    "espeon",
+    "umbreon",
+    "wired",
+    "gaming",
+    "mouse"
+   ],
+   "title": "New Razer Cobra Pokemon x Espeon & Umbreon Edition Wired Gaming Mouse",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price": 74.99,
+     "count": 3
+    }
+   ],
+   "market": 74.99,
+   "count": 3,
+   "last_seen": "2026-12-21"
+  },
+  {
    "key": "box|needoh|sampler|schylling|sensory|squishies|unopened",
    "tokens": [
     "needoh",
@@ -1349,11 +1412,11 @@
     {
      "date": "2026-12-21",
      "price": 69.0,
-     "count": 17
+     "count": 18
     }
    ],
    "market": 69.0,
-   "count": 17,
+   "count": 18,
    "last_seen": "2026-12-21"
   },
   {
@@ -1528,6 +1591,59 @@
    "last_seen": "2026-12-21"
   },
   {
+   "key": "arcanine|complete|lego",
+   "tokens": [
+    "lego",
+    "arcanine",
+    "complete"
+   ],
+   "title": "LEGO Pokémon Arcanine 72160 Complete Set - 1190 Pieces",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-20",
+     "price": 57.48,
+     "count": 4
+    },
+    {
+     "date": "2026-12-21",
+     "price": 60.0,
+     "count": 3
+    }
+   ],
+   "market": 58.74,
+   "count": 3,
+   "last_seen": "2026-12-21"
+  },
+  {
+   "key": "complete|lego|minifigure|red|scaled|up",
+   "tokens": [
+    "lego",
+    "up",
+    "scaled",
+    "red",
+    "minifigure",
+    "complete"
+   ],
+   "title": "LEGO Pokémon Up-Scaled Red Minifigure 40868 Complete Set 930 Pieces",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "price": 60.0,
+     "count": 5
+    },
+    {
+     "date": "2026-12-21",
+     "price": 54.94,
+     "count": 3
+    }
+   ],
+   "market": 57.47,
+   "count": 3,
+   "last_seen": "2026-12-21"
+  },
+  {
    "key": "jellycat|limited|mitzi|plush|reindeer|retired",
    "tokens": [
     "jellycat",
@@ -1582,6 +1698,43 @@
     }
    ],
    "market": 39.0,
+   "count": 3,
+   "last_seen": "2026-12-21"
+  },
+  {
+   "key": "be|mart|meant|molly|pendant|plush|pop|seller|series|vinyl",
+   "tokens": [
+    "pop",
+    "mart",
+    "molly",
+    "meant",
+    "be",
+    "series",
+    "vinyl",
+    "plush",
+    "pendant",
+    "seller"
+   ],
+   "title": "POP MART MOLLY MEANT TO BE Series Vinyl Plush Pendant US SELLER",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "price": 38.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-20",
+     "price": 197.94,
+     "count": 3
+    },
+    {
+     "date": "2026-12-21",
+     "price": 32.99,
+     "count": 3
+    }
+   ],
+   "market": 38.99,
    "count": 3,
    "last_seen": "2026-12-21"
   },
@@ -1718,6 +1871,27 @@
    ],
    "market": 38.97,
    "count": 2,
+   "last_seen": "2026-12-21"
+  },
+  {
+   "key": "animal|plush|squishmallows|torchic",
+   "tokens": [
+    "squishmallows",
+    "torchic",
+    "plush",
+    "animal"
+   ],
+   "title": "Squishmallows Pokemon Torchic 10\" Plush Stuffed Animal Toy",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price": 35.0,
+     "count": 3
+    }
+   ],
+   "market": 35.0,
+   "count": 3,
    "last_seen": "2026-12-21"
   },
   {
@@ -2212,12 +2386,12 @@
     },
     {
      "date": "2026-12-21",
-     "price": 27.0,
-     "count": 5
+     "price": 27.23,
+     "count": 4
     }
    ],
    "market": 27.0,
-   "count": 5,
+   "count": 4,
    "last_seen": "2026-12-21"
   },
   {
@@ -2753,11 +2927,11 @@
     {
      "date": "2026-12-21",
      "price": 19.99,
-     "count": 3
+     "count": 4
     }
    ],
    "market": 19.99,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-21"
   },
   {
@@ -3066,7 +3240,7 @@
     },
     {
      "date": "2026-12-21",
-     "price": 20.44,
+     "price": 19.49,
      "count": 4
     }
    ],
@@ -3586,6 +3760,35 @@
    "last_seen": "2026-12-21"
   },
   {
+   "key": "3d|anime|ball|crystal|decor|glass|lamp|led|light|night|room|sphere",
+   "tokens": [
+    "3d",
+    "crystal",
+    "ball",
+    "led",
+    "night",
+    "light",
+    "anime",
+    "glass",
+    "sphere",
+    "lamp",
+    "room",
+    "decor"
+   ],
+   "title": "3D POKEMON CRYSTAL BALL LED NIGHT LIGHT ANIME GLASS SPHERE LAMP GIFT ROOM DECOR",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price": 14.99,
+     "count": 7
+    }
+   ],
+   "market": 14.99,
+   "count": 7,
+   "last_seen": "2026-12-21"
+  },
+  {
    "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
    "tokens": [
     "sonny",
@@ -3633,12 +3836,12 @@
     },
     {
      "date": "2026-12-21",
-     "price": 18.99,
-     "count": 2
+     "price": 20.0,
+     "count": 1
     }
    ],
    "market": 12.0,
-   "count": 2,
+   "count": 1,
    "last_seen": "2026-12-21"
   },
   {
@@ -3818,26 +4021,6 @@
    ],
    "market": 88.99,
    "count": 3,
-   "last_seen": "2026-12-20"
-  },
-  {
-   "key": "arcanine|complete|lego",
-   "tokens": [
-    "lego",
-    "arcanine",
-    "complete"
-   ],
-   "title": "LEGO Pokémon Arcanine 72160 Complete Set - 1190 Pieces",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-12-20",
-     "price": 57.48,
-     "count": 4
-    }
-   ],
-   "market": 57.48,
-   "count": 4,
    "last_seen": "2026-12-20"
   },
   {
@@ -4413,29 +4596,6 @@
    ],
    "market": 73.99,
    "count": 3,
-   "last_seen": "2026-12-17"
-  },
-  {
-   "key": "complete|lego|minifigure|red|scaled|up",
-   "tokens": [
-    "lego",
-    "up",
-    "scaled",
-    "red",
-    "minifigure",
-    "complete"
-   ],
-   "title": "LEGO Pokémon Up-Scaled Red Minifigure 40868 Complete Set 930 Pieces",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-12-17",
-     "price": 60.0,
-     "count": 5
-    }
-   ],
-   "market": 60.0,
-   "count": 5,
    "last_seen": "2026-12-17"
   },
   {
@@ -5263,77 +5423,6 @@
     }
    ],
    "market": 109.0,
-   "count": 3,
-   "last_seen": "2026-12-13"
-  },
-  {
-   "key": "advent|calendar|needoh|schylling",
-   "tokens": [
-    "schylling",
-    "needoh",
-    "advent",
-    "calendar"
-   ],
-   "title": "Schylling NeeDoh Advent Calendar",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-21",
-     "price": 95.0,
-     "count": 4
-    },
-    {
-     "date": "2026-11-22",
-     "price": 99.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-24",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 89.99,
-     "count": 5
-    },
-    {
-     "date": "2026-11-26",
-     "price": 90.0,
-     "count": 4
-    },
-    {
-     "date": "2026-11-27",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-28",
-     "price": 90.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 90.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 79.99,
-     "count": 3
-    }
-   ],
-   "market": 89.99,
    "count": 3,
    "last_seen": "2026-12-13"
   },
