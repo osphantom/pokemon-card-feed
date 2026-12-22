@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "title": "Magic: The Gathering - Nauctis: The Sunken Realm Release Date, Pricing, Sets & Card Info",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWG5sQmtfbXdCWEtmUl93c3AwemtwaC1qV2JoM1poeE0tU2xVWHlKT1ZPZnF3OVdqVGdITlNZWEJVeVJmV3dMVWthaENiNDdvckFfSFRvTDJHSTVPX2RvS1A5eXhsU1BrQ1BIR0xqNGJlRHFEa09oLW9pdXlxQXlzRzlBUnhfeENhLVN0and3?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "ScreenRant",
+   "published": "2026-12-22T14:00:19Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "b2e700ad4be04c",
+   "first_seen": "2026-12-22T16:30:32Z"
+  },
+  {
+   "title": "Best Pokémon TCG deal: 30th Celebration Binder Collection gets another 10% price drop on Amazon",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUkpRak11QW44SVFvNXJkbHZVSXhkR1VaaTV6OXJYOFg0RVBwb3hSR2JGSk4yU0o1MHlnWEJ5ZTE4Smg4WUdlNV9IZjY3Q21xbWVHY1JSYWpzYmNxa3hweW5iTV9IQTdad05mMUxicEMya3UzYjd2WEJ1N29hRDdwdkRzcmZfckRZV3BwUw?oc=5",
+   "source": "Google News: releases",
+   "source_id": "gn-release",
+   "publisher": "Mashable",
+   "published": "2026-12-22T09:33:17Z",
+   "category": "restocks",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": false,
+   "id": "4925e005af3716",
+   "first_seen": "2026-12-22T16:30:32Z"
+  },
+  {
    "title": "Pokémon TCG Delta Reign: Mega Rayquaza ex Chase Cards",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYjRPa01DbzJicE0wTlRBeWViV0xEclhjRzFUX0dqVHRhMUdxdk9PS052R2wxTWJEb3duZVdxR2plbUNKVHkxZW01V2RfRFlsOU5TbGFEbklxNlVpTVdnQ2pLbktDSzZoQ2s3ZzJXX2FaakRmQTl6clBlZHVLb0V6V090VTZhMXdpbHpzNUVMelN6cWNYUDkzVWxweVdfYXRkSFJSbQ?oc=5",
    "source": "Google News: market",
@@ -338,6 +366,19 @@
    "hot": false,
    "id": "4347668ce9850c",
    "first_seen": "2026-12-20T17:30:26Z"
+  },
+  {
+   "title": "PSA is finally coming to the UK, but it’s a missed opportunity for Pokémon card collectors",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zeHdQOTI0aGRVX3FQNF9zbDZhVEJrSWVYbUs0ZDJmdHFkbDZMWWZGZDc1ZUZ6Zm1wXzVTY3JzSUZuWnc5SlQ1TGZpdk4wSWJlSnlJQ0NrZVpOMm8xN3lrUEFUT3lLS3BTZURDYw?oc=5",
+   "source": "Google News: releases",
+   "source_id": "gn-release",
+   "publisher": "Kanto Post",
+   "published": "2026-12-20T12:07:47Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "efbcab4a2871fb",
+   "first_seen": "2026-12-22T16:30:32Z"
   },
   {
    "title": "Pokémon Card Boom Shows Strain as Umbreon ex Drops From $1,320 to $950",
@@ -6402,19 +6443,6 @@
    "hot": false,
    "id": "f9f02124690f3e",
    "first_seen": "2026-11-23T01:15:33Z"
-  },
-  {
-   "title": "What Pokémon restocked this week (Nov 15 to Nov 22, 2026)",
-   "link": "https://pokerestockapp.com/pokemon/this-week/",
-   "source": "PokeRestock",
-   "source_id": "pokerestock-news",
-   "publisher": "",
-   "published": "2026-11-22T13:34:51Z",
-   "category": "restocks",
-   "stores": [],
-   "hot": false,
-   "id": "043483c60adcfa",
-   "first_seen": "2026-11-22T16:53:12Z"
   }
  ]
 }

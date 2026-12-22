@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "65cc7041f87a"
+   "hash": "b3bef32e8309"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "912b2113bde1"
+   "hash": "50397d7a170a"
   }
  },
  "initialized": true,
@@ -308,6 +308,7 @@
   "47989db7176889",
   "4812358c808ca5",
   "489989c9ebac40",
+  "4925e005af3716",
   "495af29e9504fa",
   "498cd8c01ab74a",
   "4afe2802f7ad11",
@@ -655,6 +656,7 @@
   "b1b94bb4b7faa9",
   "b21dbbc0ff90a3",
   "b229a93814ab6d",
+  "b2e700ad4be04c",
   "b3418feb7d57fd",
   "b387508a9837df",
   "b3d14433a92ca4",
@@ -857,6 +859,7 @@
   "ee7f13a032668c",
   "eefbb5da367163",
   "ef98e48f87e7f2",
+  "efbcab4a2871fb",
   "effd6a2c510c53",
   "f06c91ae201127",
   "f0ba18498968c8",
@@ -963,6 +966,7 @@
   "morning:2026-12-19",
   "morning:2026-12-20",
   "morning:2026-12-21",
+  "morning:2026-12-22",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1798,8 +1802,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-22T09:01:08Z",
- "promos_checked_at": "2026-12-22T09:01:08Z",
+ "costco_checked_at": "2026-12-22T16:40:09Z",
+ "promos_checked_at": "2026-12-22T16:40:09Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 8.92,
   "delta-reign-kyogre": 4.87
@@ -1823,7 +1827,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-22T09:01:08Z",
+ "sams_checked_at": "2026-12-22T16:40:09Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1936,8 +1940,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-22T09:01:08Z",
- "upc_checked_at": "2026-12-22T09:01:08Z",
+ "costco_read_at": "2026-12-22T16:40:09Z",
+ "upc_checked_at": "2026-12-22T16:40:09Z",
  "price_seen": {
   "704144": 296.54,
   "704191": 349.23,
@@ -2020,6 +2024,6 @@
   "Pokémon Center:Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-22T02:28:03Z",
+ "restockd_checked_at": "2026-12-22T16:40:09Z",
  "restockd_seen": true
 }

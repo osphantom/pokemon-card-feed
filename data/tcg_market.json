@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T02:18:10Z",
+ "generated_at": "2026-12-22T16:30:32Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -28,14 +28,14 @@
    "game": "Magic",
    "name": "Mystery Booster Commander Edition - Booster Display",
    "set": "Mystery Booster Commander Edition",
-   "market": 700.0,
+   "market": 718.57,
    "release": "2026-10-24",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/709724/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-display",
    "catalog": 718.57,
-   "verified": true,
-   "count": 3
+   "verified": false,
+   "count": 2
   },
   {
    "game": "Magic",
@@ -243,7 +243,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 179.11,
    "verified": true,
-   "count": 23
+   "count": 22
   },
   {
    "game": "Magic",
@@ -867,26 +867,26 @@
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 47.21,
    "verified": true,
-   "count": 8
+   "count": 10
   },
   {
    "game": "Yu-Gi-Oh",
    "name": "Glorious Victors Booster Box [1st Edition]",
    "set": "Glorious Victors",
-   "market": 44.99,
+   "market": 45.0,
    "release": "2026-12-04",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/713238/yugioh-glorious-victors-glorious-victors-booster-box-1st-edition",
    "catalog": 45.42,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Magic",
    "name": "Star Trek Commander Deck - Federation Fleet",
    "set": "Commander: Star Trek",
-   "market": 49.45,
+   "market": 48.99,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -1010,7 +1010,7 @@
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 35.12,
    "verified": true,
-   "count": 26
+   "count": 25
   },
   {
    "game": "Lorcana",
@@ -1055,14 +1055,14 @@
    "game": "One Piece",
    "name": "Starter Deck 38: Baroque Works",
    "set": "ST-38: Starter Deck 38 Baroque Works",
-   "market": 30.99,
+   "market": 19.99,
    "release": "2026-12-18",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/735364/one-piece-card-game-st-38-starter-deck-38-baroque-works-starter-deck-38-baroque-works",
    "catalog": 22.38,
    "verified": true,
-   "count": 5
+   "count": 6
   },
   {
    "game": "Star Wars Unlimited",
@@ -1231,7 +1231,7 @@
    "url": "https://www.tcgplayer.com/product/711383/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-pack",
    "catalog": 8.0,
    "verified": false,
-   "count": 1
+   "count": 0
   },
   {
    "game": "Riftbound",
@@ -1445,14 +1445,14 @@
    "game": "Riftbound",
    "name": "Origins - Booster Display",
    "set": "Origins",
-   "market": 165.0,
+   "market": 220.0,
    "release": "2025-10-31",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/635368/riftbound-league-of-legends-trading-card-game-origins-origins-booster-display",
    "catalog": 144.02,
    "verified": true,
-   "count": 7
+   "count": 6
   },
   {
    "game": "Gundam",
@@ -2056,14 +2056,14 @@
    "game": "Gundam",
    "name": "Starter Deck 10: Generation Pulse",
    "set": "Starter Deck 10: Generation Pulse",
-   "market": 30.0,
+   "market": 25.0,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/693099/gundam-card-game-starter-deck-10-generation-pulse-starter-deck-10-generation-pulse",
    "catalog": 12.16,
    "verified": true,
-   "count": 5
+   "count": 6
   },
   {
    "game": "Lorcana",
@@ -2212,7 +2212,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)",
    "set": "Azurite Sea",
-   "market": 14.54,
+   "market": 12.24,
    "release": "2024-11-25",
    "presale": false,
    "current": false,
