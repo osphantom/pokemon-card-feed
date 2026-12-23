@@ -1,6 +1,10 @@
 {
  "reddit-deals": {
-  "failures": 117,
-  "until": "2026-12-22T22:30:32Z"
+  "failures": 118,
+  "until": "2026-12-23T07:46:08Z"
+ },
+ "gn-restockd": {
+  "failures": 1,
+  "until": "2026-12-23T01:46:08Z"
  }
 }
