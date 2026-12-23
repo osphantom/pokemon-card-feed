@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:53:02Z",
+ "generated_at": "2026-12-23T20:50:47Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -246,7 +246,7 @@
     "poke",
     "ball"
    ],
-   "title": "LEGO Pokemon Iconic Trainer Moments Poké Ball 72154 Set 2386 pcs SEALED",
+   "title": "Lego Pokemon Iconic Trainer Moments Poke Ball",
    "ship": "bundle",
    "history": [
     {
@@ -291,12 +291,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 179.99,
-     "count": 3
+     "price": 192.0,
+     "count": 4
     }
    ],
    "market": 203.99,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-23"
   },
   {
@@ -625,6 +625,48 @@
    "last_seen": "2026-12-23"
   },
   {
+   "key": "be|mart|meant|molly|pendant|plush|pop|seller|series|vinyl",
+   "tokens": [
+    "pop",
+    "mart",
+    "molly",
+    "meant",
+    "be",
+    "series",
+    "vinyl",
+    "plush",
+    "pendant",
+    "seller"
+   ],
+   "title": "POP MART MOLLY MEANT TO BE Series Vinyl Plush Pendant US SELLER",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "price": 38.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-20",
+     "price": 197.94,
+     "count": 3
+    },
+    {
+     "date": "2026-12-21",
+     "price": 32.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-23",
+     "price": 197.94,
+     "count": 3
+    }
+   ],
+   "market": 118.47,
+   "count": 3,
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "black|friday|needoh|sampler|schylling|sensory|walmart",
    "tokens": [
     "needoh",
@@ -739,12 +781,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 99.99,
-     "count": 5
+     "price": 104.99,
+     "count": 4
     }
    ],
-   "market": 102.47,
-   "count": 5,
+   "market": 104.95,
+   "count": 4,
    "last_seen": "2026-12-23"
   },
   {
@@ -824,6 +866,31 @@
    "last_seen": "2026-12-23"
   },
   {
+   "key": "needoh|sampler|sensory",
+   "tokens": [
+    "needoh",
+    "sensory",
+    "sampler"
+   ],
+   "title": "NEEDOH SENSORY SAMPLER PACK",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "price": 70.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-23",
+     "price": 100.0,
+     "count": 4
+    }
+   ],
+   "market": 85.0,
+   "count": 4,
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "artisan|batch|craft|from|keycaps|unmounted|unused",
    "tokens": [
     "craft",
@@ -834,7 +901,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 8 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 9 (2023) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -984,12 +1051,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 89.0,
-     "count": 4
+     "price": 84.0,
+     "count": 5
     }
    ],
    "market": 84.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-23"
   },
   {
@@ -1434,12 +1501,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 68.3,
-     "count": 17
+     "price": 69.0,
+     "count": 16
     }
    ],
    "market": 69.0,
-   "count": 17,
+   "count": 16,
    "last_seen": "2026-12-23"
   },
   {
@@ -1614,6 +1681,126 @@
    "last_seen": "2026-12-23"
   },
   {
+   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
+   "tokens": [
+    "opening",
+    "scene",
+    "mug",
+    "oz",
+    "gengar",
+    "nidorino",
+    "retro",
+    "center"
+   ],
+   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-23",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-25",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-26",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-16",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-19",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-20",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-22",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-23",
+     "price": 49.99,
+     "count": 3
+    }
+   ],
+   "market": 50.0,
+   "count": 3,
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "jellycat|limited|mitzi|plush|reindeer|retired",
    "tokens": [
     "jellycat",
@@ -1653,12 +1840,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 44.74,
-     "count": 4
+     "price": 44.99,
+     "count": 3
     }
    ],
    "market": 44.49,
-   "count": 4,
+   "count": 3,
    "last_seen": "2026-12-23"
   },
   {
@@ -1788,54 +1975,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 16.68,
-     "count": 3
+     "price": 29.99,
+     "count": 2
     }
    ],
    "market": 38.97,
-   "count": 3,
-   "last_seen": "2026-12-23"
-  },
-  {
-   "key": "be|mart|meant|molly|pendant|plush|pop|seller|series|vinyl",
-   "tokens": [
-    "pop",
-    "mart",
-    "molly",
-    "meant",
-    "be",
-    "series",
-    "vinyl",
-    "plush",
-    "pendant",
-    "seller"
-   ],
-   "title": "POP MART MOLLY MEANT TO BE Series Vinyl Plush Pendant US SELLER",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-19",
-     "price": 38.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-20",
-     "price": 197.94,
-     "count": 3
-    },
-    {
-     "date": "2026-12-21",
-     "price": 32.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-23",
-     "price": 32.99,
-     "count": 3
-    }
-   ],
-   "market": 35.99,
-   "count": 3,
+   "count": 2,
    "last_seen": "2026-12-23"
   },
   {
@@ -1874,11 +2019,11 @@
     {
      "date": "2026-12-23",
      "price": 34.99,
-     "count": 6
+     "count": 5
     }
    ],
    "market": 34.99,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-23"
   },
   {
@@ -2052,6 +2197,75 @@
    "last_seen": "2026-12-23"
   },
   {
+   "key": "expert|game|guess|pro|ready|trainer|ultra",
+   "tokens": [
+    "trainer",
+    "expert",
+    "game",
+    "ready",
+    "guess",
+    "ultra",
+    "pro"
+   ],
+   "title": "Pokemon Trainer Expert Game. Ready Set Guess.  Ultra Pro. Brand New",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-05",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27.5,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 27.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 24.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 27.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 27.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 27.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-16",
+     "price": 27.4,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 24.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-23",
+     "price": 27.4,
+     "count": 3
+    }
+   ],
+   "market": 27.4,
+   "count": 3,
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "board|game|monopoly",
    "tokens": [
     "monopoly",
@@ -2178,12 +2392,12 @@
     },
     {
      "date": "2026-12-23",
-     "price": 23.48,
-     "count": 3
+     "price": 25.24,
+     "count": 4
     }
    ],
    "market": 27.0,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-23"
   },
   {
@@ -2380,6 +2594,163 @@
     }
    ],
    "market": 20.0,
+   "count": 3,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "key": "blind|box|have|labubu|mart|monsters|plush|pop|seat|vinyl",
+   "tokens": [
+    "pop",
+    "mart",
+    "labubu",
+    "monsters",
+    "have",
+    "seat",
+    "vinyl",
+    "plush",
+    "blind",
+    "box"
+   ],
+   "title": "POP MART THE MONSTERS Labubu Have a Seat Vinyl Plush Blind Box",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-23",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-24",
+     "price": 20.0,
+     "count": 3
+    },
+    {
+     "date": "2026-11-27",
+     "price": 19.49,
+     "count": 4
+    },
+    {
+     "date": "2026-11-28",
+     "price": 23.34,
+     "count": 4
+    },
+    {
+     "date": "2026-11-29",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-11-30",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 19.49,
+     "count": 4
+    },
+    {
+     "date": "2026-12-06",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-08",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-10",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-11",
+     "price": 19.99,
+     "count": 5
+    },
+    {
+     "date": "2026-12-12",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-13",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-14",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-16",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-19",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-20",
+     "price": 19.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-21",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-22",
+     "price": 19.99,
+     "count": 4
+    },
+    {
+     "date": "2026-12-23",
+     "price": 19.99,
+     "count": 3
+    }
+   ],
+   "market": 19.99,
    "count": 3,
    "last_seen": "2026-12-23"
   },
@@ -2629,6 +3000,156 @@
    "last_seen": "2026-12-23"
   },
   {
+   "key": "big|blind|box|energy|into|labubu|mart|monsters|pendant|plush|pop|vinyl",
+   "tokens": [
+    "pop",
+    "mart",
+    "monsters",
+    "labubu",
+    "big",
+    "into",
+    "energy",
+    "vinyl",
+    "plush",
+    "pendant",
+    "blind",
+    "box"
+   ],
+   "title": "POP MART THE MONSTERS Labubu Big into Energy Vinyl Plush Pendant Blind Box",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "price": 20.44,
+     "count": 4
+    },
+    {
+     "date": "2026-12-09",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-13",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-14",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.49,
+     "count": 4
+    },
+    {
+     "date": "2026-12-16",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 18.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-21",
+     "price": 19.49,
+     "count": 4
+    },
+    {
+     "date": "2026-12-23",
+     "price": 18.59,
+     "count": 3
+    }
+   ],
+   "market": 18.99,
+   "count": 3,
+   "last_seen": "2026-12-23"
+  },
+  {
+   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "tokens": [
+    "sonny",
+    "angel",
+    "hippers",
+    "dreaming",
+    "series",
+    "blind",
+    "box",
+    "random",
+    "mini"
+   ],
+   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-14",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-15",
+     "price": 20.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-18",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-19",
+     "price": 12.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-20",
+     "price": 20.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-21",
+     "price": 20.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-22",
+     "price": 20.0,
+     "count": 1
+    },
+    {
+     "date": "2026-12-23",
+     "price": 18.49,
+     "count": 2
+    }
+   ],
+   "market": 18.49,
+   "count": 2,
+   "last_seen": "2026-12-23"
+  },
+  {
    "key": "gaming|gengar|grande|large|mouse|mousepad|pad",
    "tokens": [
     "gengar",
@@ -2790,11 +3311,11 @@
     {
      "date": "2026-12-23",
      "price": 18.0,
-     "count": 6
+     "count": 5
     }
    ],
    "market": 18.0,
-   "count": 6,
+   "count": 5,
    "last_seen": "2026-12-23"
   },
   {
@@ -2974,68 +3495,40 @@
     },
     {
      "date": "2026-12-23",
-     "price": 14.99,
-     "count": 1
+     "price": 33.99,
+     "count": 2
     }
    ],
    "market": 14.99,
-   "count": 1,
+   "count": 2,
    "last_seen": "2026-12-23"
   },
   {
-   "key": "angel|blind|box|dreaming|hippers|mini|random|series|sonny",
+   "key": "angel|blind|box|cute|decorative|doll|hippers|mini|party|series|smiski",
    "tokens": [
-    "sonny",
-    "angel",
     "hippers",
-    "dreaming",
+    "smiski",
+    "cute",
+    "angel",
+    "party",
     "series",
+    "decorative",
+    "mini",
+    "doll",
     "blind",
-    "box",
-    "random",
-    "mini"
+    "box"
    ],
-   "title": "Sonny Angel HIPPERS Dreaming Series Blind Box Random Mini Figure",
+   "title": "Hippers Smiski Cute Angel Party Series Decorative Mini Figures Doll Blind Box",
    "ship": "small",
    "history": [
     {
+     "date": "2026-11-24",
+     "price": 14.95,
+     "count": 1
+    },
+    {
      "date": "2026-12-14",
      "price": 12.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-15",
-     "price": 20.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "price": 12.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-18",
-     "price": 12.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-19",
-     "price": 12.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-20",
-     "price": 20.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-21",
-     "price": 20.0,
-     "count": 1
-    },
-    {
-     "date": "2026-12-22",
-     "price": 20.0,
      "count": 1
     },
     {
@@ -3106,121 +3599,6 @@
    ],
    "market": 60.0,
    "count": 4,
-   "last_seen": "2026-12-22"
-  },
-  {
-   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
-   "tokens": [
-    "opening",
-    "scene",
-    "mug",
-    "oz",
-    "gengar",
-    "nidorino",
-    "retro",
-    "center"
-   ],
-   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-23",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-25",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-26",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-16",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-18",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-19",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-20",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-22",
-     "price": 49.99,
-     "count": 3
-    }
-   ],
-   "market": 50.0,
-   "count": 3,
    "last_seen": "2026-12-22"
   },
   {
@@ -3600,158 +3978,6 @@
    "last_seen": "2026-12-22"
   },
   {
-   "key": "blind|box|have|labubu|mart|monsters|plush|pop|seat|vinyl",
-   "tokens": [
-    "pop",
-    "mart",
-    "labubu",
-    "monsters",
-    "have",
-    "seat",
-    "vinyl",
-    "plush",
-    "blind",
-    "box"
-   ],
-   "title": "POP MART LABUBU The Monsters Have A Seat Vinyl Plush Blind Box US AUTHENTIC",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-23",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-24",
-     "price": 20.0,
-     "count": 3
-    },
-    {
-     "date": "2026-11-27",
-     "price": 19.49,
-     "count": 4
-    },
-    {
-     "date": "2026-11-28",
-     "price": 23.34,
-     "count": 4
-    },
-    {
-     "date": "2026-11-29",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-11-30",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 19.49,
-     "count": 4
-    },
-    {
-     "date": "2026-12-06",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-08",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-10",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-11",
-     "price": 19.99,
-     "count": 5
-    },
-    {
-     "date": "2026-12-12",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-13",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-14",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-15",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-16",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-19",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-20",
-     "price": 19.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-21",
-     "price": 19.99,
-     "count": 4
-    },
-    {
-     "date": "2026-12-22",
-     "price": 19.99,
-     "count": 4
-    }
-   ],
-   "market": 19.99,
-   "count": 4,
-   "last_seen": "2026-12-22"
-  },
-  {
    "key": "advent|calendar|days|needoh|schylling|squishmas",
    "tokens": [
     "schylling",
@@ -3861,85 +4087,6 @@
    ],
    "market": 35.0,
    "count": 3,
-   "last_seen": "2026-12-21"
-  },
-  {
-   "key": "big|blind|box|energy|into|labubu|mart|monsters|pendant|plush|pop|vinyl",
-   "tokens": [
-    "pop",
-    "mart",
-    "monsters",
-    "labubu",
-    "big",
-    "into",
-    "energy",
-    "vinyl",
-    "plush",
-    "pendant",
-    "blind",
-    "box"
-   ],
-   "title": "POP MART THE MONSTERS Labubu Big into Energy Vinyl Plush Pendant Blind Box",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-08",
-     "price": 20.44,
-     "count": 4
-    },
-    {
-     "date": "2026-12-09",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 19.49,
-     "count": 4
-    },
-    {
-     "date": "2026-12-16",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 18.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-21",
-     "price": 19.49,
-     "count": 4
-    }
-   ],
-   "market": 18.99,
-   "count": 4,
    "last_seen": "2026-12-21"
   },
   {
@@ -4746,70 +4893,6 @@
    "last_seen": "2026-12-17"
   },
   {
-   "key": "expert|game|guess|pro|ready|trainer|ultra",
-   "tokens": [
-    "trainer",
-    "expert",
-    "game",
-    "ready",
-    "guess",
-    "ultra",
-    "pro"
-   ],
-   "title": "Pokemon Trainer Expert Game. Ready Set Guess.  Ultra Pro. Brand New",
-   "ship": "box",
-   "history": [
-    {
-     "date": "2026-12-05",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 27.5,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 27.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 24.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-13",
-     "price": 27.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-14",
-     "price": 27.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 27.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-16",
-     "price": 27.4,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 24.0,
-     "count": 3
-    }
-   ],
-   "market": 27.4,
-   "count": 3,
-   "last_seen": "2026-12-17"
-  },
-  {
    "key": "blind|box|faced|have|labubu|mart|plush|pop|seat|vinyl",
    "tokens": [
     "pop",
@@ -5482,39 +5565,6 @@
    "last_seen": "2026-12-14"
   },
   {
-   "key": "angel|blind|box|cute|decorative|doll|hippers|mini|party|series|smiski",
-   "tokens": [
-    "hippers",
-    "smiski",
-    "cute",
-    "angel",
-    "party",
-    "series",
-    "decorative",
-    "mini",
-    "doll",
-    "blind",
-    "box"
-   ],
-   "title": "Hippers Smiski Cute Angel Party Series Decorative Mini Figures Doll Blind Box",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-24",
-     "price": 14.95,
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "price": 12.0,
-     "count": 1
-    }
-   ],
-   "market": 13.47,
-   "count": 1,
-   "last_seen": "2026-12-14"
-  },
-  {
    "key": "ages18|building|lego|rayquaza",
    "tokens": [
     "lego",
@@ -5946,26 +5996,6 @@
    "market": 39.5,
    "count": 4,
    "last_seen": "2026-12-12"
-  },
-  {
-   "key": "needoh|sampler|sensory",
-   "tokens": [
-    "needoh",
-    "sensory",
-    "sampler"
-   ],
-   "title": "NeeDoh Sensory Sampler Set. Sealed",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "price": 70.0,
-     "count": 3
-    }
-   ],
-   "market": 70.0,
-   "count": 3,
-   "last_seen": "2026-12-11"
   },
   {
    "key": "amazon|color|doh|dream|drop|nee|splash|squeeze|violet",
