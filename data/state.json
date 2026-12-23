@@ -54,6 +54,7 @@
   "001544016fa6ec",
   "003fd75583a645",
   "00a025097d10ad",
+  "00e8fc8d30c22b",
   "0111440d1ea816",
   "01136b666fa659",
   "012ad4a02d1e20",
@@ -189,6 +190,7 @@
   "22e7ca2c39f858",
   "23002c6d8f22a6",
   "2303d910fe6401",
+  "2351b2ae979cec",
   "238a4a778db090",
   "24320ce7bf1fc9",
   "24b102c9f04202",
@@ -378,6 +380,7 @@
   "63e64742be3219",
   "63f68219337428",
   "6593273e47e655",
+  "65f18980694da6",
   "6606d07ee2245a",
   "6607626c99a388",
   "661ac9e367646a",
@@ -422,6 +425,7 @@
   "711921d60dda33",
   "715780f89970c0",
   "715f14809e8b58",
+  "7170126c3eadb9",
   "71c3d4d31e79f3",
   "7267e5d2fc450e",
   "73277eb2134e2e",
@@ -579,6 +583,7 @@
   "9f1a2913d04303",
   "9f453ed13d2d4b",
   "9f5c16d5c30877",
+  "9f9064e3d20b19",
   "9fcf77510e7e4b",
   "9fd6621fa72bc6",
   "a0cf47e0953095",
@@ -780,6 +785,7 @@
   "d4b56d7b0e8d03",
   "d4c9065cc0c086",
   "d4fe25431de6e2",
+  "d55463415cdd71",
   "d56d3a8c5dd02f",
   "d61d6569c26e06",
   "d6c0cc705cf509",
@@ -969,6 +975,7 @@
   "morning:2026-12-20",
   "morning:2026-12-21",
   "morning:2026-12-22",
+  "morning:2026-12-23",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1804,8 +1811,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-23T08:02:17Z",
- "promos_checked_at": "2026-12-23T08:02:17Z",
+ "costco_checked_at": "2026-12-23T15:30:24Z",
+ "promos_checked_at": "2026-12-23T15:30:24Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 8.15,
   "delta-reign-kyogre": 5.04
@@ -1829,7 +1836,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-23T08:02:17Z",
+ "sams_checked_at": "2026-12-23T15:30:24Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1942,8 +1949,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-23T08:02:17Z",
- "upc_checked_at": "2026-12-23T08:02:17Z",
+ "costco_read_at": "2026-12-23T15:30:24Z",
+ "upc_checked_at": "2026-12-23T15:30:24Z",
  "price_seen": {
   "704144": 305.88,
   "704191": 349.51,

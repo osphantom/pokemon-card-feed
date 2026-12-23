@@ -1,6 +1,88 @@
 {
  "items": [
   {
+   "title": "Pokémon cards selling for more than double retail price ahead of Christmas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMzViUzktSjJlNWZFVUlaSlRSX2FjckJ3YVlkUXdxczZYd2RlYlRkQVJhNFpyQ0dIc1JPdFhaU19QOHpMYWxMNGxueGdDMXptdFRoRktZSjNNRlhSX3J6ZzB4LTVFazJ1VHlOTHVTX0s4LWVRdFJ3aTM1ZGV4RXVlVk85dmNVMUN1UkkyY2hVdHdkRHFzS1pNaUFrX2p4Ym9KbnBYem0ydGFpYmVyck45SmdQbEZFbTFj?oc=5",
+   "source": "Google News: market",
+   "source_id": "gn-market",
+   "publisher": "The Scotsman",
+   "published": "2026-12-23T14:38:00Z",
+   "category": "market",
+   "stores": [],
+   "hot": false,
+   "id": "2351b2ae979cec",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
+   "title": "Amazon just dropped the Magic: The Gathering Marvel Super Heroes Collector Booster Box to under $430",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPelRIcGprSkhUcmtOcjVQUVBZYm9zblJIbE9TaXZzWlZHUHdJVVd4eWgxUHM1UFBOcERIQnp2Y05zTVRtV2lnZ1FWNmw2bC1IZUVvNUxOMFFjMW1TUmFyS1VlVkpKeUJFRm9ZbVFabE1UQ2VMOWY1aGFMR01hZU5xWGo3aE9KTVdELVJraDZ5T2g1RFZrWUg2RmRBT3BPVHU5VGpfWDBELVVRVVZJZFlFYzFhdl91LXFLdklBNmctc2pwb0FtZUNlT29rWm4xazFpeVAybFA1ZHV6QkJpS18zaFI0ZlQtamduMDdlTDRmZFlpX3hzaWFQZFRoWmM0RUtWeEhlQUM2TmJWMEN2ZE93?oc=5",
+   "source": "Google News: Magic TCG",
+   "source_id": "gn-mtg",
+   "publisher": "Dailyhunt",
+   "published": "2026-12-23T14:07:25Z",
+   "category": "restocks",
+   "stores": [
+    "Amazon"
+   ],
+   "hot": true,
+   "id": "9f9064e3d20b19",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
+   "title": "Best Buy Canada Begins Selling Pokémon Cards, Starting With 30th Anniversary Drop",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkFPUW9sTEZaeEtpd0NORGx2NHhlOVpIdUtxYXBDSEFkZmViU21zc1ZhSkp6WGN4LUFGYXhVa2kzTHg2LTRpazdpWWZndnpWR29tdUxXZ2dINWI3R254UFZNeVg1LWwtWU9QcDFqejBhc3gyc0IzMmRyMU5YTm9GSThtT0Y2ODNqNHhVOGo2SWxLeGc5VHNNVw?oc=5",
+   "source": "Google News: releases",
+   "source_id": "gn-release",
+   "publisher": "iPhone in Canada",
+   "published": "2026-12-23T12:25:26Z",
+   "category": "restocks",
+   "stores": [
+    "Best Buy"
+   ],
+   "hot": false,
+   "id": "65f18980694da6",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
+   "title": "Pokemon Cards Found in Closet While Clearing Estate Fetch $112,000",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN21NVlhpcHBaM09ZLU9UaFNPOEFxOFV5SHNyV1hlZ1BBV1JFSElHV29QQk9mYUFuUUJpMUJKQk50bloya2Jjd29Kek05czIyVTlZZFh1MlM3S2JzaUl3YmQ1bHEzaXNkbkxITXQ2SkYtd18zV2dOekk4VnhDSXB5UENOV05FaklvS1RNbnZFYW8zQlUzQmY3eExjR1NFZw?oc=5",
+   "source": "Google News: market",
+   "source_id": "gn-market",
+   "publisher": "Seoul Economic Daily",
+   "published": "2026-12-23T11:11:54Z",
+   "category": "deals",
+   "stores": [],
+   "hot": false,
+   "id": "7170126c3eadb9",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
+   "title": "Collecting - Expedition booster packs",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3poMkVPTzVGSENFNG45dlJxUFU3U19zZXozMW5TWTZUYkxzMXh4RGdVWUgyYzduVVhjVWRxNjBaM3ZKNzZHcU4zeERvNXRfOG16OERKRHNnd2ozbFg2R3VVT1lxQ1Y4a3o3bXljdnRlMjY2YUVYOWt4cmhHZEdSQ2dSQWtSQQ?oc=5",
+   "source": "PokeBeach",
+   "source_id": "gn-pokebeach",
+   "publisher": "PokeBeach",
+   "published": "2026-12-23T01:09:47Z",
+   "category": "news",
+   "stores": [],
+   "hot": false,
+   "id": "d55463415cdd71",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
+   "title": "Best One Piece TCG cards and packs to rip in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01MXFkNXRIdnRQMzZuUzhfMkFqdXVYY1hpRWFBUHVJY3FoMDBIQjdrVTNhTXQxWnNFNVA5bHJCRnAxczhNWDdZdVh6QkluOHlBRk9YU05SWnk?oc=5",
+   "source": "Google News: One Piece TCG",
+   "source_id": "gn-onepiece",
+   "publisher": "OG Prediction Markets",
+   "published": "2026-12-23T00:00:00Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "00e8fc8d30c22b",
+   "first_seen": "2026-12-23T15:29:55Z"
+  },
+  {
    "title": "Honcho’s Command – Don’t Underestimate Team Rocket’s Honchkrow",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbThzZFI2UTFjWlpFWkR6emlzanJQNnFyRGNoUml0ejBEalRBbWhNV0U1c3JwdVVnNG05UmJmQVhRaHVxN2Y1M0hCc1g4MVo0eDd4eGU5OC1VUW9qaG1KRWNFNk5rZzllTGtBUk16a1A3bW1WMDZNRkF1VkZxYU84b2xUT0g2T2lmTTN0Q3FVZW5FUTg2RGc?oc=5",
    "source": "PokeBeach",
@@ -6201,181 +6283,6 @@
    "hot": false,
    "id": "a1d374509a80c3",
    "first_seen": "2026-11-23T16:45:32Z"
-  },
-  {
-   "title": "How To Get Started With SWU Using the Star Wars Unlimited Icons Starter Box",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVV1WnlRaWtvclpsUXlfRDVzeGR4eFRXeldJSmZWZ3R0UjRHdmxRUHU3WHI4VHBKcjFjcGpsRWFpQ3pkWnV4NUJlTlFPWFc2RE1PVjhsZ2RKNXJQdHZNR1NmUk1XTmVOOWNhdlNIRFZlNUNiYjJTYjF2UDdEMXVnQTZTb0d5ajIwX2IzME1oV0J2cUJFd1ZoMEktb01XZ3FZTkMwZmxfSC1UNVl6ZlFzQ3RB?oc=5",
-   "source": "Google News: Star Wars Unlimited",
-   "source_id": "gn-swu",
-   "publisher": "TechRaptor",
-   "published": "2026-11-23T15:18:41Z",
-   "category": "preorders",
-   "stores": [],
-   "hot": false,
-   "id": "02c181fa1324c8",
-   "first_seen": "2026-11-23T15:45:33Z"
-  },
-  {
-   "title": "Nike and One Piece Announce Global Air Max Plus Collaboration",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU9HTjF6aDBxTFZSSXZDTTFLcnNFdTJVMlZUdnBMNlc5VGtPanFvOU9sUHdpN0FCSEEtdTktU3ZQcm5uZkVBalZZSmZjUE5FdGw3bmVKcXl5NjRlWkI0eG1iMTJKV29PdFRZS3VYMjRjTUM1WHZia1lMUmp2bS15aFZRV3o4Z01lMkl1X1lUWFJ5d1V1N2RXX01FSU9hd1F1UlJSaERxcVdBYzJQOGx6MkYyTzlCRmhNMlE?oc=5",
-   "source": "Google News: One Piece TCG",
-   "source_id": "gn-onepiece",
-   "publisher": "The Sole Supplier",
-   "published": "2026-11-23T15:05:49Z",
-   "category": "preorders",
-   "stores": [],
-   "hot": false,
-   "id": "672dbdd0f8c94f",
-   "first_seen": "2026-11-24T17:06:51Z"
-  },
-  {
-   "title": "Pokémon TCG Confirms Three New Sets Will All Release May 2027",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BU2tBM2Q3Ql9saklUcTJ5SnplQlg4X3pZUm00S2NndnlZRUdEZ0dPSU8xSUYxc3FEMzZKUEpGNW94YW0tYVlidl9ySEhYVUxWaHJpX21LWm91QXMwTUZOb3Q0N0NPMjBHVWNydzdpUmo?oc=5",
-   "source": "Google News: preorders",
-   "source_id": "gn-preorder",
-   "publisher": "ScreenRant",
-   "published": "2026-11-23T14:15:14Z",
-   "category": "releases",
-   "stores": [],
-   "hot": false,
-   "id": "301fa79a25bedd",
-   "first_seen": "2026-11-23T14:49:23Z"
-  },
-  {
-   "title": "Pokémon TCG 30th Anniversary Ultra-Premium Collections are live for Black Friday: Shop for close to market price",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb3NFSFJzYTUwSk50a1NXTXN2WWF0a2Y2MHRtX2EtZ3dyd1BzZXlybVdaU2tSTjJqLUpVWWhVQk1iam4tNHBsOXFTZ2wxZURXQ1Z2bmpVejNpNUszYlFac0V0Y2d2T2U4RHdPNXhwRGdyUDloQUlSVDhyU1dtdmF2aDNSQU8zOUQ0aGFtQjc2STFPUW1f?oc=5",
-   "source": "Google News: raffles and invites",
-   "source_id": "gn-raffles",
-   "publisher": "Mashable",
-   "published": "2026-11-23T13:45:46Z",
-   "category": "restocks",
-   "stores": [],
-   "hot": true,
-   "id": "3270a48b8450f9",
-   "first_seen": "2026-11-23T14:49:23Z"
-  },
-  {
-   "title": "The best Black Friday Pokémon deals: Shop live deals on 30th Celebration, Delta Reign, and much more",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WHRQOGhMWjZRRXNyRTVQaUVPN1Zxcm93RE1YaFgtYU5FN1c3WHZBckJfbkVjSUtFZEtxczhmN1FoZkdvSGdVcF9Rbk96MFl4cTdZLTZpWXBZX0NSQjloNEI1N18tWFcwaHhPNVFSRGNoY2k0QlE?oc=5",
-   "source": "Google News: raffles and invites",
-   "source_id": "gn-raffles",
-   "publisher": "Mashable",
-   "published": "2026-11-23T13:25:08Z",
-   "category": "deals",
-   "stores": [],
-   "hot": false,
-   "id": "50f811c8810839",
-   "first_seen": "2026-11-24T02:45:35Z"
-  },
-  {
-   "title": "Walmart has loads of early Black Friday Pokémon TCG deals, and I've scoured through them to find the 10 worth buying",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTXlTZGdtMlBxUUMxbm9rWkJyTmcyTWtRTF9ZeGRKMEE3bnB4bF9WbzlkUDM3NC1RT2ZhYzhUNDRQY09RTjdzNjRPYWoydl9IWGZaTWNBbk4ybnp0NTlVQjJZQjZrdGFUVloxekxTbEhGVXZGOFJPVkRFd2JjTVVYcnBsSXk0dEhqUUlScTRFOWNvcVF2S21aSWtUSS1GZmJqNjFZeHhEOGk0czNGWVdHTE5scU1XeTljT0thQUhnS3BrWUp1dFhuRzNJcGxWZTA3V3VOd3N4MTZXT2g2M3VoSWhCWmJwQW9uMGRtRHhNOA?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "GamesRadar+",
-   "published": "2026-11-23T13:01:52Z",
-   "category": "deals",
-   "stores": [
-    "Walmart"
-   ],
-   "hot": false,
-   "id": "1157ff43227fea",
-   "first_seen": "2026-11-23T18:00:35Z"
-  },
-  {
-   "title": "Pokémon cards 30th Anniversary Card Illustration Figure Collection Turns Pikachu Artwork Into 3D Display Figures",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SUWZRQ1NvdmN6NHR0eFV6RnRYTFRvRVJUdXBKWDI5bmMxeXkxT0NTUXFPNG5VRjV4Rjh1bWNSYkllY3loNnlsbGZLLV9wZzVu?oc=5",
-   "source": "Google News: releases",
-   "source_id": "gn-release",
-   "publisher": "玩具人 TOY PEOPLE",
-   "published": "2026-11-23T11:53:20Z",
-   "category": "releases",
-   "stores": [],
-   "hot": false,
-   "id": "c662ffb5be2d4e",
-   "first_seen": "2026-11-24T18:45:35Z"
-  },
-  {
-   "title": "The best early Black Friday Pokémon deals: Shop live deals on 30th Celebration, Delta Reign, and more",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KZjhJVl9tMmFELWdXV2xPZ1E0a1VYLUpsTFRwMzgtS1liMHk3TjJZT1ROS280NERaZmp3WGowbFB3VEtCbmY4UzdXN2tlcUZCQ3V5TGRDUE1NRkI0Q3RBQUpKYjFfbFlEcE9fNGJ5V0ZKU1lNa08wbUhlMDNCQQ?oc=5",
-   "source": "Google News: raffles and invites",
-   "source_id": "gn-raffles",
-   "publisher": "Mashable",
-   "published": "2026-11-23T11:28:40Z",
-   "category": "deals",
-   "stores": [],
-   "hot": false,
-   "id": "202ca2c3ffff4b",
-   "first_seen": "2026-11-23T11:48:25Z"
-  },
-  {
-   "title": "The Pokémon TCG 30th Celebration Booster Bundle is back at Amazon: Buy now for close to market price",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbzNrS2tvYldtWGZkTl9QUzRtQzFpaThVa2lmOGFnT1VpU0gxZVZHZk44RDFyeFlIMDd0RVdMdVd5dGZoWnA0Ym05VDhfSUJCbmVPMk5YVjBsOFpyUElhSWc5TUVwQXQ5RE1JNDVmYUJ4bVBfZVFCTzFucnFDejdYZXZRY3J3RTNzakxTOA?oc=5",
-   "source": "Google News: raffles and invites",
-   "source_id": "gn-raffles",
-   "publisher": "Mashable",
-   "published": "2026-11-23T11:19:39Z",
-   "category": "market",
-   "stores": [
-    "Amazon"
-   ],
-   "hot": false,
-   "id": "21e709a009c7bf",
-   "first_seen": "2026-11-23T14:49:23Z"
-  },
-  {
-   "title": "‘Mega Evolution—Flowing Fists’ Adds Z Mega Evolution Pokémon To Pokémon TCG",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFlZSHVwRWJTLThRaVBfSHBNNENQMlR4d21NQXhUenVZQmZjRmV1dTViMGR2cUJzTmJnR2xKVzRzUGN1RnI3SjIxMy1PVXhIbzJoVlBtZlNveGNNYVM5bEQ2YWJ0MHBQaWFMcHU5dkRpUkFEc1cxdElhZEF6YkxUV1RxZG5xeDhiRDV6d1dMb3lQTUw0Tk1aVzV2Vzd6R1V2dEdMNEtTd1Fxb1k?oc=5",
-   "source": "Google News: releases",
-   "source_id": "gn-release",
-   "publisher": "THE MAGIC RAIN",
-   "published": "2026-11-23T10:27:07Z",
-   "category": "releases",
-   "stores": [],
-   "hot": false,
-   "id": "847823e2c13a18",
-   "first_seen": "2026-11-23T16:00:36Z"
-  },
-  {
-   "title": "Collecting - NEW CARDS FOR DRI DESTINED RIVALS GRAND MASTERSET",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejZZU2gtQzE5bndZVVNQTFQ5YWZ0TWhUU2xYM29EQUYyemNSYS1ITWRNb3dpX29DVTg3UGVHQ0hOQTFKQTdmbUlZM0NMRkZIdm9RZUZuMVZUTzdPbUZsUWtGTkdKczBBYkozY01laWdWcWNlLWpaUUV3S1poNGpjR0c0eVN4cXppOTljaTFJQWl0dFFLSV9YLVR0SnRrYkNfeXd3Q3RCYw?oc=5",
-   "source": "PokeBeach",
-   "source_id": "gn-pokebeach",
-   "publisher": "PokeBeach",
-   "published": "2026-11-23T09:59:21Z",
-   "category": "news",
-   "stores": [],
-   "hot": false,
-   "id": "3cf03853cca86b",
-   "first_seen": "2026-11-23T15:00:36Z"
-  },
-  {
-   "title": "$1.6M+ for 2 Pokemon Cards: Blastoise, Charizard Set Records",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUloajFqTGNWblIwdjZ4MjF4SXNNY3lLb0Y0eGZsZWxNLWdla1gtTXRmbFBmVTJiQ1dLUURVakJRMnh4Z2lodTFYVF9JdDc1SnFzVk9wdHBlQkFQYXNBcVdLUXVqUnp6UEl0WW0yOUh0QmZ6RkZEeC1yTHpQSlFVLXlRbEJLV1Rhb3lYVjJibmNYRV9qNkM3cmprWk85RUNKZ1lYX25ETVNMSTFzcllLN0V3?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "TheLines.com",
-   "published": "2026-11-23T08:00:00Z",
-   "category": "deals",
-   "stores": [],
-   "hot": false,
-   "id": "95b7470c21cba6",
-   "first_seen": "2026-11-25T01:30:36Z"
-  },
-  {
-   "title": "Costco Pokémon Ascended Heroes Mini Tins",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5XTUc3enRURGtWWmVKNDdqSEFKNDItOTBZWlBPM2NSZVRKTlVxUFZWUDlaR3VfSS1zR3RZUTN5T3Y5ampQS1JFbVNvWWxOWEhvLUEwUm9reGJfc1cyWXA4eTF1UEs3VUNwZTJiVGl6dkZmY005QU45a2NjTkVqWmFjT0hfNDF4?oc=5",
-   "source": "Restockd",
-   "source_id": "gn-restockd",
-   "publisher": "Restockd",
-   "published": "2026-11-23T08:00:00Z",
-   "category": "restocks",
-   "stores": [
-    "Costco"
-   ],
-   "hot": false,
-   "id": "6f2b5cc48ecedf",
-   "first_seen": "2026-11-25T19:45:34Z"
   }
  ]
 }
