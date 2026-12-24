@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "f01a0aea59bf"
+   "hash": "d85896a30fa0"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -105,6 +105,7 @@
   "0ef6e140a3c63a",
   "0f359f632a96c3",
   "0f6ec839cd7618",
+  "0fa4c3cd344029",
   "0fbac2c0f65f04",
   "0fcd3763859e04",
   "100e5c711e2459",
@@ -331,6 +332,7 @@
   "512155a8fc7f42",
   "52020f9fe5132e",
   "52373c82bc3dcd",
+  "5293dd53289120",
   "530f4fd4cd9f94",
   "533004a201ad83",
   "535dfcdd48af59",
@@ -343,6 +345,7 @@
   "5665cb38260514",
   "5671fbf08b2a94",
   "56861aeb43d085",
+  "56b64162d35772",
   "56cc846ba5abe5",
   "571eaa7c756653",
   "578ffb6272bda3",
@@ -581,6 +584,7 @@
   "9dc97dcc8b4411",
   "9dfd8e2446d1d3",
   "9dff9df7822d1c",
+  "9e205f4a62a553",
   "9e923fff02b70d",
   "9eba104759defc",
   "9f1a2913d04303",
@@ -1815,8 +1819,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-24T01:10:33Z",
- "promos_checked_at": "2026-12-24T01:10:33Z",
+ "costco_checked_at": "2026-12-24T07:26:36Z",
+ "promos_checked_at": "2026-12-24T07:26:36Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 8.02,
   "delta-reign-kyogre": 4.59
@@ -1840,7 +1844,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-24T01:10:33Z",
+ "sams_checked_at": "2026-12-24T07:26:36Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1953,8 +1957,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-24T01:10:33Z",
- "upc_checked_at": "2026-12-24T01:10:33Z",
+ "costco_read_at": "2026-12-24T07:26:36Z",
+ "upc_checked_at": "2026-12-24T07:26:36Z",
  "price_seen": {
   "704144": 296.99,
   "704191": 346.58,
