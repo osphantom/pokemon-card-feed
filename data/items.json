@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "title": "Pokémon TCG Flowing Fists Elite Trainer Box Opens Prerelease Season in January",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZUhDWlE1TGFFbE41bXRWbGsxSDJ0ZkpOcmRVUXlXYjRDMHYtTDhRS3I4S0RXSDRGeWNLajJfUnQ0TVRGY2x5NmhGLWtjc1JPS210eUtlZFlvUkhQaVJFWDZueDQxcTRKR3ZtWGhhSF9uZUZadmFRUi01bVRVRmdfSA?oc=5",
+   "source": "Google News: preorders",
+   "source_id": "gn-preorder",
+   "publisher": "stupidDOPE",
+   "published": "2026-12-26T18:15:35Z",
+   "category": "releases",
+   "stores": [],
+   "hot": false,
+   "id": "41971e33ebb6ff",
+   "first_seen": "2026-12-26T20:19:03Z"
+  },
+  {
    "title": "Where to Buy Pokémon Cards in Tokyo (2026 Guide)",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwNHlQTllqY3hIYkxWeVZDcTFldU10TnF6VVRvM2lNYWxaX3ZjZV8wZXRLRzhXVVNzNGlKb1hyTGtRdERHbXU2RXNEMjI1X2p0SUMwQVVYTmptVE5tYWI1Q2tmVVd3ZXJhQnlULUROZG5OZw?oc=5",
    "source": "Google News: market",
@@ -120,6 +133,19 @@
    "hot": false,
    "id": "678b67db1b3789",
    "first_seen": "2026-12-24T20:28:19Z"
+  },
+  {
+   "title": "Nike and One Piece Announce Global Air Max Plus Collaboration",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUU9HTjF6aDBxTFZSSXZDTTFLcnNFdTJVMlZUdnBMNlc5VGtPanFvOU9sUHdpN0FCSEEtdTktU3ZQcm5uZkVBalZZSmZjUE5FdGw3bmVKcXl5NjRlWkI0eG1iMTJKV29PdFRZS3VYMjRjTUM1WHZia1lMUmp2bS15aFZRV3o4Z01lMkl1X1lUWFJ5d1V1N2RXX01FSU9hd1F1UlJSaERxcVdBYzJQOGx6MkYyTzlCRmhNMlE?oc=5",
+   "source": "Google News: One Piece TCG",
+   "source_id": "gn-onepiece",
+   "publisher": "The Sole Supplier",
+   "published": "2026-12-24T12:03:29Z",
+   "category": "preorders",
+   "stores": [],
+   "hot": false,
+   "id": "e7f39e092370ba",
+   "first_seen": "2026-12-26T20:19:03Z"
   },
   {
    "title": "Mega Lucario Z Returns For New Pokémon TCG Collection In March 2027",
@@ -5889,32 +5915,6 @@
    "hot": false,
    "id": "bccec04abe0f15",
    "first_seen": "2026-11-27T05:45:33Z"
-  },
-  {
-   "title": "Pokémon Delta Reign Booster Box vs. ETB vs. Booster Bundle: Which Should You Buy?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEpzYjZNM0dBbnFSeHRrQWFMbG5XMHRqaWtMbU5fTTZfSUEtT0Y0X25weU5QOE1vNTRfX1N2RjVST2lycUl5b2oyX3ZpSWU1YnhYa2tKeUtkZi1QaXQxclgzRWJYaGc2QnJvSDVHZl9EVHM0RWZOWVFoVVM2YW1XdnlpeGR2WWl1VEFmMnRoaE1vdUhkU0V6QnBFeWhhbm8?oc=5",
-   "source": "Google News: market",
-   "source_id": "gn-market",
-   "publisher": "The Game Haus",
-   "published": "2026-11-26T20:00:21Z",
-   "category": "market",
-   "stores": [],
-   "hot": false,
-   "id": "923edf97e5dd4e",
-   "first_seen": "2026-11-26T21:50:25Z"
-  },
-  {
-   "title": "Quad Thorns is Back — Can Iron Thorns ex Beat the Meta?",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbENsVDNjWklGQ0JWM3FBdVVRMlpleExrMktETW1WdnE4MElwZFZ4NmNCRnMtQzJFVEJEU0hseGhOQU0tZGk5S1JCWXVtdFBabF9pNndWdzVjSkFjN29PYWdTUUF1OG96cEstSVJzcnNuVnlmMkJxZDQzcjRaT3Q1dUdTQU9GeERtcElkeUxNQQ?oc=5",
-   "source": "PokeBeach",
-   "source_id": "gn-pokebeach",
-   "publisher": "PokeBeach",
-   "published": "2026-11-26T17:04:13Z",
-   "category": "news",
-   "stores": [],
-   "hot": false,
-   "id": "05953ad713931a",
-   "first_seen": "2026-11-26T21:50:25Z"
   }
  ]
 }
