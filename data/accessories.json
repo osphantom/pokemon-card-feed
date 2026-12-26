@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:28:44Z",
+ "generated_at": "2026-12-26T23:44:36Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -238,12 +238,80 @@
     },
     {
      "date": "2026-12-26",
-     "price": 519.98,
-     "count": 3
+     "price": 525.0,
+     "count": 4
     }
    ],
    "market": 519.98,
-   "count": 3,
+   "count": 4,
+   "last_seen": "2026-12-26"
+  },
+  {
+   "key": "ball|iconic|lego|moments|poke|trainer",
+   "tokens": [
+    "lego",
+    "iconic",
+    "trainer",
+    "moments",
+    "poke",
+    "ball"
+   ],
+   "title": "Lego Pokemon Iconic Trainer Moments Poke Ball",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "price": 222.5,
+     "count": 4
+    },
+    {
+     "date": "2026-12-10",
+     "price": 227.47,
+     "count": 4
+    },
+    {
+     "date": "2026-12-18",
+     "price": 204.5,
+     "count": 4
+    },
+    {
+     "date": "2026-12-19",
+     "price": 200.0,
+     "count": 6
+    },
+    {
+     "date": "2026-12-20",
+     "price": 199.99,
+     "count": 7
+    },
+    {
+     "date": "2026-12-21",
+     "price": 203.99,
+     "count": 6
+    },
+    {
+     "date": "2026-12-22",
+     "price": 199.99,
+     "count": 5
+    },
+    {
+     "date": "2026-12-23",
+     "price": 192.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-24",
+     "price": 195.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-26",
+     "price": 199.99,
+     "count": 4
+    }
+   ],
+   "market": 200.0,
+   "count": 4,
    "last_seen": "2026-12-26"
   },
   {
@@ -971,12 +1039,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 74.97,
-     "count": 4
+     "price": 79.94,
+     "count": 6
     }
    ],
    "market": 84.99,
-   "count": 4,
+   "count": 6,
    "last_seen": "2026-12-26"
   },
   {
@@ -990,7 +1058,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 8 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 9 (2023) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -1472,12 +1540,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 75.0,
-     "count": 3
+     "price": 65.12,
+     "count": 4
     }
    ],
    "market": 75.0,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-26"
   },
   {
@@ -1692,6 +1760,126 @@
    "last_seen": "2026-12-26"
   },
   {
+   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
+   "tokens": [
+    "opening",
+    "scene",
+    "mug",
+    "oz",
+    "gengar",
+    "nidorino",
+    "retro",
+    "center"
+   ],
+   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-01",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-02",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-03",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-06",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-07",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-11",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-12",
+     "price": 50.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-16",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-17",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-18",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-19",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-20",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-22",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-23",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-24",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-25",
+     "price": 49.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-26",
+     "price": 49.99,
+     "count": 3
+    }
+   ],
+   "market": 49.99,
+   "count": 3,
+   "last_seen": "2026-12-26"
+  },
+  {
    "key": "be|mart|meant|molly|pendant|plush|pop|seller|series|vinyl",
    "tokens": [
     "pop",
@@ -1740,7 +1928,7 @@
     },
     {
      "date": "2026-12-26",
-     "price": 38.99,
+     "price": 32.99,
      "count": 3
     }
    ],
@@ -1880,12 +2068,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 46.99,
-     "count": 1
+     "price": 29.99,
+     "count": 2
     }
    ],
-   "market": 38.97,
-   "count": 1,
+   "market": 37.88,
+   "count": 2,
    "last_seen": "2026-12-26"
   },
   {
@@ -1944,6 +2132,57 @@
    ],
    "market": 34.99,
    "count": 4,
+   "last_seen": "2026-12-26"
+  },
+  {
+   "key": "angel|blind|box|condition|contents|nyc|series|sonny|york",
+   "tokens": [
+    "sonny",
+    "angel",
+    "york",
+    "series",
+    "blind",
+    "box",
+    "contents",
+    "condition",
+    "nyc"
+   ],
+   "title": "Sonny Angel New York Series Blind Box Sealed Contents Mint Condition NYC",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "price": 14.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-22",
+     "price": 14.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-23",
+     "price": 33.99,
+     "count": 2
+    },
+    {
+     "date": "2026-12-24",
+     "price": 33.99,
+     "count": 2
+    },
+    {
+     "date": "2026-12-25",
+     "price": 33.99,
+     "count": 2
+    },
+    {
+     "date": "2026-12-26",
+     "price": 33.99,
+     "count": 2
+    }
+   ],
+   "market": 33.99,
+   "count": 2,
    "last_seen": "2026-12-26"
   },
   {
@@ -2108,12 +2347,159 @@
     },
     {
      "date": "2026-12-26",
-     "price": 32.74,
-     "count": 8
+     "price": 44.99,
+     "count": 7
     }
    ],
    "market": 32.74,
-   "count": 8,
+   "count": 7,
+   "last_seen": "2026-12-26"
+  },
+  {
+   "key": "angel|blind|box|day|love|mini|rainy|series|sonny|toys",
+   "tokens": [
+    "sonny",
+    "angel",
+    "love",
+    "rainy",
+    "day",
+    "series",
+    "blind",
+    "box",
+    "mini",
+    "toys"
+   ],
+   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA**",
+   "ship": "small",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "price": 27.49,
+     "count": 2
+    },
+    {
+     "date": "2026-11-27",
+     "price": 31.99,
+     "count": 1
+    },
+    {
+     "date": "2026-11-28",
+     "price": 31.99,
+     "count": 2
+    },
+    {
+     "date": "2026-11-29",
+     "price": 29.98,
+     "count": 2
+    },
+    {
+     "date": "2026-11-30",
+     "price": 34.48,
+     "count": 2
+    },
+    {
+     "date": "2026-12-01",
+     "price": 36.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-02",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-03",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-04",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-05",
+     "price": 16.99,
+     "count": 2
+    },
+    {
+     "date": "2026-12-06",
+     "price": 28.49,
+     "count": 2
+    },
+    {
+     "date": "2026-12-07",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-08",
+     "price": 38.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-09",
+     "price": 29.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 45.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-11",
+     "price": 43.44,
+     "count": 2
+    },
+    {
+     "date": "2026-12-12",
+     "price": 45.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-13",
+     "price": 20.55,
+     "count": 1
+    },
+    {
+     "date": "2026-12-14",
+     "price": 31.87,
+     "count": 2
+    },
+    {
+     "date": "2026-12-15",
+     "price": 45.99,
+     "count": 1
+    },
+    {
+     "date": "2026-12-17",
+     "price": 30.53,
+     "count": 2
+    },
+    {
+     "date": "2026-12-20",
+     "price": 18.98,
+     "count": 1
+    },
+    {
+     "date": "2026-12-21",
+     "price": 18.98,
+     "count": 1
+    },
+    {
+     "date": "2026-12-22",
+     "price": 22.98,
+     "count": 1
+    },
+    {
+     "date": "2026-12-26",
+     "price": 12.98,
+     "count": 2
+    }
+   ],
+   "market": 31.99,
+   "count": 2,
    "last_seen": "2026-12-26"
   },
   {
@@ -2187,12 +2573,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 27.4,
-     "count": 3
+     "price": 29.7,
+     "count": 4
     }
    ],
    "market": 27.4,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-26"
   },
   {
@@ -2327,12 +2713,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 28.99,
-     "count": 4
+     "price": 27.27,
+     "count": 5
     }
    ],
    "market": 27.0,
-   "count": 4,
+   "count": 5,
    "last_seen": "2026-12-26"
   },
   {
@@ -2407,6 +2793,25 @@
    "last_seen": "2026-12-26"
   },
   {
+   "key": "game|monopoly",
+   "tokens": [
+    "monopoly",
+    "game"
+   ],
+   "title": "Monopoly Pokemon Game New",
+   "ship": "box",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "price": 24.99,
+     "count": 2
+    }
+   ],
+   "market": 24.99,
+   "count": 2,
+   "last_seen": "2026-12-26"
+  },
+  {
    "key": "blind|box|confirmed|doll|mart|mega|molly|pop|series|space",
    "tokens": [
     "pop",
@@ -2420,7 +2825,7 @@
     "confirmed",
     "doll"
    ],
-   "title": "POP MART 100% Mega Space Molly Series 2 Blind Box Confirmed Figure Toy Doll",
+   "title": "POP MART 100% Mega Space Molly Series 4 Blind Box Confirmed Figure Toy Doll",
    "ship": "bundle",
    "history": [
     {
@@ -2570,7 +2975,7 @@
     },
     {
      "date": "2026-12-26",
-     "price": 14.98,
+     "price": 24.98,
      "count": 3
     }
    ],
@@ -2982,7 +3387,7 @@
     "doll",
     "pendant"
    ],
-   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant !",
+   "title": "POP MART Labubu The Monsters Pin For Love Series Mini Vinyl Plush Doll Pendant R",
    "ship": "small",
    "history": [
     {
@@ -3371,11 +3776,11 @@
     {
      "date": "2026-12-26",
      "price": 18.0,
-     "count": 6
+     "count": 7
     }
    ],
    "market": 18.0,
-   "count": 6,
+   "count": 7,
    "last_seen": "2026-12-26"
   },
   {
@@ -3529,7 +3934,7 @@
     },
     {
      "date": "2026-12-26",
-     "price": 15.99,
+     "price": 17.99,
      "count": 1
     }
    ],
@@ -3610,12 +4015,12 @@
     },
     {
      "date": "2026-12-26",
-     "price": 14.1,
-     "count": 2
+     "price": 13.2,
+     "count": 1
     }
    ],
-   "market": 13.59,
-   "count": 2,
+   "market": 13.14,
+   "count": 1,
    "last_seen": "2026-12-26"
   },
   {
@@ -3832,121 +4237,6 @@
    "last_seen": "2026-12-25"
   },
   {
-   "key": "center|gengar|mug|nidorino|opening|oz|retro|scene",
-   "tokens": [
-    "opening",
-    "scene",
-    "mug",
-    "oz",
-    "gengar",
-    "nidorino",
-    "retro",
-    "center"
-   ],
-   "title": "Pokemon Opening Scene Mug 15 oz Gengar Nidorino Retro Pokemon Center Brand New",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-11-26",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-01",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-02",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-03",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-06",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-07",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-11",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-12",
-     "price": 50.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-16",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-17",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-18",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-19",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-20",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-22",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-23",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-24",
-     "price": 49.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-25",
-     "price": 49.99,
-     "count": 3
-    }
-   ],
-   "market": 49.99,
-   "count": 3,
-   "last_seen": "2026-12-25"
-  },
-  {
    "key": "jellycat|limited|mitzi|plush|reindeer|retired",
    "tokens": [
     "jellycat",
@@ -4030,52 +4320,6 @@
    ],
    "market": 34.99,
    "count": 3,
-   "last_seen": "2026-12-25"
-  },
-  {
-   "key": "angel|blind|box|condition|contents|nyc|series|sonny|york",
-   "tokens": [
-    "sonny",
-    "angel",
-    "york",
-    "series",
-    "blind",
-    "box",
-    "contents",
-    "condition",
-    "nyc"
-   ],
-   "title": "Sonny Angel New York Series Blind Box Sealed Contents Mint Condition NYC",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-12-21",
-     "price": 14.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-22",
-     "price": 14.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-23",
-     "price": 33.99,
-     "count": 2
-    },
-    {
-     "date": "2026-12-24",
-     "price": 33.99,
-     "count": 2
-    },
-    {
-     "date": "2026-12-25",
-     "price": 33.99,
-     "count": 2
-    }
-   ],
-   "market": 33.99,
-   "count": 2,
    "last_seen": "2026-12-25"
   },
   {
@@ -4218,69 +4462,6 @@
    "market": 18.99,
    "count": 3,
    "last_seen": "2026-12-25"
-  },
-  {
-   "key": "ball|iconic|lego|moments|poke|trainer",
-   "tokens": [
-    "lego",
-    "iconic",
-    "trainer",
-    "moments",
-    "poke",
-    "ball"
-   ],
-   "title": "Lego Pokemon Iconic Trainer Moments Poke Ball",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-12-09",
-     "price": 222.5,
-     "count": 4
-    },
-    {
-     "date": "2026-12-10",
-     "price": 227.47,
-     "count": 4
-    },
-    {
-     "date": "2026-12-18",
-     "price": 204.5,
-     "count": 4
-    },
-    {
-     "date": "2026-12-19",
-     "price": 200.0,
-     "count": 6
-    },
-    {
-     "date": "2026-12-20",
-     "price": 199.99,
-     "count": 7
-    },
-    {
-     "date": "2026-12-21",
-     "price": 203.99,
-     "count": 6
-    },
-    {
-     "date": "2026-12-22",
-     "price": 199.99,
-     "count": 5
-    },
-    {
-     "date": "2026-12-23",
-     "price": 192.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-24",
-     "price": 195.0,
-     "count": 4
-    }
-   ],
-   "market": 200.0,
-   "count": 4,
-   "last_seen": "2026-12-24"
   },
   {
    "key": "animal|plush|squishmallows|torchic",
@@ -4528,148 +4709,6 @@
    ],
    "market": 84.95,
    "count": 3,
-   "last_seen": "2026-12-22"
-  },
-  {
-   "key": "angel|blind|box|day|love|mini|rainy|series|sonny|toys",
-   "tokens": [
-    "sonny",
-    "angel",
-    "love",
-    "rainy",
-    "day",
-    "series",
-    "blind",
-    "box",
-    "mini",
-    "toys"
-   ],
-   "title": "Sonny Angel I Love Rainy Day Series Blind Box Mini Figure Toys USA**",
-   "ship": "small",
-   "history": [
-    {
-     "date": "2026-11-26",
-     "price": 27.49,
-     "count": 2
-    },
-    {
-     "date": "2026-11-27",
-     "price": 31.99,
-     "count": 1
-    },
-    {
-     "date": "2026-11-28",
-     "price": 31.99,
-     "count": 2
-    },
-    {
-     "date": "2026-11-29",
-     "price": 29.98,
-     "count": 2
-    },
-    {
-     "date": "2026-11-30",
-     "price": 34.48,
-     "count": 2
-    },
-    {
-     "date": "2026-12-01",
-     "price": 36.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-02",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-03",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-04",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-05",
-     "price": 16.99,
-     "count": 2
-    },
-    {
-     "date": "2026-12-06",
-     "price": 28.49,
-     "count": 2
-    },
-    {
-     "date": "2026-12-07",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-08",
-     "price": 38.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-09",
-     "price": 29.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 45.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-11",
-     "price": 43.44,
-     "count": 2
-    },
-    {
-     "date": "2026-12-12",
-     "price": 45.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-13",
-     "price": 20.55,
-     "count": 1
-    },
-    {
-     "date": "2026-12-14",
-     "price": 31.87,
-     "count": 2
-    },
-    {
-     "date": "2026-12-15",
-     "price": 45.99,
-     "count": 1
-    },
-    {
-     "date": "2026-12-17",
-     "price": 30.53,
-     "count": 2
-    },
-    {
-     "date": "2026-12-20",
-     "price": 18.98,
-     "count": 1
-    },
-    {
-     "date": "2026-12-21",
-     "price": 18.98,
-     "count": 1
-    },
-    {
-     "date": "2026-12-22",
-     "price": 22.98,
-     "count": 1
-    }
-   ],
-   "market": 31.99,
-   "count": 1,
    "last_seen": "2026-12-22"
   },
   {
