@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:44:36Z",
+ "generated_at": "2026-12-27T16:40:18Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -28,14 +28,14 @@
    "game": "Magic",
    "name": "Mystery Booster Commander Edition - Booster Display",
    "set": "Mystery Booster Commander Edition",
-   "market": 693.5,
+   "market": 692.88,
    "release": "2026-10-24",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/709724/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-display",
    "catalog": 692.88,
-   "verified": true,
-   "count": 4
+   "verified": false,
+   "count": 1
   },
   {
    "game": "Magic",
@@ -74,7 +74,7 @@
    "url": "https://www.tcgplayer.com/product/694826/yugioh-magnificent-monsters-magnificent-monsters-display",
    "catalog": 242.35,
    "verified": true,
-   "count": 33
+   "count": 34
   },
   {
    "game": "One Piece",
@@ -171,14 +171,14 @@
    "game": "One Piece",
    "name": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
    "set": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
-   "market": 215.0,
+   "market": 183.72,
    "release": "2026-10-30",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/711385/one-piece-card-game-eb05-extra-booster-one-piece-heroines-edition-vol-2-extra-booster-one-piece-heroines-edition-vol2-booster-box",
    "catalog": 183.72,
-   "verified": true,
-   "count": 3
+   "verified": false,
+   "count": 2
   },
   {
    "game": "Lorcana",
@@ -204,7 +204,7 @@
    "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
    "catalog": 180.03,
    "verified": true,
-   "count": 21
+   "count": 22
   },
   {
    "game": "Magic",
@@ -340,7 +340,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Hyperia City Booster Box",
    "set": "Hyperia City",
-   "market": 64.99,
+   "market": 64.67,
    "release": "2026-10-23",
    "presale": false,
    "current": true,
@@ -639,14 +639,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - We Are the Borg",
    "set": "Commander: Star Trek",
-   "market": 86.95,
+   "market": 81.43,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706171/magic-commander-star-trek-star-trek-commander-deck-we-are-the-borg",
    "catalog": 71.04,
    "verified": true,
-   "count": 11
+   "count": 13
   },
   {
    "game": "Magic",
@@ -717,7 +717,7 @@
    "game": "Star Wars Unlimited",
    "name": "Homeworlds - Booster Display",
    "set": "Homeworlds",
-   "market": 68.98,
+   "market": 59.99,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
@@ -769,7 +769,7 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 59.18,
+   "market": 58.43,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
@@ -867,7 +867,7 @@
    "url": "https://www.tcgplayer.com/product/709720/magic-mystery-booster-commander-edition-mystery-booster-commander-edition-booster-pack",
    "catalog": 38.14,
    "verified": true,
-   "count": 10
+   "count": 8
   },
   {
    "game": "Riftbound",
@@ -899,14 +899,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Klingon Fury",
    "set": "Commander: Star Trek",
-   "market": 37.99,
+   "market": 40.0,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706169/magic-commander-star-trek-star-trek-commander-deck-klingon-fury",
    "catalog": 29.5,
    "verified": true,
-   "count": 22
+   "count": 21
   },
   {
    "game": "Lorcana",
@@ -925,7 +925,7 @@
    "game": "One Piece",
    "name": "Double Pack Set Vol. 13",
    "set": "OP18: The Dominance of God",
-   "market": 33.0,
+   "market": 34.5,
    "release": "2026-11-20",
    "presale": false,
    "current": true,
@@ -1133,7 +1133,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Fabled Booster Box",
    "set": "Fabled",
-   "market": 289.99,
+   "market": 789.99,
    "release": "2025-09-05",
    "presale": false,
    "current": false,
@@ -1185,14 +1185,14 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Whispers in the Well Booster Box",
    "set": "Whispers in the Well",
-   "market": 249.99,
+   "market": 250.0,
    "release": "2025-11-14",
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/652703/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-box",
    "catalog": 220.1,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -1348,7 +1348,7 @@
    "url": "https://www.tcgplayer.com/product/635368/riftbound-league-of-legends-trading-card-game-origins-origins-booster-display",
    "catalog": 149.04,
    "verified": true,
-   "count": 11
+   "count": 13
   },
   {
    "game": "Gundam",
@@ -1517,7 +1517,7 @@
    "url": "https://www.tcgplayer.com/product/693103/gundam-card-game-eternal-nexus-eternal-nexus-booster-box",
    "catalog": 83.97,
    "verified": true,
-   "count": 17
+   "count": 16
   },
   {
    "game": "Star Wars Unlimited",
@@ -1887,7 +1887,7 @@
    "game": "Lorcana",
    "name": "Disney Lorcana: Stitch Collector's Gift Set",
    "set": "Azurite Sea",
-   "market": 37.99,
+   "market": 28.99,
    "release": "2024-11-25",
    "presale": false,
    "current": false,
@@ -2024,7 +2024,7 @@
    "url": "https://www.tcgplayer.com/product/652701/lorcana-tcg-whispers-in-the-well-disney-lorcana-whispers-in-the-well-booster-pack",
    "catalog": 11.46,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "One Piece",
@@ -2128,7 +2128,7 @@
    "url": "https://www.tcgplayer.com/product/678149/riftbound-league-of-legends-trading-card-game-unleashed-unleashed-booster-pack",
    "catalog": 9.73,
    "verified": true,
-   "count": 37
+   "count": 36
   },
   {
    "game": "Gundam",
@@ -2180,7 +2180,7 @@
    "url": "https://www.tcgplayer.com/product/715292/yugioh-magnificent-monsters-magnificent-monsters-booster-pack",
    "catalog": 8.87,
    "verified": true,
-   "count": 6
+   "count": 7
   },
   {
    "game": "Lorcana",
