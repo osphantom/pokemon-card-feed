@@ -209,6 +209,7 @@
   "263a81f8ed79f9",
   "264bb8c46c821e",
   "266ec1f7d9c36e",
+  "270d5030217a43",
   "2727d8d3a3eb2d",
   "272f3165398020",
   "2761e92d834f98",
@@ -235,6 +236,7 @@
   "2c96985f8d8784",
   "2d780c0c68ae05",
   "2dab739aee69af",
+  "2e71a52a58d8a3",
   "2ec2100a4394df",
   "2ec6c00f554a94",
   "2f234ea43805ce",
@@ -590,6 +592,7 @@
   "9b4360461cceb2",
   "9bdc954dd605b0",
   "9beb020c34b2d0",
+  "9bf37dfb337b5f",
   "9c0b9469f7eb66",
   "9c595192d9f401",
   "9c839b2bf7c0ad",
@@ -1017,6 +1020,7 @@
   "morning:2026-12-25",
   "morning:2026-12-26",
   "morning:2026-12-27",
+  "morning:2026-12-28",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1855,8 +1859,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-28T07:38:03Z",
- "promos_checked_at": "2026-12-28T07:38:03Z",
+ "costco_checked_at": "2026-12-28T18:02:14Z",
+ "promos_checked_at": "2026-12-28T18:02:14Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 6.43,
   "delta-reign-kyogre": 4.36
@@ -1880,7 +1884,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-28T07:38:03Z",
+ "sams_checked_at": "2026-12-28T18:02:14Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1993,8 +1997,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-28T07:38:03Z",
- "upc_checked_at": "2026-12-28T07:38:03Z",
+ "costco_read_at": "2026-12-28T18:02:14Z",
+ "upc_checked_at": "2026-12-28T18:02:14Z",
  "price_seen": {
   "704144": 297.96,
   "704191": 352.27,
