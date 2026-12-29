@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "0c6ffeaae675"
+   "hash": "0c213db19c6a"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -227,6 +227,7 @@
   "29b5bd2de056ce",
   "29ef0bcba8b98d",
   "2a1643fba0d004",
+  "2a66b2af4796fb",
   "2a94fe43719a96",
   "2ae03dff2931f6",
   "2b1a9983eb02ac",
@@ -306,6 +307,7 @@
   "4147bd9c80c5ef",
   "418dcd3ad76c46",
   "41971e33ebb6ff",
+  "421d5b83a89316",
   "42582b597d1734",
   "42d1a6b1184e2b",
   "42eff294f8a5de",
@@ -367,6 +369,7 @@
   "571eaa7c756653",
   "578ffb6272bda3",
   "57af5b1b5390b8",
+  "58327342d26cbc",
   "58da2f8e68ca94",
   "59035d0aad74bd",
   "5918e693d97dda",
@@ -911,6 +914,7 @@
   "ecd5e335375783",
   "ed7ad8974c3a4f",
   "ed83541773e062",
+  "ed85e562923600",
   "edbf8ad390a946",
   "ee0bd356b83923",
   "ee1ac9b7abd097",
@@ -939,6 +943,7 @@
   "f5e72fda75b81c",
   "f621534737c732",
   "f638270366a040",
+  "f64d3c7ee180fa",
   "f66ab1bd50254d",
   "f73940f8ffdd5c",
   "f74eee5d0fd2ad",
@@ -1043,6 +1048,7 @@
   "raffle-ping:Walmart:2026-11-17",
   "raffle-ping:Walmart:2026-11-24",
   "raffle-ping:Walmart:2026-12-19",
+  "raffle-ping:Walmart:2026-12-29",
   "raffle-ping:any:2026-11-10",
   "raffle-ping:any:2026-11-13",
   "raffle-ping:any:2026-11-17",
@@ -1873,7 +1879,7 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-29T17:06:45Z",
+ "costco_checked_at": "2026-12-29T22:34:53Z",
  "promos_checked_at": "2026-12-29T17:06:45Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 7.01,
@@ -1898,7 +1904,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-29T17:06:45Z",
+ "sams_checked_at": "2026-12-29T22:34:53Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2012,7 +2018,7 @@
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
  "costco_read_at": "2026-12-29T17:06:45Z",
- "upc_checked_at": "2026-12-29T17:06:45Z",
+ "upc_checked_at": "2026-12-29T22:34:53Z",
  "price_seen": {
   "704144": 314.19,
   "704191": 362.82,
