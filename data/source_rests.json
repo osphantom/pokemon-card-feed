@@ -1,10 +1,10 @@
 {
  "reddit-deals": {
-  "failures": 135,
-  "until": "2026-12-29T00:01:45Z"
+  "failures": 136,
+  "until": "2026-12-29T07:37:49Z"
  },
- "gn-promos": {
+ "gn-mtg": {
   "failures": 1,
-  "until": "2026-12-28T18:01:45Z"
+  "until": "2026-12-29T01:37:49Z"
  }
 }
