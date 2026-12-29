@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T01:37:49Z",
+ "generated_at": "2026-12-29T16:56:51Z",
  "ebay_used": true,
  "products": [
   {
@@ -16,7 +16,7 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704144/pokemon-me-30th-celebration-30th-celebration-pokemon-center-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Pokemon+Center+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 269.99,
+   "ebay_ask": 269.0,
    "ebay_count": 27,
    "profit": 194.56,
    "roi": 3.031
@@ -35,29 +35,10 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704191/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-night",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Ultra-Premium+Collection++Night++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 339.99,
+   "ebay_ask": 344.95,
    "ebay_count": 42,
    "profit": 99.39,
    "roi": 0.5161
-  },
-  {
-   "id": 735049,
-   "name": "Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
-   "set": "Flowing Fists",
-   "type": "Pokémon Center ETB",
-   "group": "PC exclusive",
-   "msrp": 59.99,
-   "market": 195.0,
-   "ship": "etb",
-   "release": "2027-02-06",
-   "presale": true,
-   "current": true,
-   "url": "https://www.tcgplayer.com/product/735049/pokemon-me07-flowing-fists-flowing-fists-pokemon-center-elite-trainer-box-exclusive",
-   "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Flowing+Fists+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 131.98,
-   "ebay_count": 7,
-   "profit": 92.26,
-   "roi": 1.4374
   },
   {
    "id": 704190,
@@ -73,8 +54,8 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704190/pokemon-me-30th-celebration-30th-celebration-ultra-premium-collection-day",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Ultra-Premium+Collection++Day++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 305.98,
-   "ebay_count": 39,
+   "ebay_ask": 305.0,
+   "ebay_count": 40,
    "profit": 68.49,
    "roi": 0.3556
   },
@@ -93,7 +74,7 @@
    "url": "https://www.tcgplayer.com/product/712104/pokemon-me06-delta-reign-delta-reign-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Delta+Reign+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 145.0,
-   "ebay_count": 38,
+   "ebay_count": 39,
    "profit": 57.13,
    "roi": 0.89
   },
@@ -117,6 +98,25 @@
    "roi": 0.7875
   },
   {
+   "id": 735049,
+   "name": "Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
+   "set": "Flowing Fists",
+   "type": "Pokémon Center ETB",
+   "group": "PC exclusive",
+   "msrp": 59.99,
+   "market": 129.99,
+   "ship": "etb",
+   "release": "2027-02-06",
+   "presale": true,
+   "current": true,
+   "url": "https://www.tcgplayer.com/product/735049/pokemon-me07-flowing-fists-flowing-fists-pokemon-center-elite-trainer-box-exclusive",
+   "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Flowing+Fists+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
+   "ebay_ask": 129.99,
+   "ebay_count": 9,
+   "profit": 36.47,
+   "roi": 0.5682
+  },
+  {
    "id": 704171,
    "name": "30th Celebration Booster Bundle",
    "set": "30th Celebration",
@@ -130,8 +130,8 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704171/pokemon-me-30th-celebration-30th-celebration-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 59.99,
-   "ebay_count": 26,
+   "ebay_ask": 58.99,
+   "ebay_count": 27,
    "profit": 22.19,
    "roi": 0.7698
   },
@@ -169,7 +169,7 @@
    "url": "https://www.tcgplayer.com/product/692949/pokemon-me05-pitch-black-pitch-black-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Pitch+Black+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 114.98,
-   "ebay_count": 41,
+   "ebay_count": 40,
    "profit": 18.71,
    "roi": 0.2914
   },
@@ -206,7 +206,7 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/712102/pokemon-me06-delta-reign-delta-reign-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Delta+Reign+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 67.99,
+   "ebay_ask": 68.88,
    "ebay_count": 50,
    "profit": 8.59,
    "roi": 0.1607
@@ -226,7 +226,7 @@
    "url": "https://www.tcgplayer.com/product/704155/pokemon-me-30th-celebration-30th-celebration-sylveon-ex-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Sylveon+ex+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 46.99,
-   "ebay_count": 18,
+   "ebay_count": 17,
    "profit": 6.4,
    "roi": 0.2721
   },
@@ -245,7 +245,7 @@
    "url": "https://www.tcgplayer.com/product/704168/pokemon-me-30th-celebration-30th-celebration-greninja-ex-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Greninja+ex+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 42.0,
-   "ebay_count": 20,
+   "ebay_count": 22,
    "profit": 6.18,
    "roi": 0.2626
   },
@@ -358,8 +358,8 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704194/pokemon-me-30th-celebration-30th-celebration-figure-collection-mewtwo",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Figure+Collection++Mewtwo++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 52.88,
-   "ebay_count": 38,
+   "ebay_ask": 52.95,
+   "ebay_count": 39,
    "profit": 3.41,
    "roi": 0.1063
   },
@@ -396,8 +396,8 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704146/pokemon-me-30th-celebration-30th-celebration-tech-sticker-collection-lucario",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Tech+Sticker+Collection++Lucario++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 31.95,
-   "ebay_count": 32,
+   "ebay_ask": 39.99,
+   "ebay_count": 31,
    "profit": 2.98,
    "roi": 0.186
   },
@@ -473,7 +473,7 @@
    "url": "https://www.tcgplayer.com/product/704176/pokemon-me-30th-celebration-30th-celebration-mini-tin-espeon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Mini+Tin++Espeon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 25.0,
-   "ebay_count": 38,
+   "ebay_count": 37,
    "profit": 1.45,
    "roi": 0.1361
   },
@@ -644,7 +644,7 @@
    "url": "https://www.tcgplayer.com/product/704178/pokemon-me-30th-celebration-30th-celebration-mini-tin-mew",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Mini+Tin++Mew++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 24.95,
-   "ebay_count": 34,
+   "ebay_count": 33,
    "profit": 0.51,
    "roi": 0.0478
   },
@@ -757,7 +757,7 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704145/pokemon-me-30th-celebration-30th-celebration-tech-sticker-collection-alolan-exeggutor",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Tech+Sticker+Collection++Alolan+Exeggutor++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 28.0,
+   "ebay_ask": 29.99,
    "ebay_count": 43,
    "profit": -1.0,
    "roi": -0.0623
@@ -891,7 +891,7 @@
    "url": "https://www.tcgplayer.com/product/735050/pokemon-me07-flowing-fists-flowing-fists-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Flowing+Fists+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 69.95,
-   "ebay_count": 9,
+   "ebay_count": 10,
    "profit": -3.81,
    "roi": -0.0712
   },
@@ -1099,7 +1099,7 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/704188/pokemon-me-30th-celebration-30th-celebration-battle-deck-umbreon-ex",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Battle+Deck++Umbreon+ex++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 24.99,
+   "ebay_ask": 26.99,
    "ebay_count": 49,
    "profit": -8.49,
    "roi": -0.3967
@@ -1118,7 +1118,7 @@
    "current": true,
    "url": "https://www.tcgplayer.com/product/712101/pokemon-me06-delta-reign-delta-reign-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Delta+Reign+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 35.8,
+   "ebay_ask": 34.99,
    "ebay_count": 15,
    "profit": -8.52,
    "roi": -0.3622
@@ -1346,7 +1346,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/502005/pokemon-sv-scarlet-and-violet-151-151-ultra-premium-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=151+Ultra-Premium+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 825.0,
+   "ebay_ask": 830.0,
    "ebay_count": 44,
    "profit": 547.05,
    "roi": 4.2608
@@ -1365,8 +1365,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/277324/pokemon-swsh11-lost-origin-lost-origin-booster-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Lost+Origin+Booster+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 820.0,
-   "ebay_count": 6,
+   "ebay_ask": 790.0,
+   "ebay_count": 7,
    "profit": 495.37,
    "roi": 2.8641
   },
@@ -1442,7 +1442,7 @@
    "url": "https://www.tcgplayer.com/product/454246/pokemon-swsh-crown-zenith-crown-zenith-pokemon-center-elite-trainer-box-plus",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Crown+Zenith+Pokemon+Center+Elite+Trainer+Box+Plus+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 590.0,
-   "ebay_count": 13,
+   "ebay_count": 12,
    "profit": 396.99,
    "roi": 6.1847
   },
@@ -1594,7 +1594,7 @@
    "url": "https://www.tcgplayer.com/product/242443/pokemon-swsh07-evolving-skies-evolving-skies-elite-trainer-box-glaceon-vaporeon-sylveon-espeon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Evolving+Skies+Elite+Trainer+Box++Glaceon%2FVaporeon%2FSylveon%2FEspeon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 550.0,
-   "ebay_count": 4,
+   "ebay_count": 5,
    "profit": 345.66,
    "roi": 6.4623
   },
@@ -1613,7 +1613,7 @@
    "url": "https://www.tcgplayer.com/product/251199/pokemon-celebrations-celebrations-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Celebrations+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 499.99,
-   "ebay_count": 10,
+   "ebay_count": 9,
    "profit": 313.32,
    "roi": 4.8811
   },
@@ -1650,7 +1650,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/528040/pokemon-sv-paldean-fates-paldean-fates-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paldean+Fates+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 410.0,
+   "ebay_ask": 418.5,
    "ebay_count": 34,
    "profit": 298.47,
    "roi": 5.58
@@ -1707,8 +1707,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/593324/pokemon-sv-prismatic-evolutions-prismatic-evolutions-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 399.99,
-   "ebay_count": 24,
+   "ebay_ask": 390.0,
+   "ebay_count": 23,
    "profit": 262.57,
    "roi": 4.0906
   },
@@ -1764,8 +1764,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/624675/pokemon-sv10-destined-rivals-destined-rivals-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Destined+Rivals+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 499.0,
-   "ebay_count": 6,
+   "ebay_ask": 464.98,
+   "ebay_count": 7,
    "profit": 242.87,
    "roi": 3.7837
   },
@@ -1783,8 +1783,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/285860/pokemon-swsh12-silver-tempest-silver-tempest-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Silver+Tempest+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 393.0,
-   "ebay_count": 4,
+   "ebay_ask": 374.99,
+   "ebay_count": 5,
    "profit": 238.49,
    "roi": 3.7154
   },
@@ -1821,8 +1821,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/277336/pokemon-swsh11-lost-origin-lost-origin-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Lost+Origin+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 389.0,
-   "ebay_count": 8,
+   "ebay_ask": 414.99,
+   "ebay_count": 7,
    "profit": 237.03,
    "roi": 3.6927
   },
@@ -1859,7 +1859,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/668497/pokemon-me-ascended-heroes-ascended-heroes-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 305.99,
+   "ebay_ask": 306.9,
    "ebay_count": 34,
    "profit": 224.89,
    "roi": 3.5036
@@ -2334,8 +2334,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/501264/pokemon-sv03-obsidian-flames-obsidian-flames-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Obsidian+Flames+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 261.41,
-   "ebay_count": 21,
+   "ebay_ask": 265.0,
+   "ebay_count": 20,
    "profit": 156.33,
    "roi": 2.9226
   },
@@ -2429,8 +2429,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/527562/pokemon-swsh-crown-zenith-crown-zenith-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Crown+Zenith+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 225.0,
-   "ebay_count": 16,
+   "ebay_ask": 209.99,
+   "ebay_count": 17,
    "profit": 150.33,
    "roi": 5.2152
   },
@@ -2449,7 +2449,7 @@
    "url": "https://www.tcgplayer.com/product/630687/pokemon-sv-black-bolt-black-bolt-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Black+Bolt+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 240.0,
-   "ebay_count": 16,
+   "ebay_count": 17,
    "profit": 148.84,
    "roi": 2.3187
   },
@@ -2467,7 +2467,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/527796/pokemon-swsh-crown-zenith-pikachu-vmax-premium-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Pikachu+VMAX+Premium+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 199.0,
+   "ebay_ask": 205.0,
    "ebay_count": 45,
    "profit": 140.35,
    "roi": 3.2801
@@ -2581,8 +2581,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/565632/pokemon-sv08-surging-sparks-surging-sparks-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Surging+Sparks+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 249.99,
-   "ebay_count": 13,
+   "ebay_ask": 260.0,
+   "ebay_count": 12,
    "profit": 130.42,
    "roi": 2.0318
   },
@@ -2657,8 +2657,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/245139/pokemon-celebrations-celebrations-premium-figure-collection-pikachu-vmax",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Celebrations+Premium+Figure+Collection++Pikachu+VMAX++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 200.0,
-   "ebay_count": 42,
+   "ebay_ask": 215.0,
+   "ebay_count": 40,
    "profit": 128.01,
    "roi": 1.7093
   },
@@ -2676,8 +2676,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/277335/pokemon-swsh11-lost-origin-lost-origin-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Lost+Origin+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 217.0,
-   "ebay_count": 22,
+   "ebay_ask": 223.87,
+   "ebay_count": 23,
    "profit": 125.8,
    "roi": 2.3519
   },
@@ -2695,8 +2695,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/193436/pokemon-hidden-fates-hidden-fates-tin-gyarados-gx",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Hidden+Fates+Tin++Gyarados+GX++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 195.0,
-   "ebay_count": 13,
+   "ebay_ask": 190.0,
+   "ebay_count": 14,
    "profit": 124.67,
    "roi": 5.2986
   },
@@ -2733,8 +2733,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/209531/pokemon-swsh01-sword-and-shield-base-set-spring-2020-collectors-chest-tin",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Spring+2020+Collector%27s+Chest+Tin+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 277.7,
-   "ebay_count": 2,
+   "ebay_ask": 256.4,
+   "ebay_count": 3,
    "profit": 122.45,
    "roi": 5.2042
   },
@@ -2752,8 +2752,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/502000/pokemon-sv-scarlet-and-violet-151-151-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=151+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 129.99,
-   "ebay_count": 39,
+   "ebay_ask": 127.69,
+   "ebay_count": 38,
    "profit": 122.01,
    "roi": 4.2327
   },
@@ -2790,8 +2790,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/193438/pokemon-hidden-fates-hidden-fates-tin-raichu-gx",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Hidden+Fates+Tin++Raichu+GX++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 199.99,
-   "ebay_count": 11,
+   "ebay_ask": 196.88,
+   "ebay_count": 12,
    "profit": 120.34,
    "roi": 5.1144
   },
@@ -2809,8 +2809,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/528771/pokemon-sv-paldean-fates-paldean-fates-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paldean+Fates+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 174.97,
-   "ebay_count": 35,
+   "ebay_ask": 178.0,
+   "ebay_count": 34,
    "profit": 119.97,
    "roi": 4.1619
   },
@@ -2961,7 +2961,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/493974/pokemon-sv02-paldea-evolved-paldea-evolved-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paldea+Evolved+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 199.99,
+   "ebay_ask": 199.94,
    "ebay_count": 30,
    "profit": 108.3,
    "roi": 2.0248
@@ -2999,7 +2999,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/622770/pokemon-sv-prismatic-evolutions-prismatic-evolutions-super-premium-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Super-Premium+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 246.95,
+   "ebay_ask": 249.99,
    "ebay_count": 44,
    "profit": 103.58,
    "roi": 1.0757
@@ -3037,8 +3037,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/475629/pokemon-swsh-crown-zenith-crown-zenith-tin-galarian-moltres",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Crown+Zenith+Tin++Galarian+Moltres++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 150.0,
-   "ebay_count": 26,
+   "ebay_ask": 149.99,
+   "ebay_count": 27,
    "profit": 101.53,
    "roi": 4.3149
   },
@@ -3056,8 +3056,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/206038/pokemon-swsh01-sword-and-shield-base-set-sword-and-shield-elite-trainer-box-zacian",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Sword+%26+Shield+Elite+Trainer+Box++Zacian++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 185.0,
-   "ebay_count": 29,
+   "ebay_ask": 179.0,
+   "ebay_count": 30,
    "profit": 101.52,
    "roi": 1.898
   },
@@ -3076,7 +3076,7 @@
    "url": "https://www.tcgplayer.com/product/218791/pokemon-champions-path-champions-path-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Champion%27s+Path+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 199.99,
-   "ebay_count": 26,
+   "ebay_count": 27,
    "profit": 101.51,
    "roi": 1.8978
   },
@@ -3094,8 +3094,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/475628/pokemon-swsh-crown-zenith-crown-zenith-tin-galarian-articuno",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Crown+Zenith+Tin++Galarian+Articuno++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 150.0,
-   "ebay_count": 21,
+   "ebay_ask": 147.99,
+   "ebay_count": 22,
    "profit": 99.41,
    "roi": 4.2248
   },
@@ -3323,7 +3323,7 @@
    "url": "https://www.tcgplayer.com/product/256138/pokemon-swsh09-brilliant-stars-brilliant-stars-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Brilliant+Stars+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 165.0,
-   "ebay_count": 33,
+   "ebay_count": 34,
    "profit": 88.9,
    "roi": 1.662
   },
@@ -3417,8 +3417,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/206039/pokemon-swsh01-sword-and-shield-base-set-sword-and-shield-elite-trainer-box-zamazenta",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Sword+%26+Shield+Elite+Trainer+Box++Zamazenta++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 200.0,
-   "ebay_count": 20,
+   "ebay_ask": 210.0,
+   "ebay_count": 19,
    "profit": 86.47,
    "roi": 1.6166
   },
@@ -3436,8 +3436,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/265251/pokemon-swsh09-brilliant-stars-arceus-v-figure-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Arceus+V+Figure+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 197.99,
-   "ebay_count": 9,
+   "ebay_ask": 199.99,
+   "ebay_count": 8,
    "profit": 84.36,
    "roi": 2.6289
   },
@@ -3475,7 +3475,7 @@
    "url": "https://www.tcgplayer.com/product/630686/pokemon-sv-black-bolt-black-bolt-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Black+Bolt+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 157.35,
-   "ebay_count": 34,
+   "ebay_count": 35,
    "profit": 83.54,
    "roi": 1.5619
   },
@@ -3493,8 +3493,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/265528/pokemon-swsh10-astral-radiance-astral-radiance-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Astral+Radiance+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 200.0,
-   "ebay_count": 6,
+   "ebay_ask": 249.99,
+   "ebay_count": 5,
    "profit": 83.52,
    "roi": 1.3011
   },
@@ -3531,7 +3531,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/283401/pokemon-swsh12-silver-tempest-silver-tempest-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Silver+Tempest+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 159.0,
+   "ebay_ask": 159.99,
    "ebay_count": 24,
    "profit": 81.4,
    "roi": 1.5218
@@ -3570,7 +3570,7 @@
    "url": "https://www.tcgplayer.com/product/678555/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle-plus-surprise-box-bundle-sams-club",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Booster+Bundle+%2B+Surprise+Box+Bundle++Sam%27s+Club++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 135.0,
-   "ebay_count": 23,
+   "ebay_count": 22,
    "profit": 81.15,
    "roi": 2.8152
   },
@@ -3664,8 +3664,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/654136/pokemon-me02-phantasmal-flames-phantasmal-flames-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Phantasmal+Flames+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 147.99,
-   "ebay_count": 46,
+   "ebay_ask": 148.98,
+   "ebay_count": 45,
    "profit": 77.94,
    "roi": 1.4571
   },
@@ -3721,8 +3721,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/218807/pokemon-champions-path-champions-path-premium-collection-marnie",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Champion%27s+Path+Premium+Collection++Marnie++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 167.99,
-   "ebay_count": 8,
+   "ebay_ask": 164.99,
+   "ebay_count": 9,
    "profit": 77.08,
    "roi": 1.8015
   },
@@ -3760,7 +3760,7 @@
    "url": "https://www.tcgplayer.com/product/706959/pokemon-me-ascended-heroes-ascended-heroes-focused-fighters-premium-collection-sams-club",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Focused+Fighters+Premium+Collection++Sam%27s+Club++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 150.0,
-   "ebay_count": 42,
+   "ebay_count": 43,
    "profit": 74.73,
    "roi": 1.2704
   },
@@ -3778,8 +3778,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/265527/pokemon-swsh10-astral-radiance-astral-radiance-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Astral+Radiance+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 145.0,
-   "ebay_count": 25,
+   "ebay_ask": 145.99,
+   "ebay_count": 26,
    "profit": 73.78,
    "roi": 1.3793
   },
@@ -3817,7 +3817,7 @@
    "url": "https://www.tcgplayer.com/product/610929/pokemon-sv09-journey-together-journey-together-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Journey+Together+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 176.98,
-   "ebay_count": 25,
+   "ebay_count": 24,
    "profit": 72.74,
    "roi": 1.1332
   },
@@ -4006,7 +4006,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/236260/pokemon-swsh06-chilling-reign-chilling-reign-elite-trainer-box-ice-rider-calyrex",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Chilling+Reign+Elite+Trainer+Box++Ice+Rider+Calyrex++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 144.98,
+   "ebay_ask": 149.95,
    "ebay_count": 8,
    "profit": 69.35,
    "roi": 1.2965
@@ -4102,7 +4102,7 @@
    "url": "https://www.tcgplayer.com/product/668530/pokemon-me-ascended-heroes-ascended-heroes-mini-tins-5-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Mini+Tins+5-Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 92.85,
-   "ebay_count": 25,
+   "ebay_count": 26,
    "profit": 65.65,
    "roi": 6.1417
   },
@@ -4121,7 +4121,7 @@
    "url": "https://www.tcgplayer.com/product/557350/pokemon-sv07-stellar-crown-stellar-crown-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Stellar+Crown+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 139.99,
-   "ebay_count": 32,
+   "ebay_count": 34,
    "profit": 65.63,
    "roi": 1.227
   },
@@ -4139,7 +4139,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/228821/pokemon-shining-fates-shining-fates-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shining+Fates+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 144.98,
+   "ebay_ask": 148.98,
    "ebay_count": 36,
    "profit": 65.42,
    "roi": 1.223
@@ -4273,7 +4273,7 @@
    "url": "https://www.tcgplayer.com/product/593355/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 129.88,
-   "ebay_count": 48,
+   "ebay_count": 49,
    "profit": 63.7,
    "roi": 1.1909
   },
@@ -4310,8 +4310,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/478336/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-miraidon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Scarlet+%26+Violet+Elite+Trainer+Box++Miraidon++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 139.94,
-   "ebay_count": 25,
+   "ebay_ask": 138.0,
+   "ebay_count": 26,
    "profit": 62.62,
    "roi": 1.1707
   },
@@ -4329,7 +4329,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/565630/pokemon-sv08-surging-sparks-surging-sparks-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Surging+Sparks+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 133.0,
+   "ebay_ask": 134.99,
    "ebay_count": 45,
    "profit": 62.58,
    "roi": 1.1699
@@ -4463,7 +4463,7 @@
    "url": "https://www.tcgplayer.com/product/478335/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-elite-trainer-box-koraidon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Scarlet+%26+Violet+Elite+Trainer+Box++Koraidon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 138.0,
-   "ebay_count": 24,
+   "ebay_count": 25,
    "profit": 60.47,
    "roi": 1.1306
   },
@@ -4481,8 +4481,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/216856/pokemon-swsh03-darkness-ablaze-darkness-ablaze-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Darkness+Ablaze+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 125.5,
-   "ebay_count": 35,
+   "ebay_ask": 127.0,
+   "ebay_count": 34,
    "profit": 60.31,
    "roi": 1.1275
   },
@@ -4520,7 +4520,7 @@
    "url": "https://www.tcgplayer.com/product/512815/pokemon-sv04-paradox-rift-paradox-rift-elite-trainer-box-roaring-moon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paradox+Rift+Elite+Trainer+Box++Roaring+Moon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 155.0,
-   "ebay_count": 6,
+   "ebay_count": 5,
    "profit": 58.48,
    "roi": 1.0934
   },
@@ -4557,7 +4557,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/221752/pokemon-swsh04-vivid-voltage-vivid-voltage-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Vivid+Voltage+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 142.0,
+   "ebay_ask": 143.99,
    "ebay_count": 35,
    "profit": 56.92,
    "roi": 1.0642
@@ -4595,7 +4595,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/668496/pokemon-me-ascended-heroes-ascended-heroes-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 129.0,
+   "ebay_ask": 129.88,
    "ebay_count": 42,
    "profit": 54.16,
    "roi": 1.0125
@@ -4690,8 +4690,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/512820/pokemon-sv04-paradox-rift-paradox-rift-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paradox+Rift+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 94.99,
-   "ebay_count": 11,
+   "ebay_ask": 95.0,
+   "ebay_count": 10,
    "profit": 52.85,
    "roi": 1.8333
   },
@@ -4709,7 +4709,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/593356/pokemon-sv-prismatic-evolutions-prismatic-evolutions-binder-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Binder+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 99.0,
+   "ebay_ask": 99.99,
    "ebay_count": 44,
    "profit": 52.82,
    "roi": 1.5431
@@ -4804,7 +4804,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/644300/pokemon-me01-mega-evolution-mega-evolution-enhanced-booster-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Mega+Evolution+Enhanced+Booster+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 270.95,
+   "ebay_ask": 270.0,
    "ebay_count": 46,
    "profit": 51.0,
    "roi": 0.2949
@@ -4843,7 +4843,7 @@
    "url": "https://www.tcgplayer.com/product/229277/pokemon-swsh05-battle-styles-battle-styles-booster-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Battle+Styles+Booster+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 305.0,
-   "ebay_count": 17,
+   "ebay_count": 18,
    "profit": 50.14,
    "roi": 0.2899
   },
@@ -4899,7 +4899,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/600518/pokemon-sv-prismatic-evolutions-prismatic-evolutions-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 76.0,
+   "ebay_ask": 75.0,
    "ebay_count": 45,
    "profit": 48.38,
    "roi": 1.6782
@@ -4918,7 +4918,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/247659/pokemon-swsh08-fusion-strike-fusion-strike-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Fusion+Strike+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 110.0,
+   "ebay_ask": 104.99,
    "ebay_count": 6,
    "profit": 48.12,
    "roi": 2.0451
@@ -4976,7 +4976,7 @@
    "url": "https://www.tcgplayer.com/product/552998/pokemon-sv-shrouded-fable-shrouded-fable-pokemon-center-elite-trainer-box-exclusive",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shrouded+Fable+Pokemon+Center+Elite+Trainer+Box++Exclusive++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 170.0,
-   "ebay_count": 11,
+   "ebay_count": 12,
    "profit": 47.41,
    "roi": 0.7387
   },
@@ -5051,8 +5051,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/630696/pokemon-sv-white-flare-white-flare-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=White+Flare+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 79.99,
-   "ebay_count": 43,
+   "ebay_ask": 82.0,
+   "ebay_count": 45,
    "profit": 45.76,
    "roi": 1.5874
   },
@@ -5222,7 +5222,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/502001/pokemon-sv-scarlet-and-violet-151-151-poster-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=151+Poster+Collection+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 73.0,
+   "ebay_ask": 75.0,
    "ebay_count": 40,
    "profit": 41.9,
    "roi": 2.6126
@@ -5260,8 +5260,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/230391/pokemon-shining-fates-shining-fates-premium-collection-shiny-crobat",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shining+Fates+Premium+Collection++Shiny+Crobat++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 105.0,
-   "ebay_count": 30,
+   "ebay_ask": 104.95,
+   "ebay_count": 31,
    "profit": 41.75,
    "roi": 0.9758
   },
@@ -5336,7 +5336,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/453491/pokemon-swsh-crown-zenith-crown-zenith-mini-tin-bede-and-hatenna",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Crown+Zenith+Mini+Tin++Bede+%26+Hatenna++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 54.99,
+   "ebay_ask": 59.99,
    "ebay_count": 1,
    "profit": 40.84,
    "roi": 3.8205
@@ -5507,7 +5507,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/624676/pokemon-sv10-destined-rivals-destined-rivals-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Destined+Rivals+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 109.99,
+   "ebay_ask": 109.97,
    "ebay_count": 48,
    "profit": 38.48,
    "roi": 0.7194
@@ -5660,7 +5660,7 @@
    "url": "https://www.tcgplayer.com/product/648394/pokemon-me01-mega-evolution-mega-evolution-elite-trainer-box-mega-lucario",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Mega+Evolution+Elite+Trainer+Box++Mega+Lucario++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 88.88,
-   "ebay_count": 37,
+   "ebay_count": 38,
    "profit": 35.01,
    "roi": 0.6545
   },
@@ -5678,7 +5678,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/543852/pokemon-sv06-twilight-masquerade-twilight-masquerade-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Twilight+Masquerade+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 82.91,
+   "ebay_ask": 83.11,
    "ebay_count": 12,
    "profit": 34.86,
    "roi": 1.2093
@@ -5792,7 +5792,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/552999/pokemon-sv-shrouded-fable-shrouded-fable-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shrouded+Fable+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 109.0,
+   "ebay_ask": 110.0,
    "ebay_count": 23,
    "profit": 32.5,
    "roi": 0.6075
@@ -5812,7 +5812,7 @@
    "url": "https://www.tcgplayer.com/product/543845/pokemon-sv06-twilight-masquerade-twilight-masquerade-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Twilight+Masquerade+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 106.4,
-   "ebay_count": 46,
+   "ebay_count": 45,
    "profit": 32.41,
    "roi": 0.6059
   },
@@ -5944,7 +5944,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/522702/pokemon-sv-scarlet-and-violet-151-151-mini-tin-gengar-and-poliwag",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=151+Mini+Tin++Gengar+%26+Poliwag++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 55.0,
+   "ebay_ask": 57.99,
    "ebay_count": 14,
    "profit": 30.2,
    "roi": 2.8249
@@ -6039,8 +6039,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/528055/pokemon-sv-paldean-fates-paldean-fates-mini-tin-finizen",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Paldean+Fates+Mini+Tin++Finizen++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 60.0,
-   "ebay_count": 5,
+   "ebay_ask": 59.99,
+   "ebay_count": 6,
    "profit": 28.82,
    "roi": 2.6965
   },
@@ -6153,8 +6153,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/228824/pokemon-shining-fates-shining-fates-v-tin-cramorant-v",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shining+Fates+V+Tin++Cramorant+V++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 84.99,
-   "ebay_count": 18,
+   "ebay_ask": 83.5,
+   "ebay_count": 19,
    "profit": 28.0,
    "roi": 1.1901
   },
@@ -6172,8 +6172,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/228822/pokemon-shining-fates-shining-fates-v-tin-eldegoss-v",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Shining+Fates+V+Tin++Eldegoss+V++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 75.0,
-   "ebay_count": 10,
+   "ebay_ask": 84.99,
+   "ebay_count": 9,
    "profit": 27.81,
    "roi": 1.1821
   },
@@ -6476,8 +6476,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/662725/pokemon-me02-phantasmal-flames-phantasmal-flames-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Phantasmal+Flames+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 61.0,
-   "ebay_count": 14,
+   "ebay_ask": 68.63,
+   "ebay_count": 13,
    "profit": 24.53,
    "roi": 1.0424
   },
@@ -6667,7 +6667,7 @@
    "url": "https://www.tcgplayer.com/product/684452/pokemon-me04-chaos-rising-chaos-rising-pokemon-center-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Chaos+Rising+Pokemon+Center+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 124.99,
-   "ebay_count": 43,
+   "ebay_count": 44,
    "profit": 22.66,
    "roi": 0.3531
   },
@@ -6856,8 +6856,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/544386/pokemon-sv06-twilight-masquerade-twilight-masquerade-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Twilight+Masquerade+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 62.99,
-   "ebay_count": 4,
+   "ebay_ask": 66.99,
+   "ebay_count": 2,
    "profit": 20.19,
    "roi": 0.8582
   },
@@ -7065,8 +7065,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/593462/pokemon-sv-prismatic-evolutions-prismatic-evolutions-mini-tin-sylveon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Mini+Tin++Sylveon++sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 38.88,
-   "ebay_count": 30,
+   "ebay_ask": 37.97,
+   "ebay_count": 31,
    "profit": 17.83,
    "roi": 1.668
   },
@@ -7275,7 +7275,7 @@
    "url": "https://www.tcgplayer.com/product/593460/pokemon-sv-prismatic-evolutions-prismatic-evolutions-mini-tin-leafeon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Mini+Tin++Leafeon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 28.0,
-   "ebay_count": 26,
+   "ebay_count": 25,
    "profit": 15.78,
    "roi": 1.4761
   },
@@ -7598,7 +7598,7 @@
    "url": "https://www.tcgplayer.com/product/593455/pokemon-sv-prismatic-evolutions-prismatic-evolutions-mini-tin-vaporeon",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Prismatic+Evolutions+Mini+Tin++Vaporeon++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 30.5,
-   "ebay_count": 27,
+   "ebay_count": 28,
    "profit": 13.26,
    "roi": 1.2401
   },
@@ -8776,7 +8776,7 @@
    "url": "https://www.tcgplayer.com/product/478253/pokemon-sv01-scarlet-and-violet-base-set-scarlet-and-violet-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Scarlet+%26+Violet+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 45.5,
-   "ebay_count": 14,
+   "ebay_count": 13,
    "profit": 5.24,
    "roi": 0.2228
   },
@@ -9023,7 +9023,7 @@
    "url": "https://www.tcgplayer.com/product/668534/pokemon-me-ascended-heroes-ascended-heroes-mini-tin-togepi-and-totodile",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Mini+Tin++Togepi+%26+Totodile++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 24.95,
-   "ebay_count": 29,
+   "ebay_count": 30,
    "profit": 4.32,
    "roi": 0.4043
   },
@@ -9194,7 +9194,7 @@
    "url": "https://www.tcgplayer.com/product/644363/pokemon-me01-mega-evolution-mega-evolution-build-and-battle-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Mega+Evolution+Build+%26+Battle+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 39.9,
-   "ebay_count": 31,
+   "ebay_count": 30,
    "profit": 2.81,
    "roi": 0.1196
   },
@@ -9231,8 +9231,8 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/274421/pokemon-pokemon-go-pokemon-go-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+GO+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 17.0,
-   "ebay_count": 6,
+   "ebay_ask": 17.99,
+   "ebay_count": 5,
    "profit": 2.46,
    "roi": 0.5118
   },
@@ -9346,7 +9346,7 @@
    "url": "https://www.tcgplayer.com/product/668533/pokemon-me-ascended-heroes-ascended-heroes-mini-tin-zorua-and-cramorant",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Ascended+Heroes+Mini+Tin++Zorua+%26+Cramorant++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 22.89,
-   "ebay_count": 19,
+   "ebay_count": 20,
    "profit": 1.88,
    "roi": 0.1754
   },
@@ -9536,7 +9536,7 @@
    "url": "https://www.tcgplayer.com/product/610948/pokemon-sv09-journey-together-journey-together-3-pack-blister-scrafty",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Journey+Together+3+Pack+Blister++Scrafty++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 20.0,
-   "ebay_count": 31,
+   "ebay_count": 32,
    "profit": 1.15,
    "roi": 0.0767
   },
@@ -9631,7 +9631,7 @@
    "url": "https://www.tcgplayer.com/product/633105/pokemon-sv10-destined-rivals-destined-rivals-single-pack-blister-eevee",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Destined+Rivals+Single+Pack+Blister++Eevee++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 18.99,
-   "ebay_count": 10,
+   "ebay_count": 9,
    "profit": 0.69,
    "roi": 0.1177
   },
@@ -9669,7 +9669,7 @@
    "url": "https://www.tcgplayer.com/product/610940/pokemon-sv09-journey-together-journey-together-3-pack-blister-yanmega",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Journey+Together+3+Pack+Blister++Yanmega++sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 22.79,
-   "ebay_count": 31,
+   "ebay_count": 32,
    "profit": 0.44,
    "roi": 0.0291
   },
@@ -9802,7 +9802,7 @@
    "url": "https://www.tcgplayer.com/product/704152/pokemon-me-30th-celebration-30th-celebration-knock-out-collection",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=30th+Celebration+Knock+Out+Collection+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 22.99,
-   "ebay_count": 34,
+   "ebay_count": 33,
    "profit": 0.0,
    "roi": 0.0004
   },
@@ -9916,7 +9916,7 @@
    "url": "https://www.tcgplayer.com/product/684450/pokemon-me04-chaos-rising-chaos-rising-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Chaos+Rising+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 64.99,
-   "ebay_count": 46,
+   "ebay_count": 45,
    "profit": -0.39,
    "roi": -0.0073
   },
@@ -10220,7 +10220,7 @@
    "url": "https://www.tcgplayer.com/product/654144/pokemon-me02-phantasmal-flames-phantasmal-flames-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Phantasmal+Flames+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 11.99,
-   "ebay_count": 26,
+   "ebay_count": 25,
    "profit": -1.3,
    "roi": -0.2707
   },
@@ -10277,7 +10277,7 @@
    "url": "https://www.tcgplayer.com/product/654145/pokemon-me02-phantasmal-flames-phantasmal-flames-sleeved-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Phantasmal+Flames+Sleeved+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 11.0,
-   "ebay_count": 14,
+   "ebay_count": 13,
    "profit": -1.47,
    "roi": -0.3064
   },
@@ -10315,7 +10315,7 @@
    "url": "https://www.tcgplayer.com/product/210562/pokemon-swsh02-rebel-clash-rebel-clash-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Rebel+Clash+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 11.0,
-   "ebay_count": 45,
+   "ebay_count": 44,
    "profit": -1.57,
    "roi": -0.326
   },
@@ -10486,7 +10486,7 @@
    "url": "https://www.tcgplayer.com/product/216852/pokemon-swsh03-darkness-ablaze-darkness-ablaze-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Darkness+Ablaze+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 10.0,
-   "ebay_count": 38,
+   "ebay_count": 39,
    "profit": -2.0,
    "roi": -0.4154
   },
@@ -10581,7 +10581,7 @@
    "url": "https://www.tcgplayer.com/product/221312/pokemon-swsh04-vivid-voltage-vivid-voltage-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Vivid+Voltage+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 11.0,
-   "ebay_count": 20,
+   "ebay_count": 21,
    "profit": -2.35,
    "roi": -0.4886
   },
@@ -10656,7 +10656,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/684456/pokemon-me04-chaos-rising-chaos-rising-booster-bundle",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Chaos+Rising+Booster+Bundle+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 33.99,
+   "ebay_ask": 30.0,
    "ebay_count": 41,
    "profit": -2.62,
    "roi": -0.0909
@@ -10809,7 +10809,7 @@
    "url": "https://www.tcgplayer.com/product/565604/pokemon-sv08-surging-sparks-surging-sparks-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Surging+Sparks+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 8.0,
-   "ebay_count": 43,
+   "ebay_count": 42,
    "profit": -3.68,
    "roi": -0.7661
   },
@@ -10885,7 +10885,7 @@
    "url": "https://www.tcgplayer.com/product/624683/pokemon-sv10-destined-rivals-destined-rivals-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Destined+Rivals+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 7.0,
-   "ebay_count": 31,
+   "ebay_count": 32,
    "profit": -3.87,
    "roi": -0.8054
   },
@@ -11094,7 +11094,7 @@
    "url": "https://www.tcgplayer.com/product/610935/pokemon-sv09-journey-together-journey-together-booster-pack",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Journey+Together+Booster+Pack+sealed&LH_Sold=1&LH_Complete=1",
    "ebay_ask": 6.28,
-   "ebay_count": 39,
+   "ebay_count": 38,
    "profit": -6.04,
    "roi": -1.2574
   },
@@ -11207,7 +11207,7 @@
    "current": false,
    "url": "https://www.tcgplayer.com/product/672401/pokemon-me03-perfect-order-perfect-order-elite-trainer-box",
    "sold_url": "https://www.ebay.com/sch/i.html?_nkw=Perfect+Order+Elite+Trainer+Box+sealed&LH_Sold=1&LH_Complete=1",
-   "ebay_ask": 63.71,
+   "ebay_ask": 62.95,
    "ebay_count": 41,
    "profit": -10.94,
    "roi": -0.2045

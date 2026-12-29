@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "0ce332e2245c"
+   "hash": "0c6ffeaae675"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -10,7 +10,7 @@
   },
   "what-to-buy": {
    "id": "1569124788478148641",
-   "hash": "30459a1b976b"
+   "hash": "62ef6e88322a"
   },
   "sams-club": {
    "id": "1569154741123022993",
@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "5b9cdb604cc2"
+   "hash": "211580cb92d7"
   }
  },
  "initialized": true,
@@ -98,6 +98,7 @@
   "0bbba2c089b266",
   "0beb20e790a69c",
   "0c57bf9b1a0112",
+  "0ded2f92e492db",
   "0e00d821ebcbd3",
   "0e6684341d62ab",
   "0e721cf0651ee7",
@@ -115,6 +116,7 @@
   "10d524efcd471b",
   "10d9c93409d7b1",
   "10f75a37d2d676",
+  "111af85e8a73fc",
   "1157ff43227fea",
   "1186a206815164",
   "1189e9acbf56c0",
@@ -396,6 +398,7 @@
   "61dd1c3f29705c",
   "61ee85476d2fdb",
   "627a446e238055",
+  "62b9c4ca14040c",
   "633ca9e0272b6c",
   "63a1624decdd56",
   "63e64742be3219",
@@ -474,6 +477,7 @@
   "76e530e40c91d8",
   "7725d7b737e208",
   "78096de6cd4fb9",
+  "78464eedfa875b",
   "7858055d139088",
   "78847bab6dc800",
   "791546872462bc",
@@ -593,6 +597,7 @@
   "9ac19426dd29d2",
   "9accdc8eeabfba",
   "9b4360461cceb2",
+  "9b8f1867842ea3",
   "9bdc954dd605b0",
   "9beb020c34b2d0",
   "9bf37dfb337b5f",
@@ -699,9 +704,11 @@
   "b2e700ad4be04c",
   "b3418feb7d57fd",
   "b387508a9837df",
+  "b3c23320268627",
   "b3d14433a92ca4",
   "b41582c4209d46",
   "b42aaf49901a08",
+  "b4bf42724dd776",
   "b552bff513e7d5",
   "b57d7b8bfa651a",
   "b5bf3ca8b161d8",
@@ -1025,6 +1032,7 @@
   "morning:2026-12-26",
   "morning:2026-12-27",
   "morning:2026-12-28",
+  "morning:2026-12-29",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1127,6 +1135,7 @@
   "restockd:2026-12-21:e521b32128",
   "restockd:2026-12-21:e9122ac9b0",
   "restockd:2026-12-24:609182cf5b",
+  "restockd:2026-12-29:3dfb5eaad3",
   "sams-sheet:984340698:December 13, 2026",
   "sams-sheet:984340698:November 16, 2026",
   "window:pc-queue:2026-12-02",
@@ -1864,8 +1873,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-29T08:50:40Z",
- "promos_checked_at": "2026-12-29T08:50:40Z",
+ "costco_checked_at": "2026-12-29T17:06:45Z",
+ "promos_checked_at": "2026-12-29T17:06:45Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 7.01,
   "delta-reign-kyogre": 4.34
@@ -1889,7 +1898,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-29T08:50:40Z",
+ "sams_checked_at": "2026-12-29T17:06:45Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2002,8 +2011,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-29T08:50:40Z",
- "upc_checked_at": "2026-12-29T08:50:40Z",
+ "costco_read_at": "2026-12-29T17:06:45Z",
+ "upc_checked_at": "2026-12-29T17:06:45Z",
  "price_seen": {
   "704144": 314.19,
   "704191": 362.82,
@@ -2077,7 +2086,7 @@
   "735046": 15.83,
   "735058": 32.32,
   "735069": 56.74,
-  "735049": 195.0,
+  "735049": 129.99,
   "735047": 18.4
  },
  "preorders_announced": [
@@ -2086,6 +2095,6 @@
   "Pokémon Center:Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-29T01:47:03Z",
+ "restockd_checked_at": "2026-12-29T17:06:45Z",
  "restockd_seen": true
 }
