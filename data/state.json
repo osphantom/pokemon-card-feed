@@ -319,6 +319,7 @@
   "455915f0b4856f",
   "4624617cac04de",
   "462d95208740e1",
+  "4639fdbbb54a71",
   "4670e033abfb47",
   "46b53aad048b75",
   "47989db7176889",
@@ -491,6 +492,7 @@
   "7b36c5ec2fe09e",
   "7b5e4443a7a6d7",
   "7ba9b53bd46060",
+  "7c51f3639fe28e",
   "7c692131589eac",
   "7c9802542e97c2",
   "7cc32d6c96379a",
@@ -773,6 +775,7 @@
   "c76d327cf07a63",
   "c77c5daac82b93",
   "c7b420fda97a56",
+  "c7c31fdaebaa3d",
   "c7d32309da86ee",
   "c84f7291cd1ab0",
   "c88be8c0000f9a",
@@ -1861,8 +1864,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-29T01:47:03Z",
- "promos_checked_at": "2026-12-29T01:47:03Z",
+ "costco_checked_at": "2026-12-29T08:50:40Z",
+ "promos_checked_at": "2026-12-29T08:50:40Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 7.01,
   "delta-reign-kyogre": 4.34
@@ -1886,7 +1889,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-29T01:47:03Z",
+ "sams_checked_at": "2026-12-29T08:50:40Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -1999,8 +2002,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-29T01:47:03Z",
- "upc_checked_at": "2026-12-29T01:47:03Z",
+ "costco_read_at": "2026-12-29T08:50:40Z",
+ "upc_checked_at": "2026-12-29T08:50:40Z",
  "price_seen": {
   "704144": 314.19,
   "704191": 362.82,
