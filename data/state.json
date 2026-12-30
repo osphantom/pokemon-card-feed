@@ -68,6 +68,7 @@
   "02c181fa1324c8",
   "02e49fe0393d24",
   "02eda91d5ad518",
+  "0331467a9d2539",
   "040493920a9d53",
   "040aad21b904b9",
   "04334bb6e21626",
@@ -202,6 +203,7 @@
   "2303d910fe6401",
   "2351b2ae979cec",
   "238a4a778db090",
+  "23a1f5c645e8be",
   "24320ce7bf1fc9",
   "24b102c9f04202",
   "24e557d47ec2cb",
@@ -360,6 +362,7 @@
   "535dfcdd48af59",
   "537900d690f335",
   "53f4f7ff3ece80",
+  "5442eb63bf4960",
   "547c838fd3a2db",
   "55559b65611901",
   "56185c457e1950",
@@ -404,6 +407,7 @@
   "61dd1c3f29705c",
   "61ee85476d2fdb",
   "627a446e238055",
+  "628d51597a509a",
   "62b9c4ca14040c",
   "633ca9e0272b6c",
   "63a1624decdd56",
@@ -667,6 +671,7 @@
   "a96f31baa69515",
   "aa1e20d85264c5",
   "aa4cd1d1ae9941",
+  "aa5a9c137d2a0d",
   "aa6322cc8d2d89",
   "aa9b103d4f5a4a",
   "aaa329a1060511",
@@ -709,6 +714,7 @@
   "b1b94bb4b7faa9",
   "b21dbbc0ff90a3",
   "b229a93814ab6d",
+  "b2b18ac2270cdb",
   "b2e700ad4be04c",
   "b3418feb7d57fd",
   "b387508a9837df",
@@ -797,6 +803,7 @@
   "c89eb5d7b6a6d8",
   "c98a098bf2f4e1",
   "c9e44fc97a799c",
+  "ca4dff229a1360",
   "ca5eb1b9de9ae3",
   "ca64e26efa1e21",
   "ca701ee9627917",
@@ -857,6 +864,7 @@
   "da1e969ce0d720",
   "da3719f1f0df79",
   "da3fb6b759c0bc",
+  "da406b19d37c40",
   "dae0def6b2d083",
   "daea1a55d04838",
   "db573d59b2b31c",
@@ -1045,6 +1053,7 @@
   "morning:2026-12-27",
   "morning:2026-12-28",
   "morning:2026-12-29",
+  "morning:2026-12-30",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1888,8 +1897,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-30T10:35:40Z",
- "promos_checked_at": "2026-12-30T10:35:40Z",
+ "costco_checked_at": "2026-12-30T17:53:17Z",
+ "promos_checked_at": "2026-12-30T17:53:17Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 6.63,
   "delta-reign-kyogre": 4.24
@@ -1913,7 +1922,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-30T10:35:40Z",
+ "sams_checked_at": "2026-12-30T17:53:17Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2026,8 +2035,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-30T10:35:40Z",
- "upc_checked_at": "2026-12-30T10:35:40Z",
+ "costco_read_at": "2026-12-30T17:53:17Z",
+ "upc_checked_at": "2026-12-30T17:53:17Z",
  "price_seen": {
   "704144": 315.82,
   "704191": 372.0,
