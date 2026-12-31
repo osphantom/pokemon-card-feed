@@ -2,15 +2,15 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "a9a16b78b6b2"
+   "hash": "ff946c38a1ae"
   },
   "release-calendar": {
    "id": "1569124785269768347",
-   "hash": "a79830dd3a9a"
+   "hash": "e40d45b7806b"
   },
   "what-to-buy": {
    "id": "1569124788478148641",
-   "hash": "efa60c579bac"
+   "hash": "a2c44a0aea27"
   },
   "sams-club": {
    "id": "1569154741123022993",
@@ -46,7 +46,7 @@
   },
   "preorders-tcg": {
    "id": "1570887541622575277",
-   "hash": "e32081f53b00"
+   "hash": "6fdf8f7ed548"
   }
  },
  "initialized": true,
@@ -635,6 +635,7 @@
   "9e60efefa9c082",
   "9e923fff02b70d",
   "9eba104759defc",
+  "9f1810cd2aee61",
   "9f1a2913d04303",
   "9f453ed13d2d4b",
   "9f5c16d5c30877",
@@ -1905,8 +1906,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-31T03:43:03Z",
- "promos_checked_at": "2026-12-31T03:43:03Z",
+ "costco_checked_at": "2026-12-31T11:45:36Z",
+ "promos_checked_at": "2026-12-31T11:45:36Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 7.07,
   "delta-reign-kyogre": 3.93
@@ -1930,7 +1931,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-31T03:43:03Z",
+ "sams_checked_at": "2026-12-31T11:45:36Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2043,8 +2044,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-31T03:43:03Z",
- "upc_checked_at": "2026-12-31T03:43:03Z",
+ "costco_read_at": "2026-12-31T11:45:36Z",
+ "upc_checked_at": "2026-12-31T11:45:36Z",
  "price_seen": {
   "704144": 318.53,
   "704191": 372.25,
@@ -2118,7 +2119,7 @@
   "735046": 15.34,
   "735058": 31.86,
   "735069": 56.6,
-  "735049": 125.0,
+  "735049": 120.0,
   "735047": 18.4
  },
  "preorders_announced": [
@@ -2127,6 +2128,6 @@
   "Pokémon Center:Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)",
   "See the article:30th Celebration Ultra-Premium Collection [Day]"
  ],
- "restockd_checked_at": "2026-12-30T23:27:40Z",
+ "restockd_checked_at": "2026-12-31T11:45:36Z",
  "restockd_seen": true
 }
