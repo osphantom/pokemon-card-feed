@@ -2,7 +2,7 @@
  "boards": {
   "next-drops": {
    "id": "1569124781813665805",
-   "hash": "ff946c38a1ae"
+   "hash": "28e99030fad1"
   },
   "release-calendar": {
    "id": "1569124785269768347",
@@ -591,6 +591,7 @@
   "94de667c204346",
   "950a789475fa27",
   "954e13e63dcc45",
+  "957c4a43c7bc0f",
   "95b7470c21cba6",
   "965bdc783f8822",
   "966f79969ac593",
@@ -690,6 +691,7 @@
   "abbd515acfedb9",
   "abda9352abfd2f",
   "abf6b81d41eb84",
+  "ac1f2857850dc7",
   "ac2d8e8fdf2c10",
   "ac96594b68b880",
   "acb6a61bd13fcc",
@@ -952,6 +954,7 @@
   "f0cf0778aa3ffe",
   "f1b91f989634b4",
   "f2823e553f8c26",
+  "f2ac342af9dd4a",
   "f300b64896dc43",
   "f32d74375da4ea",
   "f3a4b869287475",
@@ -960,6 +963,7 @@
   "f4b8da7c765944",
   "f4c1b6996901a6",
   "f4dc773ab727c0",
+  "f4de9bfb7da097",
   "f518e6b442751a",
   "f56cde9e44a299",
   "f58447a93c6c59",
@@ -1063,6 +1067,7 @@
   "morning:2026-12-28",
   "morning:2026-12-29",
   "morning:2026-12-30",
+  "morning:2026-12-31",
   "raffle-ping:Pokémon Center:2026-12-02",
   "raffle-ping:Sam's Club:2026-12-16",
   "raffle-ping:Target:2026-11-09",
@@ -1906,8 +1911,8 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-31T11:45:36Z",
- "promos_checked_at": "2026-12-31T11:45:36Z",
+ "costco_checked_at": "2026-12-31T19:02:00Z",
+ "promos_checked_at": "2026-12-31T19:02:00Z",
  "promo_markets": {
   "30th-celebration-mewtwo": 7.07,
   "delta-reign-kyogre": 3.93
@@ -1931,7 +1936,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-31T11:45:36Z",
+ "sams_checked_at": "2026-12-31T19:02:00Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2044,8 +2049,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-31T11:45:36Z",
- "upc_checked_at": "2026-12-31T11:45:36Z",
+ "costco_read_at": "2026-12-31T19:02:00Z",
+ "upc_checked_at": "2026-12-31T19:02:00Z",
  "price_seen": {
   "704144": 318.53,
   "704191": 372.25,
