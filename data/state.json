@@ -30,7 +30,7 @@
   },
   "free-promos": {
    "id": "1569375425384161463",
-   "hash": "e9a8dd1fb951"
+   "hash": "7e069bc82b6a"
   },
   "raffles": {
    "id": "1569386105378447482",
@@ -69,6 +69,7 @@
   "02e49fe0393d24",
   "02eda91d5ad518",
   "0331467a9d2539",
+  "039f341911abdd",
   "040493920a9d53",
   "040aad21b904b9",
   "04334bb6e21626",
@@ -349,6 +350,7 @@
   "4e3fb90deb5c86",
   "4eb093fbb9e0f0",
   "4f1aa653f7592d",
+  "5013d0c3e40a86",
   "5026f9d7f3dc50",
   "50d0b76862026a",
   "50d5048e9adaee",
@@ -456,7 +458,9 @@
   "6fb80ed33199d7",
   "6ff04326b34ce0",
   "70170be4628f58",
+  "704787027cddad",
   "7063e855984d41",
+  "7065c2eba72f1b",
   "708b12f0a62ffb",
   "70e575b2c9f370",
   "710cc652d17c77",
@@ -563,6 +567,7 @@
   "8c83d5d61b6308",
   "8c8400156bf686",
   "8cc5928709b52f",
+  "8ccba2afde72ec",
   "8cde7d6bcea026",
   "8d83b341cdc696",
   "8d9549bbc39d72",
@@ -660,6 +665,7 @@
   "a5d91a647e1bbf",
   "a600e702c8b9d9",
   "a604e3584017ab",
+  "a63281247ade3f",
   "a633b0f552205e",
   "a636588b634f83",
   "a6854b7a6d7184",
@@ -961,6 +967,7 @@
   "f638270366a040",
   "f64d3c7ee180fa",
   "f66ab1bd50254d",
+  "f73822536cc033",
   "f73940f8ffdd5c",
   "f74eee5d0fd2ad",
   "f77af37db63395",
@@ -1898,11 +1905,11 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2026-12-30T23:27:40Z",
- "promos_checked_at": "2026-12-30T17:53:17Z",
+ "costco_checked_at": "2026-12-31T03:43:03Z",
+ "promos_checked_at": "2026-12-31T03:43:03Z",
  "promo_markets": {
-  "30th-celebration-mewtwo": 6.63,
-  "delta-reign-kyogre": 4.24
+  "30th-celebration-mewtwo": 7.07,
+  "delta-reign-kyogre": 3.93
  },
  "promos_announced": [
   "30th-celebration-mewtwo",
@@ -1923,7 +1930,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2026-12-30T23:27:40Z",
+ "sams_checked_at": "2026-12-31T03:43:03Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2036,8 +2043,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-30T17:53:17Z",
- "upc_checked_at": "2026-12-30T23:27:40Z",
+ "costco_read_at": "2026-12-31T03:43:03Z",
+ "upc_checked_at": "2026-12-31T03:43:03Z",
  "price_seen": {
   "704144": 318.53,
   "704191": 372.25,
