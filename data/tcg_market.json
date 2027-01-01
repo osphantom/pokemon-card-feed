@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:07:11Z",
+ "generated_at": "2027-01-01T15:34:47Z",
  "games": [
   "Lorcana",
   "One Piece",
@@ -184,7 +184,7 @@
    "game": "One Piece",
    "name": "Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box",
    "set": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
-   "market": 83.87,
+   "market": 83.88,
    "release": "2026-10-30",
    "presale": false,
    "current": true,
@@ -192,19 +192,6 @@
    "catalog": 190.27,
    "verified": true,
    "count": 7
-  },
-  {
-   "game": "Lorcana",
-   "name": "Disney Lorcana: Attack of the Vine! Booster Box",
-   "set": "Attack of the Vine!",
-   "market": 82.99,
-   "release": "2026-07-24",
-   "presale": false,
-   "current": true,
-   "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
-   "catalog": 180.81,
-   "verified": true,
-   "count": 22
   },
   {
    "game": "Magic",
@@ -756,14 +743,14 @@
    "game": "Magic",
    "name": "Secret Lair x MSCHF: The Zeta Set Booster Pack",
    "set": "Secret Lair x MSCHF: The Zeta Set",
-   "market": 69.69,
+   "market": 75.9,
    "release": "2026-11-07",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/714891/magic-secret-lair-x-mschf-the-zeta-set-secret-lair-x-mschf-the-zeta-set-booster-pack",
    "catalog": 61.4,
    "verified": true,
-   "count": 6
+   "count": 5
   },
   {
    "game": "Magic",
@@ -834,14 +821,14 @@
    "game": "Magic",
    "name": "Star Trek Commander Deck - Landing Party",
    "set": "Commander: Star Trek",
-   "market": 59.98,
+   "market": 54.98,
    "release": "2026-11-13",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/706168/magic-commander-star-trek-star-trek-commander-deck-landing-party",
    "catalog": 54.95,
    "verified": true,
-   "count": 10
+   "count": 11
   },
   {
    "game": "Yu-Gi-Oh",
@@ -854,13 +841,13 @@
    "url": "https://www.tcgplayer.com/product/713238/yugioh-glorious-victors-glorious-victors-booster-box-1st-edition",
    "catalog": 50.05,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Yu-Gi-Oh",
    "name": "Beyond the Brave Booster Box [1st Edition]",
    "set": "Beyond the Brave",
-   "market": 23.24,
+   "market": 27.99,
    "release": "2026-10-09",
    "presale": false,
    "current": true,
@@ -906,7 +893,7 @@
    "url": "https://www.tcgplayer.com/product/706167/magic-commander-star-trek-star-trek-commander-deck-federation-fleet",
    "catalog": 44.46,
    "verified": true,
-   "count": 16
+   "count": 17
   },
   {
    "game": "Riftbound",
@@ -1153,7 +1140,7 @@
    "url": "https://www.tcgplayer.com/product/730026/digimon-card-game-starter-deck-26-yukinamon-yukinamon-starter-deck",
    "catalog": 12.98,
    "verified": true,
-   "count": 14
+   "count": 13
   },
   {
    "game": "Yu-Gi-Oh",
@@ -1185,25 +1172,12 @@
    "game": "Gundam",
    "name": "Starter Deck 14: Heavy Dominion",
    "set": "Starter Deck 14: Heavy Dominion",
-   "market": 13.5,
+   "market": 14.0,
    "release": "2026-09-25",
    "presale": false,
    "current": true,
    "url": "https://www.tcgplayer.com/product/710643/gundam-card-game-starter-deck-14-heavy-dominion-starter-deck-14-heavy-dominion",
    "catalog": 10.11,
-   "verified": true,
-   "count": 29
-  },
-  {
-   "game": "Lorcana",
-   "name": "Disney Lorcana: Attack of the Vine! Booster Pack",
-   "set": "Attack of the Vine!",
-   "market": 9.49,
-   "release": "2026-07-24",
-   "presale": false,
-   "current": true,
-   "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
-   "catalog": 9.14,
    "verified": true,
    "count": 28
   },
@@ -1338,6 +1312,19 @@
    "count": 15
   },
   {
+   "game": "Lorcana",
+   "name": "Disney Lorcana: Attack of the Vine! Booster Box",
+   "set": "Attack of the Vine!",
+   "market": 82.99,
+   "release": "2026-07-24",
+   "presale": false,
+   "current": false,
+   "url": "https://www.tcgplayer.com/product/690384/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-box",
+   "catalog": 180.81,
+   "verified": true,
+   "count": 22
+  },
+  {
    "game": "Star Wars Unlimited",
    "name": "Ashes of the Empire Carbonite Edition - Booster Display",
    "set": "Ashes of the Empire",
@@ -1452,7 +1439,7 @@
    "url": "https://www.tcgplayer.com/product/623064/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-box",
    "catalog": 152.33,
    "verified": true,
-   "count": 6
+   "count": 7
   },
   {
    "game": "Riftbound",
@@ -1601,27 +1588,27 @@
    "game": "Riftbound",
    "name": "Radiance - Booster Display",
    "set": "Radiance",
-   "market": 89.99,
+   "market": 85.0,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/711365/riftbound-league-of-legends-trading-card-game-radiance-radiance-booster-display",
    "catalog": 85.43,
    "verified": true,
-   "count": 38
+   "count": 39
   },
   {
    "game": "Gundam",
    "name": "Eternal Nexus Booster Box",
    "set": "Eternal Nexus",
-   "market": 99.0,
+   "market": 90.0,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/693103/gundam-card-game-eternal-nexus-eternal-nexus-booster-box",
    "catalog": 83.37,
    "verified": true,
-   "count": 14
+   "count": 15
   },
   {
    "game": "Riftbound",
@@ -1757,14 +1744,14 @@
    "game": "Digimon",
    "name": "Ignition of X Booster Box",
    "set": "Ignition of X",
-   "market": 77.99,
+   "market": 76.88,
    "release": null,
    "presale": false,
    "current": false,
    "url": "https://www.tcgplayer.com/product/714850/digimon-card-game-ignition-of-x-ignition-of-x-booster-box",
    "catalog": 66.58,
    "verified": true,
-   "count": 12
+   "count": 13
   },
   {
    "game": "Lorcana",
@@ -2063,7 +2050,7 @@
    "url": "https://www.tcgplayer.com/product/682038/lorcana-tcg-wilds-unknown-disney-lorcana-wilds-unknown-2-player-starter-set",
    "catalog": 19.91,
    "verified": true,
-   "count": 6
+   "count": 5
   },
   {
    "game": "Lorcana",
@@ -2089,7 +2076,7 @@
    "url": "https://www.tcgplayer.com/product/704893/one-piece-card-game-st-34-starter-deck-34-purple-charlotte-katakuri-starter-deck-34-purple-charlotte-katakuri",
    "catalog": 17.46,
    "verified": true,
-   "count": 24
+   "count": 23
   },
   {
    "game": "Lorcana",
@@ -2206,7 +2193,7 @@
    "url": "https://www.tcgplayer.com/product/704897/one-piece-card-game-st-36-starter-deck-36-yellow-eustasscaptainkid-starter-deck-36-yellow-eustass”captain”kid",
    "catalog": 10.73,
    "verified": true,
-   "count": 23
+   "count": 24
   },
   {
    "game": "Lorcana",
@@ -2275,6 +2262,19 @@
   },
   {
    "game": "Lorcana",
+   "name": "Disney Lorcana: Attack of the Vine! Booster Pack",
+   "set": "Attack of the Vine!",
+   "market": 9.49,
+   "release": "2026-07-24",
+   "presale": false,
+   "current": false,
+   "url": "https://www.tcgplayer.com/product/690386/lorcana-tcg-attack-of-the-vine-disney-lorcana-attack-of-the-vine-booster-pack",
+   "catalog": 9.14,
+   "verified": true,
+   "count": 28
+  },
+  {
+   "game": "Lorcana",
    "name": "Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)",
    "set": "Azurite Sea",
    "market": 12.24,
@@ -2310,7 +2310,7 @@
    "url": "https://www.tcgplayer.com/product/623063/lorcana-tcg-reign-of-jafar-disney-lorcana-reign-of-jafar-booster-pack",
    "catalog": 8.12,
    "verified": true,
-   "count": 18
+   "count": 19
   }
  ]
 }
