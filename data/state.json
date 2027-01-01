@@ -30,7 +30,7 @@
   },
   "free-promos": {
    "id": "1569375425384161463",
-   "hash": "7e069bc82b6a"
+   "hash": "3053eb52f5c3"
   },
   "raffles": {
    "id": "1569386105378447482",
@@ -319,6 +319,7 @@
   "41971e33ebb6ff",
   "421d5b83a89316",
   "42582b597d1734",
+  "426ad9fd28445d",
   "42d1a6b1184e2b",
   "42eff294f8a5de",
   "430fc084491471",
@@ -650,6 +651,7 @@
   "9fd6621fa72bc6",
   "a0cf47e0953095",
   "a0d0beb6c4fd33",
+  "a1846946ed6649",
   "a1a35026b90ceb",
   "a1d374509a80c3",
   "a2198722237ecd",
@@ -753,6 +755,7 @@
   "b7b293ef8386d0",
   "b7e8c2bb7c8113",
   "b7ebe679d2f570",
+  "b853bd4aa4c8aa",
   "b89b938f802e33",
   "b8b943744429bb",
   "b8ea69da27f155",
@@ -890,6 +893,7 @@
   "dc14569c4d2432",
   "dc95f7ce690a16",
   "dcdb8dee3b8059",
+  "dce65560deef57",
   "dd06b8d45f46f8",
   "dd0e4849a86c57",
   "ddc288b03b09c2",
@@ -1195,6 +1199,7 @@
   "window:target-overnight:2026-12-11",
   "window:target-overnight:2026-12-18",
   "window:target-overnight:2026-12-25",
+  "window:target-overnight:2027-01-01",
   "window:walmart-drawing:2026-11-11",
   "window:walmart-drawing:2026-11-18",
   "window:walmart-drawing:2026-11-25",
@@ -1920,11 +1925,11 @@
   "pennsylvania",
   "virginia"
  ],
- "costco_checked_at": "2027-01-01T00:16:44Z",
- "promos_checked_at": "2026-12-31T19:02:00Z",
+ "costco_checked_at": "2027-01-01T06:52:07Z",
+ "promos_checked_at": "2027-01-01T06:52:07Z",
  "promo_markets": {
-  "30th-celebration-mewtwo": 7.07,
-  "delta-reign-kyogre": 3.93
+  "30th-celebration-mewtwo": 6.68,
+  "delta-reign-kyogre": 4.15
  },
  "promos_announced": [
   "30th-celebration-mewtwo",
@@ -1945,7 +1950,7 @@
   "PA",
   "VA"
  ],
- "sams_checked_at": "2027-01-01T00:16:44Z",
+ "sams_checked_at": "2027-01-01T06:52:07Z",
  "sams_status": {
   "990416407": {
    "6330": "order",
@@ -2058,8 +2063,8 @@
   }
  },
  "costco_stamp": "2026-11-22T14:02:30Z",
- "costco_read_at": "2026-12-31T19:02:00Z",
- "upc_checked_at": "2027-01-01T00:16:44Z",
+ "costco_read_at": "2027-01-01T06:52:07Z",
+ "upc_checked_at": "2027-01-01T06:52:07Z",
  "price_seen": {
   "704144": 316.42,
   "704191": 360.78,
