@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:36:33Z",
+ "generated_at": "2027-01-01T00:07:11Z",
  "ebay_used": true,
  "stopwords": [
   "pokemon",
@@ -223,7 +223,7 @@
     "charizard",
     "blastoise"
    ],
-   "title": "LEGO Pokemon Venusaur, Charizard and Blastoise (72153)",
+   "title": "LEGO 72153 Pokémon Venusaur, Charizard, Blastoise Set NIB",
    "ship": "bundle",
    "history": [
     {
@@ -263,12 +263,12 @@
     },
     {
      "date": "2026-12-31",
-     "price": 524.99,
-     "count": 4
+     "price": 519.98,
+     "count": 3
     }
    ],
-   "market": 520.0,
-   "count": 4,
+   "market": 519.99,
+   "count": 3,
    "last_seen": "2026-12-31"
   },
   {
@@ -356,12 +356,42 @@
     },
     {
      "date": "2026-12-31",
-     "price": 190.0,
-     "count": 6
+     "price": 194.97,
+     "count": 4
     }
    ],
    "market": 199.99,
-   "count": 6,
+   "count": 4,
+   "last_seen": "2026-12-31"
+  },
+  {
+   "key": "25th|anniversary|box|celebrations|chest|collectors|lunch|tin",
+   "tokens": [
+    "celebrations",
+    "25th",
+    "anniversary",
+    "collectors",
+    "chest",
+    "lunch",
+    "box",
+    "tin"
+   ],
+   "title": "Pokemon Celebrations 25th Anniversary Collector's Chest Lunch Box Tin",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-30",
+     "price": 174.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-31",
+     "price": 174.99,
+     "count": 3
+    }
+   ],
+   "market": 174.99,
+   "count": 3,
    "last_seen": "2026-12-31"
   },
   {
@@ -977,6 +1007,90 @@
    "last_seen": "2026-12-31"
   },
   {
+   "key": "gaming|gengar|headset|kitty|kraken|razer|v2",
+   "tokens": [
+    "razer",
+    "kraken",
+    "kitty",
+    "v2",
+    "gengar",
+    "gaming",
+    "headset"
+   ],
+   "title": "Razer Kraken Kitty V2 Pokemon Gengar Edition Gaming Headset",
+   "ship": "bundle",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "price": 87.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-02",
+     "price": 87.0,
+     "count": 4
+    },
+    {
+     "date": "2026-12-03",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-04",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-05",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-08",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-09",
+     "price": 88.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-10",
+     "price": 85.0,
+     "count": 3
+    },
+    {
+     "date": "2026-12-15",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-19",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-20",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-30",
+     "price": 89.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.99,
+     "count": 3
+    }
+   ],
+   "market": 88.99,
+   "count": 3,
+   "last_seen": "2026-12-31"
+  },
+  {
    "key": "needoh|sampler|sensory|walmart",
    "tokens": [
     "needoh",
@@ -1078,7 +1192,7 @@
     "unused",
     "unmounted"
    ],
-   "title": "S-Craft Artisan Pokemon Keycaps from Batch 9 (2023) - New/Unused/Unmounted",
+   "title": "S-Craft Artisan Pokemon Keycaps from Batch 6 (2022) - New/Unused/Unmounted",
    "ship": "box",
    "history": [
     {
@@ -1477,11 +1591,11 @@
     {
      "date": "2026-12-31",
      "price": 65.99,
-     "count": 29
+     "count": 30
     }
    ],
    "market": 78.92,
-   "count": 29,
+   "count": 30,
    "last_seen": "2026-12-31"
   },
   {
@@ -2231,6 +2345,42 @@
    "last_seen": "2026-12-31"
   },
   {
+   "key": "50cm|black|dragon|gifts|jellycat|onyx|plush|retired|tags",
+   "tokens": [
+    "jellycat",
+    "onyx",
+    "dragon",
+    "plush",
+    "black",
+    "retired",
+    "50cm",
+    "tags",
+    "gifts"
+   ],
+   "title": "NEW Jellycat Onyx Dragon Plush – Black - RETIRED RARE 50cm - New WITH TAGS Gifts",
+   "ship": "pack",
+   "history": [
+    {
+     "date": "2026-12-28",
+     "price": 37.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-30",
+     "price": 37.99,
+     "count": 3
+    },
+    {
+     "date": "2026-12-31",
+     "price": 37.99,
+     "count": 3
+    }
+   ],
+   "market": 37.99,
+   "count": 3,
+   "last_seen": "2026-12-31"
+  },
+  {
    "key": "24oz|bottle|freesip|owala|target|water",
    "tokens": [
     "owala",
@@ -2381,12 +2531,12 @@
     },
     {
      "date": "2026-12-31",
-     "price": 54.08,
-     "count": 2
+     "price": 51.99,
+     "count": 3
     }
    ],
    "market": 33.99,
-   "count": 2,
+   "count": 3,
    "last_seen": "2026-12-31"
   },
   {
@@ -2884,12 +3034,12 @@
     },
     {
      "date": "2026-12-31",
-     "price": 27.4,
-     "count": 3
+     "price": 29.7,
+     "count": 4
     }
    ],
    "market": 27.4,
-   "count": 3,
+   "count": 4,
    "last_seen": "2026-12-31"
   },
   {
@@ -3090,7 +3240,7 @@
     },
     {
      "date": "2026-12-31",
-     "price": 15.98,
+     "price": 24.98,
      "count": 3
     }
    ],
@@ -4198,38 +4348,13 @@
     },
     {
      "date": "2026-12-31",
-     "price": 13.04,
+     "price": 13.1,
      "count": 2
     }
    ],
    "market": 13.2,
    "count": 2,
    "last_seen": "2026-12-31"
-  },
-  {
-   "key": "25th|anniversary|box|celebrations|chest|collectors|lunch|tin",
-   "tokens": [
-    "celebrations",
-    "25th",
-    "anniversary",
-    "collectors",
-    "chest",
-    "lunch",
-    "box",
-    "tin"
-   ],
-   "title": "Pokemon Celebrations 25th Anniversary Collector's Chest Lunch Box Tin",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-12-30",
-     "price": 174.99,
-     "count": 3
-    }
-   ],
-   "market": 174.99,
-   "count": 3,
-   "last_seen": "2026-12-30"
   },
   {
    "key": "advent|calendar|days|needoh|schylling|squishmas",
@@ -4311,116 +4436,6 @@
     }
    ],
    "market": 109.99,
-   "count": 3,
-   "last_seen": "2026-12-30"
-  },
-  {
-   "key": "gaming|gengar|headset|kitty|kraken|razer|v2",
-   "tokens": [
-    "razer",
-    "kraken",
-    "kitty",
-    "v2",
-    "gengar",
-    "gaming",
-    "headset"
-   ],
-   "title": "Razer Kraken Kitty V2 Pokemon Gengar Edition Gaming Headset",
-   "ship": "bundle",
-   "history": [
-    {
-     "date": "2026-12-01",
-     "price": 87.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-02",
-     "price": 87.0,
-     "count": 4
-    },
-    {
-     "date": "2026-12-03",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-04",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-05",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-08",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-09",
-     "price": 88.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-10",
-     "price": 85.0,
-     "count": 3
-    },
-    {
-     "date": "2026-12-15",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-19",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-20",
-     "price": 89.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-30",
-     "price": 89.99,
-     "count": 3
-    }
-   ],
-   "market": 88.0,
-   "count": 3,
-   "last_seen": "2026-12-30"
-  },
-  {
-   "key": "50cm|black|dragon|gifts|jellycat|onyx|plush|retired|tags",
-   "tokens": [
-    "jellycat",
-    "onyx",
-    "dragon",
-    "plush",
-    "black",
-    "retired",
-    "50cm",
-    "tags",
-    "gifts"
-   ],
-   "title": "NEW Jellycat Onyx Dragon Plush – Black - RETIRED RARE 50cm - New WITH TAGS Gifts",
-   "ship": "pack",
-   "history": [
-    {
-     "date": "2026-12-28",
-     "price": 37.99,
-     "count": 3
-    },
-    {
-     "date": "2026-12-30",
-     "price": 37.99,
-     "count": 3
-    }
-   ],
-   "market": 37.99,
    "count": 3,
    "last_seen": "2026-12-30"
   },
