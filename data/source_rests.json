@@ -1,66 +1,6 @@
 {
  "reddit-deals": {
-  "failures": 147,
-  "until": "2027-01-02T03:49:38Z"
- },
- "gn-restockd": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-pokebeach": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-pokeguardian": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-official": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-preorder": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-pokemon-center": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-release": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-market": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-raffles": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-promos": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-promo-stores": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-lorcana": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-onepiece": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-mtg": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
- },
- "gn-swu": {
-  "failures": 1,
-  "until": "2027-01-02T02:25:20Z"
+  "failures": 148,
+  "until": "2027-01-02T15:28:08Z"
  }
 }
